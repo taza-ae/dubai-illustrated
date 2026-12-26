@@ -8,7 +8,7 @@ Five natural-colour views assembled from Sentinel-2 observations in 2026. Each u
 
 [![Palm Jumeirah and Dubai Marina in a true-colour Sentinel-2 composite for 2026](../previews/Palm_Jumeirah_and_Dubai_Marina_Sentinel_2_true_colour_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Palm_Jumeirah_and_Dubai_Marina_Sentinel_2_true_colour_2026.png)
 
-[Original PNG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Palm_Jumeirah_and_Dubai_Marina_Sentinel_2_true_colour_2026.png) · [File on GitHub](../figures/Palm_Jumeirah_and_Dubai_Marina_Sentinel_2_true_colour_2026.png)
+[Original PNG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Palm_Jumeirah_and_Dubai_Marina_Sentinel_2_true_colour_2026.png) · [GitHub](../figures/Palm_Jumeirah_and_Dubai_Marina_Sentinel_2_true_colour_2026.png)
 
 Palm Jumeirah and Dubai Marina in a true-colour Sentinel-2 composite for 2026
 
@@ -29,7 +29,7 @@ Palm Jumeirah, its crescent breakwater, the harbour south of the trunk and the a
 
 [![The World archipelago off Dubai and its breakwater in a 2026 true-colour satellite composite](../previews/The_World_archipelago_Dubai_Sentinel_2_true_colour_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/The_World_archipelago_Dubai_Sentinel_2_true_colour_2026.png)
 
-[Original PNG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/The_World_archipelago_Dubai_Sentinel_2_true_colour_2026.png) · [File on GitHub](../figures/The_World_archipelago_Dubai_Sentinel_2_true_colour_2026.png)
+[Original PNG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/The_World_archipelago_Dubai_Sentinel_2_true_colour_2026.png) · [GitHub](../figures/The_World_archipelago_Dubai_Sentinel_2_true_colour_2026.png)
 
 The World archipelago off Dubai and its breakwater in a 2026 true-colour satellite composite
 
@@ -50,7 +50,7 @@ Reclaimed islands of The World off the Dubai coast and their surrounding breakwa
 
 [![Palm Jebel Ali and Jebel Ali Port in a 2026 true-colour satellite composite of Dubai](../previews/Palm_Jebel_Ali_and_Jebel_Ali_Port_Sentinel_2_true_colour_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Palm_Jebel_Ali_and_Jebel_Ali_Port_Sentinel_2_true_colour_2026.png)
 
-[Original PNG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Palm_Jebel_Ali_and_Jebel_Ali_Port_Sentinel_2_true_colour_2026.png) · [File on GitHub](../figures/Palm_Jebel_Ali_and_Jebel_Ali_Port_Sentinel_2_true_colour_2026.png)
+[Original PNG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Palm_Jebel_Ali_and_Jebel_Ali_Port_Sentinel_2_true_colour_2026.png) · [GitHub](../figures/Palm_Jebel_Ali_and_Jebel_Ali_Port_Sentinel_2_true_colour_2026.png)
 
 Palm Jebel Ali and Jebel Ali Port in a 2026 true-colour satellite composite of Dubai
 
@@ -71,7 +71,7 @@ The fronds and breakwaters of Palm Jebel Ali on the left and the angular harbour
 
 [![Dubai Creek and Dubai International Airport in a 2026 true-colour satellite composite](../previews/Dubai_Creek_and_Dubai_International_Airport_Sentinel_2_true_colour_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Creek_and_Dubai_International_Airport_Sentinel_2_true_colour_2026.png)
 
-[Original PNG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Creek_and_Dubai_International_Airport_Sentinel_2_true_colour_2026.png) · [File on GitHub](../figures/Dubai_Creek_and_Dubai_International_Airport_Sentinel_2_true_colour_2026.png)
+[Original PNG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Creek_and_Dubai_International_Airport_Sentinel_2_true_colour_2026.png) · [GitHub](../figures/Dubai_Creek_and_Dubai_International_Airport_Sentinel_2_true_colour_2026.png)
 
 Dubai Creek and Dubai International Airport in a 2026 true-colour satellite composite
 
@@ -92,7 +92,7 @@ Dubai Creek from the Gulf to Ras Al Khor, with the parallel runways of Dubai Int
 
 [![Downtown Dubai, Business Bay and Ras Al Khor in a 2026 true-colour satellite composite](../previews/Downtown_Dubai_Business_Bay_and_Ras_Al_Khor_Sentinel_2_true_colour_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Downtown_Dubai_Business_Bay_and_Ras_Al_Khor_Sentinel_2_true_colour_2026.png)
 
-[Original PNG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Downtown_Dubai_Business_Bay_and_Ras_Al_Khor_Sentinel_2_true_colour_2026.png) · [File on GitHub](../figures/Downtown_Dubai_Business_Bay_and_Ras_Al_Khor_Sentinel_2_true_colour_2026.png)
+[Original PNG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Downtown_Dubai_Business_Bay_and_Ras_Al_Khor_Sentinel_2_true_colour_2026.png) · [GitHub](../figures/Downtown_Dubai_Business_Bay_and_Ras_Al_Khor_Sentinel_2_true_colour_2026.png)
 
 Downtown Dubai, Business Bay and Ras Al Khor in a 2026 true-colour satellite composite
 

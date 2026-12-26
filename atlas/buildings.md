@@ -8,7 +8,7 @@ From the ventilated courtyard to the observation decks of the Burj Khalifa. The 
 
 [![Airflow through a four-sided wind tower in Dubai, section and plan](../previews/Dubai_barjeel_airflow_section_and_plan.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_barjeel_airflow_section_and_plan.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_barjeel_airflow_section_and_plan.svg) · [File on GitHub](../figures/Dubai_barjeel_airflow_section_and_plan.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_barjeel_airflow_section_and_plan.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_barjeel_airflow_section_and_plan.svg) · [GitHub](../figures/Dubai_barjeel_airflow_section_and_plan.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_barjeel_airflow_section_and_plan.svg)
 
 Airflow through a four-sided wind tower in Dubai, section and plan
 
@@ -29,7 +29,7 @@ Original schematic created for Taza with a custom, deterministic Python SVG gene
 
 [![Cutaway of a traditional Dubai courtyard house with an offset entrance](../previews/Dubai_courtyard_house_cutaway.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_courtyard_house_cutaway.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_courtyard_house_cutaway.svg) · [File on GitHub](../figures/Dubai_courtyard_house_cutaway.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_courtyard_house_cutaway.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_courtyard_house_cutaway.svg) · [GitHub](../figures/Dubai_courtyard_house_cutaway.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_courtyard_house_cutaway.svg)
 
 Cutaway of a traditional Dubai courtyard house with an offset entrance
 
@@ -50,7 +50,7 @@ Original schematic created for Taza with a custom, deterministic Python SVG gene
 
 [![Construction of a pitched-roof palm house in Hatta, Emirate of Dubai](../previews/Hatta_areesh_palm_house.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Hatta_areesh_palm_house.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Hatta_areesh_palm_house.svg) · [File on GitHub](../figures/Hatta_areesh_palm_house.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hatta_areesh_palm_house.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Hatta_areesh_palm_house.svg) · [GitHub](../figures/Hatta_areesh_palm_house.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Hatta_areesh_palm_house.svg)
 
 Construction of a pitched-roof palm house in Hatta, Emirate of Dubai
 
@@ -71,7 +71,7 @@ Original schematic created for Taza with a custom, deterministic Python SVG gene
 
 [![Burj Khalifa construction milestones in Dubai and the levels reached between 2004 and 2010](../previews/Burj_Khalifa_construction_timeline_and_levels_2004-2010.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Burj_Khalifa_construction_timeline_and_levels_2004-2010.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Burj_Khalifa_construction_timeline_and_levels_2004-2010.svg) · [File on GitHub](../figures/Burj_Khalifa_construction_timeline_and_levels_2004-2010.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Burj_Khalifa_construction_timeline_and_levels_2004-2010.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Burj_Khalifa_construction_timeline_and_levels_2004-2010.svg) · [GitHub](../figures/Burj_Khalifa_construction_timeline_and_levels_2004-2010.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Burj_Khalifa_construction_timeline_and_levels_2004-2010.svg)
 
 Burj Khalifa construction milestones in Dubai and the levels reached between 2004 and 2010
 
@@ -84,7 +84,7 @@ Burj Khalifa construction milestones in Dubai and the levels reached between 200
 
 Construction chronology for Burj Khalifa, Dubai. Green points show reported levels reached, joined as a visual guide. Orange marks indicate events on the time axis only. Dates other than the opening are specified to the month.
 
-[Emaar, Burj Khalifa fact sheet, milestones and facts at a glance (archived 26 November 2025)](https://web.archive.org/web/20251126073655/https://www.burjkhalifa.ae/img/FACT-SHEET.pdf).
+[Emaar, Burj Khalifa fact sheet, milestones and facts at a glance (page 5, archived 13 August 2024)](https://web.archive.org/web/20240813022138id_/https://www.burjkhalifa.ae/en/assets/FACT-SHEET.pdf#page=5).
 
 </details>
 
@@ -92,7 +92,7 @@ Construction chronology for Burj Khalifa, Dubai. Green points show reported leve
 
 [![Geometric horizon distances at the 452 m and 555 m observation heights of Burj Khalifa](../previews/Burj_Khalifa_geometric_horizon_from_observation_decks.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Burj_Khalifa_geometric_horizon_from_observation_decks.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Burj_Khalifa_geometric_horizon_from_observation_decks.svg) · [File on GitHub](../figures/Burj_Khalifa_geometric_horizon_from_observation_decks.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Burj_Khalifa_geometric_horizon_from_observation_decks.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Burj_Khalifa_geometric_horizon_from_observation_decks.svg) · [GitHub](../figures/Burj_Khalifa_geometric_horizon_from_observation_decks.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Burj_Khalifa_geometric_horizon_from_observation_decks.svg)
 
 Geometric horizon distances at the 452 m and 555 m observation heights of Burj Khalifa
 
@@ -113,7 +113,7 @@ Observation heights from [Emaar](https://www.emaar.com/en/at-the-top-burj-khalif
 
 [![Distances from the Burj Khalifa to six Dubai landmarks, with 5 km rings](../previews/Burj_Khalifa_distances_to_Dubai_landmarks_map_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Burj_Khalifa_distances_to_Dubai_landmarks_map_2026.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Burj_Khalifa_distances_to_Dubai_landmarks_map_2026.svg) · [File on GitHub](../figures/Burj_Khalifa_distances_to_Dubai_landmarks_map_2026.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Burj_Khalifa_distances_to_Dubai_landmarks_map_2026.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Burj_Khalifa_distances_to_Dubai_landmarks_map_2026.svg) · [GitHub](../figures/Burj_Khalifa_distances_to_Dubai_landmarks_map_2026.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Burj_Khalifa_distances_to_Dubai_landmarks_map_2026.svg)
 
 <p dir="rtl" lang="ar">المسافات من برج خليفة إلى ستة معالم في دبي مع دوائر كل خمسة كيلومترات</p>
 
@@ -132,7 +132,7 @@ Distances from the Burj Khalifa to Dubai Frame, Dubai Museum, Dubai Internationa
 
 [![Sunlight through a south-facing opening in Dubai at solar noon on three dates](../previews/Dubai_solar_noon_sunlight_depth_through_south_window.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_solar_noon_sunlight_depth_through_south_window.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_solar_noon_sunlight_depth_through_south_window.svg) · [File on GitHub](../figures/Dubai_solar_noon_sunlight_depth_through_south_window.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_solar_noon_sunlight_depth_through_south_window.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_solar_noon_sunlight_depth_through_south_window.svg) · [GitHub](../figures/Dubai_solar_noon_sunlight_depth_through_south_window.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_solar_noon_sunlight_depth_through_south_window.svg)
 
 Sunlight through a south-facing opening in Dubai at solar noon on three dates
 
@@ -153,7 +153,7 @@ Sunlight through a south-facing opening in Dubai at solar noon on three dates. V
 
 [![Daily hours of direct sun on vertical walls facing eight directions in Dubai in 2027](../previews/Dubai_wall_orientation_and_monthly_direct_sun_hours_2027.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_wall_orientation_and_monthly_direct_sun_hours_2027.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_wall_orientation_and_monthly_direct_sun_hours_2027.svg) · [File on GitHub](../figures/Dubai_wall_orientation_and_monthly_direct_sun_hours_2027.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_wall_orientation_and_monthly_direct_sun_hours_2027.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_wall_orientation_and_monthly_direct_sun_hours_2027.svg) · [GitHub](../figures/Dubai_wall_orientation_and_monthly_direct_sun_hours_2027.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_wall_orientation_and_monthly_direct_sun_hours_2027.svg)
 
 Daily hours of direct sun on vertical walls facing eight directions in Dubai in 2027
 
@@ -174,7 +174,7 @@ Daily hours of direct sun on vertical walls facing eight directions in Dubai in 
 
 [![Afternoon sunlight on sixteen façade orientations in Dubai in June and December 2027](../previews/Dubai_afternoon_sun_on_facades_in_June_and_December_2027.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_afternoon_sun_on_facades_in_June_and_December_2027.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_afternoon_sun_on_facades_in_June_and_December_2027.svg) · [File on GitHub](../figures/Dubai_afternoon_sun_on_facades_in_June_and_December_2027.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_afternoon_sun_on_facades_in_June_and_December_2027.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_afternoon_sun_on_facades_in_June_and_December_2027.svg) · [GitHub](../figures/Dubai_afternoon_sun_on_facades_in_June_and_December_2027.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_afternoon_sun_on_facades_in_June_and_December_2027.svg)
 
 Afternoon sunlight on sixteen façade orientations in Dubai in June and December 2027
 

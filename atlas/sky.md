@@ -8,7 +8,7 @@ Follow sunlight through the year, locate the north celestial cap or make a sundi
 
 [![Sun paths in the sky over Dubai in March, June and December 2027](../previews/Dubai_sun_paths_on_a_sky_dome_2027.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_sun_paths_on_a_sky_dome_2027.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_sun_paths_on_a_sky_dome_2027.svg) · [File on GitHub](../figures/Dubai_sun_paths_on_a_sky_dome_2027.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_sun_paths_on_a_sky_dome_2027.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_sun_paths_on_a_sky_dome_2027.svg) · [GitHub](../figures/Dubai_sun_paths_on_a_sky_dome_2027.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_sun_paths_on_a_sky_dome_2027.svg)
 
 Sun paths in the sky over Dubai in March, June and December 2027
 
@@ -29,7 +29,7 @@ Sun paths in the sky over Dubai in March, June and December 2027. Azimuthal equi
 
 [![Solar analemma in Dubai at noon Gulf Standard Time throughout 2027](../previews/Dubai_solar_analemma_at_1200_GST_2027.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_solar_analemma_at_1200_GST_2027.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_solar_analemma_at_1200_GST_2027.svg) · [File on GitHub](../figures/Dubai_solar_analemma_at_1200_GST_2027.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_solar_analemma_at_1200_GST_2027.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_solar_analemma_at_1200_GST_2027.svg) · [GitHub](../figures/Dubai_solar_analemma_at_1200_GST_2027.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_solar_analemma_at_1200_GST_2027.svg)
 
 Solar analemma in Dubai at noon Gulf Standard Time throughout 2027
 
@@ -50,7 +50,7 @@ Solar analemma in Dubai at noon Gulf Standard Time throughout 2027. Daily geomet
 
 [![Sunrise and sunset compass bearings from Dubai on three dates in 2027](../previews/Dubai_sunrise_and_sunset_compass_bearings_2027.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_sunrise_and_sunset_compass_bearings_2027.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_sunrise_and_sunset_compass_bearings_2027.svg) · [File on GitHub](../figures/Dubai_sunrise_and_sunset_compass_bearings_2027.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_sunrise_and_sunset_compass_bearings_2027.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_sunrise_and_sunset_compass_bearings_2027.svg) · [GitHub](../figures/Dubai_sunrise_and_sunset_compass_bearings_2027.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_sunrise_and_sunset_compass_bearings_2027.svg)
 
 Sunrise and sunset compass bearings from Dubai on three dates in 2027
 
@@ -71,7 +71,7 @@ Sunrise and sunset compass bearings from Dubai on three dates in 2027. Plan view
 
 [![Hourly paths of the shadow tip of a one-metre pole in Dubai on three dates in 2027](../previews/Dubai_one_metre_pole_shadow_tip_paths_at_hourly_intervals.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_one_metre_pole_shadow_tip_paths_at_hourly_intervals.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_one_metre_pole_shadow_tip_paths_at_hourly_intervals.svg) · [File on GitHub](../figures/Dubai_one_metre_pole_shadow_tip_paths_at_hourly_intervals.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_one_metre_pole_shadow_tip_paths_at_hourly_intervals.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_one_metre_pole_shadow_tip_paths_at_hourly_intervals.svg) · [GitHub](../figures/Dubai_one_metre_pole_shadow_tip_paths_at_hourly_intervals.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_one_metre_pole_shadow_tip_paths_at_hourly_intervals.svg)
 
 Hourly paths of the shadow tip of a one-metre pole in Dubai on three dates in 2027
 
@@ -92,7 +92,7 @@ Hourly paths of the shadow tip of a one-metre pole in Dubai on three dates in 20
 
 [![Shadow of a 10 m pole at solar noon in Dubai at the solstices and equinoxes](../previews/Dubai_noon_shadows_at_25.2_N.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_noon_shadows_at_25.2_N.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_noon_shadows_at_25.2_N.svg) · [File on GitHub](../figures/Dubai_noon_shadows_at_25.2_N.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_noon_shadows_at_25.2_N.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_noon_shadows_at_25.2_N.svg) · [GitHub](../figures/Dubai_noon_shadows_at_25.2_N.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_noon_shadows_at_25.2_N.svg)
 
 Shadow of a 10 m pole at solar noon in Dubai at the solstices and equinoxes
 
@@ -113,7 +113,7 @@ Original vector diagram by Taza. Length equals height times the tangent of the n
 
 [![Sunrise, sunset and three phases of twilight in Dubai in 2026](../previews/Dubai_daylight_and_twilight_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_daylight_and_twilight_2026.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_daylight_and_twilight_2026.svg) · [File on GitHub](../figures/Dubai_daylight_and_twilight_2026.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_daylight_and_twilight_2026.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_daylight_and_twilight_2026.svg) · [GitHub](../figures/Dubai_daylight_and_twilight_2026.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_daylight_and_twilight_2026.svg)
 
 Sunrise, sunset and three phases of twilight in Dubai in 2026
 
@@ -134,7 +134,7 @@ Original vector diagram by Taza. The model iterates each daily event for the geo
 
 [![Local clock time of solar noon in Dubai throughout 2027](../previews/Dubai_clock_time_of_solar_noon_2027.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_clock_time_of_solar_noon_2027.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_clock_time_of_solar_noon_2027.svg) · [File on GitHub](../figures/Dubai_clock_time_of_solar_noon_2027.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_clock_time_of_solar_noon_2027.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_clock_time_of_solar_noon_2027.svg) · [GitHub](../figures/Dubai_clock_time_of_solar_noon_2027.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_clock_time_of_solar_noon_2027.svg)
 
 Local clock time of solar noon in Dubai throughout 2027
 
@@ -155,7 +155,7 @@ Local clock time of solar noon in Dubai throughout 2027. The transit of the Sun 
 
 [![Longitude and mean solar noon in Abu Dhabi, Dubai, Fujairah and Muscat at UTC+4](../previews/Dubai_and_mean_solar_noon_at_four_longitudes_UTC_plus_four.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_and_mean_solar_noon_at_four_longitudes_UTC_plus_four.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_and_mean_solar_noon_at_four_longitudes_UTC_plus_four.svg) · [File on GitHub](../figures/Dubai_and_mean_solar_noon_at_four_longitudes_UTC_plus_four.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_and_mean_solar_noon_at_four_longitudes_UTC_plus_four.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_and_mean_solar_noon_at_four_longitudes_UTC_plus_four.svg) · [GitHub](../figures/Dubai_and_mean_solar_noon_at_four_longitudes_UTC_plus_four.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_and_mean_solar_noon_at_four_longitudes_UTC_plus_four.svg)
 
 Longitude and mean solar noon in Abu Dhabi, Dubai, Fujairah and Muscat at UTC+4
 
@@ -176,7 +176,7 @@ Original cartography by Taza. [Natural Earth](https://www.naturalearthdata.com/)
 
 [![Printable horizontal sundial and gnomon for Dubai at latitude 25.2° N](../previews/Dubai_horizontal_sundial_at_25.2_N.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_horizontal_sundial_at_25.2_N.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_horizontal_sundial_at_25.2_N.svg) · [File on GitHub](../figures/Dubai_horizontal_sundial_at_25.2_N.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_horizontal_sundial_at_25.2_N.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_horizontal_sundial_at_25.2_N.svg) · [GitHub](../figures/Dubai_horizontal_sundial_at_25.2_N.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_horizontal_sundial_at_25.2_N.svg)
 
 Printable horizontal sundial and gnomon for Dubai at latitude 25.2° N
 
@@ -197,7 +197,7 @@ Original vector diagram by Taza. The hour-line angle measured clockwise from tru
 
 [![Circumpolar and never-rising declination limits at the latitude of Dubai](../previews/Dubai_circumpolar_sky_limits_by_stellar_declination.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_circumpolar_sky_limits_by_stellar_declination.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_circumpolar_sky_limits_by_stellar_declination.svg) · [File on GitHub](../figures/Dubai_circumpolar_sky_limits_by_stellar_declination.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_circumpolar_sky_limits_by_stellar_declination.svg) · [GitHub](../figures/Dubai_circumpolar_sky_limits_by_stellar_declination.svg)
 
 Circumpolar and never-rising declination limits at the latitude of Dubai
 

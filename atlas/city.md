@@ -8,7 +8,7 @@ See where new buildings, artificial waterways and green areas appeared. Each com
 
 [![Satellite measurements of nighttime radiance around Dubai in 2015 and 2024](../previews/Dubai_and_nearby_cities_VIIRS_night_lights_2015_and_2024.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_and_nearby_cities_VIIRS_night_lights_2015_and_2024.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_and_nearby_cities_VIIRS_night_lights_2015_and_2024.svg) · [File on GitHub](../figures/Dubai_and_nearby_cities_VIIRS_night_lights_2015_and_2024.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_and_nearby_cities_VIIRS_night_lights_2015_and_2024.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_and_nearby_cities_VIIRS_night_lights_2015_and_2024.svg) · [GitHub](../figures/Dubai_and_nearby_cities_VIIRS_night_lights_2015_and_2024.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_and_nearby_cities_VIIRS_night_lights_2015_and_2024.svg)
 
 Satellite measurements of nighttime radiance around Dubai in 2015 and 2024
 
@@ -29,7 +29,7 @@ Annual VIIRS radiance near Dubai on a common scale, including parts of neighbour
 
 [![Built-up surface around Dubai in 1990, 2000 and 2020 from the Global Human Settlement Layer](../previews/Dubai_built_up_surface_GHSL_1990_2000_2020.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_built_up_surface_GHSL_1990_2000_2020.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_built_up_surface_GHSL_1990_2000_2020.svg) · [File on GitHub](../figures/Dubai_built_up_surface_GHSL_1990_2000_2020.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_built_up_surface_GHSL_1990_2000_2020.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_built_up_surface_GHSL_1990_2000_2020.svg) · [GitHub](../figures/Dubai_built_up_surface_GHSL_1990_2000_2020.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_built_up_surface_GHSL_1990_2000_2020.svg)
 
 Built-up surface around Dubai in 1990, 2000 and 2020 from the Global Human Settlement Layer
 
@@ -50,7 +50,7 @@ Built-up surface fractions in matching 57 km windows. GHSL values are sampled on
 
 [![Dry-season vegetation near the Dubai coast in 1990 and 2023 from Landsat](../previews/Dubai_coastal_vegetation_Landsat_1990_and_2023.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_coastal_vegetation_Landsat_1990_and_2023.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_coastal_vegetation_Landsat_1990_and_2023.svg) · [File on GitHub](../figures/Dubai_coastal_vegetation_Landsat_1990_and_2023.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_coastal_vegetation_Landsat_1990_and_2023.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_coastal_vegetation_Landsat_1990_and_2023.svg) · [GitHub](../figures/Dubai_coastal_vegetation_Landsat_1990_and_2023.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_coastal_vegetation_Landsat_1990_and_2023.svg)
 
 Dry-season vegetation near the Dubai coast in 1990 and 2023 from Landsat
 
@@ -71,7 +71,7 @@ Fraction of 30 m pixels with median NDVI above 0.20 and MNDWI at or below zero i
 
 [![Dubai Marina shoreline changes between 1999 and 2025](../previews/Dubai_Marina_shoreline_1999-2025.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Marina_shoreline_1999-2025.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Marina_shoreline_1999-2025.svg) · [File on GitHub](../figures/Dubai_Marina_shoreline_1999-2025.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_Marina_shoreline_1999-2025.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Marina_shoreline_1999-2025.svg) · [GitHub](../figures/Dubai_Marina_shoreline_1999-2025.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_Marina_shoreline_1999-2025.svg)
 
 Dubai Marina shoreline changes between 1999 and 2025
 
@@ -92,7 +92,7 @@ Original map drawn from Taza, *dubai-coastline*, annual shoreline vectors ([1999
 
 [![Shoreline of Port Rashid and Dubai Maritime City from 2003 to 2025](../previews/Port_Rashid_and_Dubai_Maritime_City_shoreline_2003-2025.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Port_Rashid_and_Dubai_Maritime_City_shoreline_2003-2025.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Port_Rashid_and_Dubai_Maritime_City_shoreline_2003-2025.svg) · [File on GitHub](../figures/Port_Rashid_and_Dubai_Maritime_City_shoreline_2003-2025.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Port_Rashid_and_Dubai_Maritime_City_shoreline_2003-2025.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Port_Rashid_and_Dubai_Maritime_City_shoreline_2003-2025.svg) · [GitHub](../figures/Port_Rashid_and_Dubai_Maritime_City_shoreline_2003-2025.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Port_Rashid_and_Dubai_Maritime_City_shoreline_2003-2025.svg)
 
 Shoreline of Port Rashid and Dubai Maritime City from 2003 to 2025
 
@@ -113,7 +113,7 @@ Original map drawn from Taza, *dubai-coastline*, annual shoreline vectors ([2003
 
 [![Bluewaters Island and the changing Dubai shoreline from 2012 to 2025](../previews/Bluewaters_Island_shoreline_2012-2025.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Bluewaters_Island_shoreline_2012-2025.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Bluewaters_Island_shoreline_2012-2025.svg) · [File on GitHub](../figures/Bluewaters_Island_shoreline_2012-2025.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bluewaters_Island_shoreline_2012-2025.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Bluewaters_Island_shoreline_2012-2025.svg) · [GitHub](../figures/Bluewaters_Island_shoreline_2012-2025.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Bluewaters_Island_shoreline_2012-2025.svg)
 
 Bluewaters Island and the changing Dubai shoreline from 2012 to 2025
 
@@ -134,7 +134,7 @@ Original map drawn from Taza, *dubai-coastline*, annual shoreline vectors ([2012
 
 [![Vegetation around the sites of Zabeel and Mushrif parks in Dubai, 2000 and 2023](../previews/Dubai_Zabeel_and_Mushrif_parks_vegetation_Landsat_2000_and_2023.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Zabeel_and_Mushrif_parks_vegetation_Landsat_2000_and_2023.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Zabeel_and_Mushrif_parks_vegetation_Landsat_2000_and_2023.svg) · [File on GitHub](../figures/Dubai_Zabeel_and_Mushrif_parks_vegetation_Landsat_2000_and_2023.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Zabeel_and_Mushrif_parks_vegetation_Landsat_2000_and_2023.svg) · [GitHub](../figures/Dubai_Zabeel_and_Mushrif_parks_vegetation_Landsat_2000_and_2023.svg)
 
 <p dir="rtl" lang="ar">الغطاء النباتي حول موقعي حديقتي زعبيل ومشرف في دبي في عامي 2000 و2023</p>
 
@@ -153,7 +153,7 @@ Matching 7.2 × 3.84 km windows around the present-day sites of Zabeel Park and 
 
 [![Vegetation around Dubai Creek Golf and Yacht Club, Emirates Golf Club and Jumeirah Golf Estates in 2023](../previews/Dubai_Creek_Emirates_and_Jumeirah_golf_courses_vegetation_Landsat_2023.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Creek_Emirates_and_Jumeirah_golf_courses_vegetation_Landsat_2023.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Creek_Emirates_and_Jumeirah_golf_courses_vegetation_Landsat_2023.svg) · [File on GitHub](../figures/Dubai_Creek_Emirates_and_Jumeirah_golf_courses_vegetation_Landsat_2023.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Creek_Emirates_and_Jumeirah_golf_courses_vegetation_Landsat_2023.svg) · [GitHub](../figures/Dubai_Creek_Emirates_and_Jumeirah_golf_courses_vegetation_Landsat_2023.svg)
 
 <p dir="rtl" lang="ar">الغطاء النباتي حول ثلاثة ملاعب للغولف في دبي عام 2023</p>
 
@@ -172,7 +172,7 @@ Dubai Creek Golf and Yacht Club, Emirates Golf Club and Jumeirah Golf Estates at
 
 [![Vegetation around Meydan Racecourse, Dubai, mapped with Landsat and ESA WorldCover in 2021](../previews/Meydan_Racecourse_Dubai_Landsat_and_WorldCover_vegetation_2021.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Meydan_Racecourse_Dubai_Landsat_and_WorldCover_vegetation_2021.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Meydan_Racecourse_Dubai_Landsat_and_WorldCover_vegetation_2021.svg) · [File on GitHub](../figures/Meydan_Racecourse_Dubai_Landsat_and_WorldCover_vegetation_2021.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Meydan_Racecourse_Dubai_Landsat_and_WorldCover_vegetation_2021.svg) · [GitHub](../figures/Meydan_Racecourse_Dubai_Landsat_and_WorldCover_vegetation_2021.svg)
 
 <p dir="rtl" lang="ar">الغطاء النباتي حول مضمار ميدان في دبي وفق بيانات لاندسات وورلد كوفر لعام 2021</p>
 
@@ -191,7 +191,7 @@ The same 3.6 km square around Meydan Racecourse in Dubai. The left panel uses La
 
 [![Dubai South, the Expo 2020 site and Al Maktoum International Airport near Jebel Ali in 2021](../previews/Dubai_South_Expo_2020_Al_Maktoum_Airport_and_Jebel_Ali_map_2021.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_South_Expo_2020_Al_Maktoum_Airport_and_Jebel_Ali_map_2021.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_South_Expo_2020_Al_Maktoum_Airport_and_Jebel_Ali_map_2021.svg) · [File on GitHub](../figures/Dubai_South_Expo_2020_Al_Maktoum_Airport_and_Jebel_Ali_map_2021.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_South_Expo_2020_Al_Maktoum_Airport_and_Jebel_Ali_map_2021.svg) · [GitHub](../figures/Dubai_South_Expo_2020_Al_Maktoum_Airport_and_Jebel_Ali_map_2021.svg)
 
 <p dir="rtl" lang="ar">دبي الجنوب وموقع إكسبو 2020 ومطار آل مكتوم الدولي قرب جبل علي عام 2021</p>
 

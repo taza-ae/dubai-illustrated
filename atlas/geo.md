@@ -8,7 +8,7 @@ Distance, direction and map projection change the view from Dubai. Compare latit
 
 [![World map centred on Dubai with geodesic distances and initial bearings to twelve cities](../previews/World_azimuthal_equidistant_projection_centred_on_Dubai.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/World_azimuthal_equidistant_projection_centred_on_Dubai.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/World_azimuthal_equidistant_projection_centred_on_Dubai.svg) · [File on GitHub](../figures/World_azimuthal_equidistant_projection_centred_on_Dubai.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:World_azimuthal_equidistant_projection_centred_on_Dubai.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/World_azimuthal_equidistant_projection_centred_on_Dubai.svg) · [GitHub](../figures/World_azimuthal_equidistant_projection_centred_on_Dubai.svg) · [Commons](https://commons.wikimedia.org/wiki/File:World_azimuthal_equidistant_projection_centred_on_Dubai.svg)
 
 World map centred on Dubai with geodesic distances and initial bearings to twelve cities
 
@@ -29,7 +29,7 @@ Original cartography by Taza. [Natural Earth](https://www.naturalearthdata.com/)
 
 [![Orthographic hemisphere centred on Dubai with the radial effect of foreshortening](../previews/Dubai_centred_orthographic_projection_and_radial_foreshortening.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_centred_orthographic_projection_and_radial_foreshortening.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_centred_orthographic_projection_and_radial_foreshortening.svg) · [File on GitHub](../figures/Dubai_centred_orthographic_projection_and_radial_foreshortening.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_centred_orthographic_projection_and_radial_foreshortening.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_centred_orthographic_projection_and_radial_foreshortening.svg) · [GitHub](../figures/Dubai_centred_orthographic_projection_and_radial_foreshortening.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_centred_orthographic_projection_and_radial_foreshortening.svg)
 
 Orthographic hemisphere centred on Dubai with the radial effect of foreshortening
 
@@ -50,7 +50,7 @@ Original cartography by Taza. [Natural Earth](https://www.naturalearthdata.com/)
 
 [![Capitals of the seven emirates of the UAE in relation to the Hajar Mountains](../previews/Seven_emirate_capitals_of_the_UAE_and_Hajar_Mountains.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Seven_emirate_capitals_of_the_UAE_and_Hajar_Mountains.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Seven_emirate_capitals_of_the_UAE_and_Hajar_Mountains.svg) · [File on GitHub](../figures/Seven_emirate_capitals_of_the_UAE_and_Hajar_Mountains.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Seven_emirate_capitals_of_the_UAE_and_Hajar_Mountains.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Seven_emirate_capitals_of_the_UAE_and_Hajar_Mountains.svg) · [GitHub](../figures/Seven_emirate_capitals_of_the_UAE_and_Hajar_Mountains.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Seven_emirate_capitals_of_the_UAE_and_Hajar_Mountains.svg)
 
 Capitals of the seven emirates of the UAE in relation to the Hajar Mountains
 
@@ -71,7 +71,7 @@ Original cartography by Taza. [NOAA National Centers for Environmental Informati
 
 [![Distances between Dubai, Abu Dhabi, Doha, Manama, Riyadh and Muscat on the WGS 84 ellipsoid](../previews/Six_Gulf_cities_geodesic_distance_matrix_Dubai_Abu_Dhabi_Doha_Manama_Riyadh_Muscat.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Six_Gulf_cities_geodesic_distance_matrix_Dubai_Abu_Dhabi_Doha_Manama_Riyadh_Muscat.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Six_Gulf_cities_geodesic_distance_matrix_Dubai_Abu_Dhabi_Doha_Manama_Riyadh_Muscat.svg) · [File on GitHub](../figures/Six_Gulf_cities_geodesic_distance_matrix_Dubai_Abu_Dhabi_Doha_Manama_Riyadh_Muscat.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Six_Gulf_cities_geodesic_distance_matrix_Dubai_Abu_Dhabi_Doha_Manama_Riyadh_Muscat.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Six_Gulf_cities_geodesic_distance_matrix_Dubai_Abu_Dhabi_Doha_Manama_Riyadh_Muscat.svg) · [GitHub](../figures/Six_Gulf_cities_geodesic_distance_matrix_Dubai_Abu_Dhabi_Doha_Manama_Riyadh_Muscat.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Six_Gulf_cities_geodesic_distance_matrix_Dubai_Abu_Dhabi_Doha_Manama_Riyadh_Muscat.svg)
 
 Distances between Dubai, Abu Dhabi, Doha, Manama, Riyadh and Muscat on the WGS 84 ellipsoid
 
@@ -92,7 +92,7 @@ Original cartography by Taza. [NOAA National Centers for Environmental Informati
 
 [![Dubai and five other cities near the 25th parallel north at a common scale](../previews/Cities_near_25_degrees_north_Dubai_Miami_Taipei_Karachi_Luxor_Monterrey.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Cities_near_25_degrees_north_Dubai_Miami_Taipei_Karachi_Luxor_Monterrey.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Cities_near_25_degrees_north_Dubai_Miami_Taipei_Karachi_Luxor_Monterrey.svg) · [File on GitHub](../figures/Cities_near_25_degrees_north_Dubai_Miami_Taipei_Karachi_Luxor_Monterrey.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cities_near_25_degrees_north_Dubai_Miami_Taipei_Karachi_Luxor_Monterrey.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Cities_near_25_degrees_north_Dubai_Miami_Taipei_Karachi_Luxor_Monterrey.svg) · [GitHub](../figures/Cities_near_25_degrees_north_Dubai_Miami_Taipei_Karachi_Luxor_Monterrey.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Cities_near_25_degrees_north_Dubai_Miami_Taipei_Karachi_Luxor_Monterrey.svg)
 
 Dubai and five other cities near the 25th parallel north at a common scale
 
@@ -113,7 +113,7 @@ Original cartography by Taza. [Natural Earth](https://www.naturalearthdata.com/)
 
 [![Qibla in Dubai from the initial great-circle bearing to the Kaaba in Mecca](../previews/Qibla_from_Dubai_to_the_Kaaba_great_circle_and_bearing.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Qibla_from_Dubai_to_the_Kaaba_great_circle_and_bearing.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Qibla_from_Dubai_to_the_Kaaba_great_circle_and_bearing.svg) · [File on GitHub](../figures/Qibla_from_Dubai_to_the_Kaaba_great_circle_and_bearing.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Qibla_from_Dubai_to_the_Kaaba_great_circle_and_bearing.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Qibla_from_Dubai_to_the_Kaaba_great_circle_and_bearing.svg) · [GitHub](../figures/Qibla_from_Dubai_to_the_Kaaba_great_circle_and_bearing.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Qibla_from_Dubai_to_the_Kaaba_great_circle_and_bearing.svg)
 
 Qibla in Dubai from the initial great-circle bearing to the Kaaba in Mecca
 
@@ -134,7 +134,7 @@ Original cartography by Taza. [Natural Earth](https://www.naturalearthdata.com/)
 
 [![Meridian distances from Dubai, Abu Dhabi and Al Ain to the Tropic of Cancer at approximately 23.44° N](../previews/Tropic_of_Cancer_distances_from_Dubai_Abu_Dhabi_and_Al_Ain.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Tropic_of_Cancer_distances_from_Dubai_Abu_Dhabi_and_Al_Ain.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Tropic_of_Cancer_distances_from_Dubai_Abu_Dhabi_and_Al_Ain.svg) · [File on GitHub](../figures/Tropic_of_Cancer_distances_from_Dubai_Abu_Dhabi_and_Al_Ain.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tropic_of_Cancer_distances_from_Dubai_Abu_Dhabi_and_Al_Ain.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Tropic_of_Cancer_distances_from_Dubai_Abu_Dhabi_and_Al_Ain.svg) · [GitHub](../figures/Tropic_of_Cancer_distances_from_Dubai_Abu_Dhabi_and_Al_Ain.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Tropic_of_Cancer_distances_from_Dubai_Abu_Dhabi_and_Al_Ain.svg)
 
 Meridian distances from Dubai, Abu Dhabi and Al Ain to the Tropic of Cancer at approximately 23.44° N
 
@@ -155,7 +155,7 @@ Original cartography by Taza. [NOAA National Centers for Environmental Informati
 
 [![UTM zones 39N and 40N and their central meridians around Dubai, Abu Dhabi and Liwa](../previews/UTM_grid_zones_39N_and_40N_in_the_United_Arab_Emirates.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/UTM_grid_zones_39N_and_40N_in_the_United_Arab_Emirates.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/UTM_grid_zones_39N_and_40N_in_the_United_Arab_Emirates.svg) · [File on GitHub](../figures/UTM_grid_zones_39N_and_40N_in_the_United_Arab_Emirates.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:UTM_grid_zones_39N_and_40N_in_the_United_Arab_Emirates.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/UTM_grid_zones_39N_and_40N_in_the_United_Arab_Emirates.svg) · [GitHub](../figures/UTM_grid_zones_39N_and_40N_in_the_United_Arab_Emirates.svg) · [Commons](https://commons.wikimedia.org/wiki/File:UTM_grid_zones_39N_and_40N_in_the_United_Arab_Emirates.svg)
 
 UTM zones 39N and 40N and their central meridians around Dubai, Abu Dhabi and Liwa
 
@@ -176,7 +176,7 @@ Original cartography by Taza. [Natural Earth](https://www.naturalearthdata.com/)
 
 [![The antipode of Dubai in the South Pacific near Ducie Island](../previews/Antipode_of_Dubai_near_Ducie_Island_South_Pacific.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Antipode_of_Dubai_near_Ducie_Island_South_Pacific.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Antipode_of_Dubai_near_Ducie_Island_South_Pacific.svg) · [File on GitHub](../figures/Antipode_of_Dubai_near_Ducie_Island_South_Pacific.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Antipode_of_Dubai_near_Ducie_Island_South_Pacific.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Antipode_of_Dubai_near_Ducie_Island_South_Pacific.svg) · [GitHub](../figures/Antipode_of_Dubai_near_Ducie_Island_South_Pacific.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Antipode_of_Dubai_near_Ducie_Island_South_Pacific.svg)
 
 The antipode of Dubai in the South Pacific near Ducie Island
 

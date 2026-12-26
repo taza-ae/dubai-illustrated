@@ -8,7 +8,7 @@ Explore the seabed between Dubai and Iran, compare two straits and place the isl
 
 [![Seabed profile across the Persian Gulf from near Dubai towards the coast of Iran](../previews/Persian_Gulf_seabed_profile_from_Dubai_towards_Iran.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Persian_Gulf_seabed_profile_from_Dubai_towards_Iran.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Persian_Gulf_seabed_profile_from_Dubai_towards_Iran.svg) · [File on GitHub](../figures/Persian_Gulf_seabed_profile_from_Dubai_towards_Iran.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Persian_Gulf_seabed_profile_from_Dubai_towards_Iran.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Persian_Gulf_seabed_profile_from_Dubai_towards_Iran.svg) · [GitHub](../figures/Persian_Gulf_seabed_profile_from_Dubai_towards_Iran.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Persian_Gulf_seabed_profile_from_Dubai_towards_Iran.svg)
 
 Seabed profile across the Persian Gulf from near Dubai towards the coast of Iran
 
@@ -29,7 +29,7 @@ Original cartography by Taza. [NOAA National Centers for Environmental Informati
 
 [![Depth and elevation across the Strait of Hormuz between Qeshm and Musandam](../previews/Strait_of_Hormuz_depth_and_relief_ETOPO_2022.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Strait_of_Hormuz_depth_and_relief_ETOPO_2022.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Strait_of_Hormuz_depth_and_relief_ETOPO_2022.svg) · [File on GitHub](../figures/Strait_of_Hormuz_depth_and_relief_ETOPO_2022.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_depth_and_relief_ETOPO_2022.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Strait_of_Hormuz_depth_and_relief_ETOPO_2022.svg) · [GitHub](../figures/Strait_of_Hormuz_depth_and_relief_ETOPO_2022.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_depth_and_relief_ETOPO_2022.svg)
 
 Depth and elevation across the Strait of Hormuz between Qeshm and Musandam
 
@@ -50,7 +50,7 @@ Original cartography by Taza. [NOAA National Centers for Environmental Informati
 
 [![Seabed depth and land elevation at the straits of Hormuz and Bab al-Mandab at a common scale](../previews/Straits_of_Hormuz_and_Bab_al_Mandab_comparative_bathymetry.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Straits_of_Hormuz_and_Bab_al_Mandab_comparative_bathymetry.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Straits_of_Hormuz_and_Bab_al_Mandab_comparative_bathymetry.svg) · [File on GitHub](../figures/Straits_of_Hormuz_and_Bab_al_Mandab_comparative_bathymetry.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Straits_of_Hormuz_and_Bab_al_Mandab_comparative_bathymetry.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Straits_of_Hormuz_and_Bab_al_Mandab_comparative_bathymetry.svg) · [GitHub](../figures/Straits_of_Hormuz_and_Bab_al_Mandab_comparative_bathymetry.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Straits_of_Hormuz_and_Bab_al_Mandab_comparative_bathymetry.svg)
 
 Seabed depth and land elevation at the straits of Hormuz and Bab al-Mandab at a common scale
 
@@ -71,7 +71,7 @@ Original cartography by Taza. [NOAA National Centers for Environmental Informati
 
 [![Mountains of the Musandam Peninsula and seabed at the Strait of Hormuz](../previews/Musandam_Peninsula_mountains_and_surrounding_seabed.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Musandam_Peninsula_mountains_and_surrounding_seabed.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Musandam_Peninsula_mountains_and_surrounding_seabed.svg) · [File on GitHub](../figures/Musandam_Peninsula_mountains_and_surrounding_seabed.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Musandam_Peninsula_mountains_and_surrounding_seabed.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Musandam_Peninsula_mountains_and_surrounding_seabed.svg) · [GitHub](../figures/Musandam_Peninsula_mountains_and_surrounding_seabed.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Musandam_Peninsula_mountains_and_surrounding_seabed.svg)
 
 Mountains of the Musandam Peninsula and seabed at the Strait of Hormuz
 
@@ -92,7 +92,7 @@ Original cartography by Taza. [NOAA National Centers for Environmental Informati
 
 [![Qeshm, Hengam, Larak and Hormuz islands and the depth of the surrounding sea](../previews/Qeshm_Hengam_Larak_and_Hormuz_islands_bathymetry_and_relief.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Qeshm_Hengam_Larak_and_Hormuz_islands_bathymetry_and_relief.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Qeshm_Hengam_Larak_and_Hormuz_islands_bathymetry_and_relief.svg) · [File on GitHub](../figures/Qeshm_Hengam_Larak_and_Hormuz_islands_bathymetry_and_relief.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Qeshm_Hengam_Larak_and_Hormuz_islands_bathymetry_and_relief.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Qeshm_Hengam_Larak_and_Hormuz_islands_bathymetry_and_relief.svg) · [GitHub](../figures/Qeshm_Hengam_Larak_and_Hormuz_islands_bathymetry_and_relief.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Qeshm_Hengam_Larak_and_Hormuz_islands_bathymetry_and_relief.svg)
 
 Qeshm, Hengam, Larak and Hormuz islands and the depth of the surrounding sea
 
@@ -113,7 +113,7 @@ Original cartography by Taza. [NOAA National Centers for Environmental Informati
 
 [![Bathymetry of the Persian Gulf and locations of Dubai and other coastal cities](../previews/Persian_Gulf_bathymetry_and_coastal_cities_ETOPO_2022.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Persian_Gulf_bathymetry_and_coastal_cities_ETOPO_2022.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Persian_Gulf_bathymetry_and_coastal_cities_ETOPO_2022.svg) · [File on GitHub](../figures/Persian_Gulf_bathymetry_and_coastal_cities_ETOPO_2022.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Persian_Gulf_bathymetry_and_coastal_cities_ETOPO_2022.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Persian_Gulf_bathymetry_and_coastal_cities_ETOPO_2022.svg) · [GitHub](../figures/Persian_Gulf_bathymetry_and_coastal_cities_ETOPO_2022.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Persian_Gulf_bathymetry_and_coastal_cities_ETOPO_2022.svg)
 
 Bathymetry of the Persian Gulf and locations of Dubai and other coastal cities
 
@@ -134,7 +134,7 @@ Original cartography by Taza. [NOAA National Centers for Environmental Informati
 
 [![Bathymetry near Bahrain, Qatar and the Hawar Islands in the Persian Gulf](../previews/Bahrain_Qatar_and_Gulf_of_Bahrain_shallow_water_bathymetry.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Bahrain_Qatar_and_Gulf_of_Bahrain_shallow_water_bathymetry.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Bahrain_Qatar_and_Gulf_of_Bahrain_shallow_water_bathymetry.svg) · [File on GitHub](../figures/Bahrain_Qatar_and_Gulf_of_Bahrain_shallow_water_bathymetry.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bahrain_Qatar_and_Gulf_of_Bahrain_shallow_water_bathymetry.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Bahrain_Qatar_and_Gulf_of_Bahrain_shallow_water_bathymetry.svg) · [GitHub](../figures/Bahrain_Qatar_and_Gulf_of_Bahrain_shallow_water_bathymetry.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Bahrain_Qatar_and_Gulf_of_Bahrain_shallow_water_bathymetry.svg)
 
 Bathymetry near Bahrain, Qatar and the Hawar Islands in the Persian Gulf
 
@@ -155,7 +155,7 @@ Original cartography by Taza. [NOAA National Centers for Environmental Informati
 
 [![The Gulf of Oman and the change in seabed depth between Dubai and Muscat](../previews/Gulf_of_Oman_bathymetry_from_Dubai_to_Muscat.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Gulf_of_Oman_bathymetry_from_Dubai_to_Muscat.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Gulf_of_Oman_bathymetry_from_Dubai_to_Muscat.svg) · [File on GitHub](../figures/Gulf_of_Oman_bathymetry_from_Dubai_to_Muscat.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gulf_of_Oman_bathymetry_from_Dubai_to_Muscat.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Gulf_of_Oman_bathymetry_from_Dubai_to_Muscat.svg) · [GitHub](../figures/Gulf_of_Oman_bathymetry_from_Dubai_to_Muscat.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Gulf_of_Oman_bathymetry_from_Dubai_to_Muscat.svg)
 
 The Gulf of Oman and the change in seabed depth between Dubai and Muscat
 
@@ -176,7 +176,7 @@ Original cartography by Taza. [NOAA National Centers for Environmental Informati
 
 [![Socotra and the submerged relief between the Arabian Peninsula and the Horn of Africa](../previews/Socotra_Gulf_of_Aden_and_Arabian_Sea_submarine_relief.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Socotra_Gulf_of_Aden_and_Arabian_Sea_submarine_relief.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Socotra_Gulf_of_Aden_and_Arabian_Sea_submarine_relief.svg) · [File on GitHub](../figures/Socotra_Gulf_of_Aden_and_Arabian_Sea_submarine_relief.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Socotra_Gulf_of_Aden_and_Arabian_Sea_submarine_relief.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Socotra_Gulf_of_Aden_and_Arabian_Sea_submarine_relief.svg) · [GitHub](../figures/Socotra_Gulf_of_Aden_and_Arabian_Sea_submarine_relief.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Socotra_Gulf_of_Aden_and_Arabian_Sea_submarine_relief.svg)
 
 Socotra and the submerged relief between the Arabian Peninsula and the Horn of Africa
 
@@ -197,7 +197,7 @@ Original cartography by Taza. [NOAA National Centers for Environmental Informati
 
 [![Locations of the straits of Hormuz, Bab al-Mandab, Malacca and Sunda in the Indian Ocean region](../previews/Indian_Ocean_straits_Hormuz_Bab_al_Mandab_Malacca_and_Sunda.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Indian_Ocean_straits_Hormuz_Bab_al_Mandab_Malacca_and_Sunda.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Indian_Ocean_straits_Hormuz_Bab_al_Mandab_Malacca_and_Sunda.svg) · [File on GitHub](../figures/Indian_Ocean_straits_Hormuz_Bab_al_Mandab_Malacca_and_Sunda.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Indian_Ocean_straits_Hormuz_Bab_al_Mandab_Malacca_and_Sunda.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Indian_Ocean_straits_Hormuz_Bab_al_Mandab_Malacca_and_Sunda.svg) · [GitHub](../figures/Indian_Ocean_straits_Hormuz_Bab_al_Mandab_Malacca_and_Sunda.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Indian_Ocean_straits_Hormuz_Bab_al_Mandab_Malacca_and_Sunda.svg)
 
 Locations of the straits of Hormuz, Bab al-Mandab, Malacca and Sunda in the Indian Ocean region
 

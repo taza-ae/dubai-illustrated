@@ -8,7 +8,7 @@ Find the terminal for a gate letter, compare distances between airports and expl
 
 [![Dubai International Airport terminals, gate letters and metro stations, December 2026](../previews/Dubai_International_Airport_terminals_gate_letters_and_metro_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_International_Airport_terminals_gate_letters_and_metro_2026.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_International_Airport_terminals_gate_letters_and_metro_2026.svg) · [File on GitHub](../figures/Dubai_International_Airport_terminals_gate_letters_and_metro_2026.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_International_Airport_terminals_gate_letters_and_metro_2026.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_International_Airport_terminals_gate_letters_and_metro_2026.svg) · [GitHub](../figures/Dubai_International_Airport_terminals_gate_letters_and_metro_2026.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_International_Airport_terminals_gate_letters_and_metro_2026.svg)
 
 Dubai International Airport terminals, gate letters and metro stations, December 2026
 
@@ -29,7 +29,7 @@ Original vector diagram by Taza from published facts. [Dubai Airports, terminals
 
 [![Dubai airport links via the Red Line and buses F55 and N55, December 2026](../previews/Dubai_airports_DXB_and_DWC_Red_Line_and_bus_connections_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_airports_DXB_and_DWC_Red_Line_and_bus_connections_2026.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_airports_DXB_and_DWC_Red_Line_and_bus_connections_2026.svg) · [File on GitHub](../figures/Dubai_airports_DXB_and_DWC_Red_Line_and_bus_connections_2026.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_airports_DXB_and_DWC_Red_Line_and_bus_connections_2026.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_airports_DXB_and_DWC_Red_Line_and_bus_connections_2026.svg) · [GitHub](../figures/Dubai_airports_DXB_and_DWC_Red_Line_and_bus_connections_2026.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_airports_DXB_and_DWC_Red_Line_and_bus_connections_2026.svg)
 
 Dubai airport links via the Red Line and buses F55 and N55, December 2026
 
@@ -50,7 +50,7 @@ Original vector diagram by Taza from published facts. [Dubai Airports, metro](ht
 
 [![Distances from Dubai International Airport to six other international airports in the UAE](../previews/UAE_international_airports_geodesic_distances_from_DXB.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/UAE_international_airports_geodesic_distances_from_DXB.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/UAE_international_airports_geodesic_distances_from_DXB.svg) · [File on GitHub](../figures/UAE_international_airports_geodesic_distances_from_DXB.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:UAE_international_airports_geodesic_distances_from_DXB.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/UAE_international_airports_geodesic_distances_from_DXB.svg) · [GitHub](../figures/UAE_international_airports_geodesic_distances_from_DXB.svg) · [Commons](https://commons.wikimedia.org/wiki/File:UAE_international_airports_geodesic_distances_from_DXB.svg)
 
 Distances from Dubai International Airport to six other international airports in the UAE
 
@@ -71,7 +71,7 @@ Original cartography by Taza. [NOAA National Centers for Environmental Informati
 
 [![The five busiest city markets at Dubai International Airport in 2025](../previews/Dubai_International_Airport_five_busiest_city_markets_2025.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_International_Airport_five_busiest_city_markets_2025.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_International_Airport_five_busiest_city_markets_2025.svg) · [File on GitHub](../figures/Dubai_International_Airport_five_busiest_city_markets_2025.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_International_Airport_five_busiest_city_markets_2025.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_International_Airport_five_busiest_city_markets_2025.svg) · [GitHub](../figures/Dubai_International_Airport_five_busiest_city_markets_2025.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_International_Airport_five_busiest_city_markets_2025.svg)
 
 The five busiest city markets at Dubai International Airport in 2025
 
@@ -92,7 +92,7 @@ City totals from [Dubai Airports, Fact File](https://media.dubaiairports.ae/down
 
 [![Annual passenger traffic at Dubai International Airport from 2017 to 2025](../previews/Dubai_International_Airport_passenger_traffic_2017-2025.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_International_Airport_passenger_traffic_2017-2025.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_International_Airport_passenger_traffic_2017-2025.svg) · [File on GitHub](../figures/Dubai_International_Airport_passenger_traffic_2017-2025.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_International_Airport_passenger_traffic_2017-2025.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_International_Airport_passenger_traffic_2017-2025.svg) · [GitHub](../figures/Dubai_International_Airport_passenger_traffic_2017-2025.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_International_Airport_passenger_traffic_2017-2025.svg)
 
 Annual passenger traffic at Dubai International Airport from 2017 to 2025
 
@@ -113,7 +113,7 @@ Original chart from reported annual totals. [Dubai Airports, Fact File](https://
 
 [![Great circle and rhumb line between Dubai and New York City on a Mercator map](../previews/Dubai_to_New_York_great_circle_and_rhumb_line_on_Mercator_map.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_to_New_York_great_circle_and_rhumb_line_on_Mercator_map.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_to_New_York_great_circle_and_rhumb_line_on_Mercator_map.svg) · [File on GitHub](../figures/Dubai_to_New_York_great_circle_and_rhumb_line_on_Mercator_map.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_to_New_York_great_circle_and_rhumb_line_on_Mercator_map.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_to_New_York_great_circle_and_rhumb_line_on_Mercator_map.svg) · [GitHub](../figures/Dubai_to_New_York_great_circle_and_rhumb_line_on_Mercator_map.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_to_New_York_great_circle_and_rhumb_line_on_Mercator_map.svg)
 
 Great circle and rhumb line between Dubai and New York City on a Mercator map
 
