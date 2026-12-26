@@ -62,23 +62,23 @@
 <path d="M839.0,527.0 1007.0,527.0 1003.7,659.4" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
 <circle cx="1003.71" cy="659.41" r="6.0" fill="#ffffff" stroke="#081629" stroke-width="2"/>
 <text x="839.0" y="519.0" font-size="22" fill="#ffffff" font-weight="700" text-anchor="start">Jebel Ali Port</text>
-<rect x="57.00" y="963.00" width="38.00" height="26.00" fill="#0e233d"/>
-<text x="106.0" y="988.0" font-size="24" fill="#ffffff" font-weight="600" text-anchor="start">&lt;1</text>
-<rect x="222.00" y="963.00" width="38.00" height="26.00" fill="#183456"/>
-<text x="271.0" y="988.0" font-size="24" fill="#ffffff" font-weight="600" text-anchor="start">1–&lt;3</text>
-<rect x="387.00" y="963.00" width="38.00" height="26.00" fill="#264e73"/>
-<text x="436.0" y="988.0" font-size="24" fill="#ffffff" font-weight="600" text-anchor="start">3–&lt;6</text>
-<rect x="552.00" y="963.00" width="38.00" height="26.00" fill="#346e8c"/>
-<text x="601.0" y="988.0" font-size="24" fill="#ffffff" font-weight="600" text-anchor="start">6–&lt;12</text>
-<rect x="717.00" y="963.00" width="38.00" height="26.00" fill="#54a2aa"/>
-<text x="766.0" y="988.0" font-size="24" fill="#ffffff" font-weight="600" text-anchor="start">12–&lt;25</text>
-<rect x="882.00" y="963.00" width="38.00" height="26.00" fill="#9cd2b9"/>
-<text x="931.0" y="988.0" font-size="24" fill="#ffffff" font-weight="600" text-anchor="start">25–&lt;50</text>
-<rect x="1047.00" y="963.00" width="38.00" height="26.00" fill="#f8da86"/>
-<text x="1096.0" y="988.0" font-size="24" fill="#ffffff" font-weight="600" text-anchor="start">50–&lt;100</text>
-<rect x="1212.00" y="963.00" width="38.00" height="26.00" fill="#ff9c43"/>
-<text x="1261.0" y="988.0" font-size="24" fill="#ffffff" font-weight="600" text-anchor="start">100–&lt;200</text>
-<rect x="1377.00" y="963.00" width="38.00" height="26.00" fill="#ffefe0"/>
-<text x="1426.0" y="988.0" font-size="24" fill="#ffffff" font-weight="600" text-anchor="start">≥200</text>
+<rect x="58.00" y="946.00" width="156.00" height="16.00" fill="#0e233d"/>
+<text x="136.0" y="994.0" font-size="23" fill="#ffffff" font-weight="600" text-anchor="middle">&lt;1</text>
+<rect x="224.00" y="946.00" width="156.00" height="16.00" fill="#183456"/>
+<text x="302.0" y="994.0" font-size="23" fill="#ffffff" font-weight="600" text-anchor="middle">1–&lt;3</text>
+<rect x="390.00" y="946.00" width="156.00" height="16.00" fill="#264e73"/>
+<text x="468.0" y="994.0" font-size="23" fill="#ffffff" font-weight="600" text-anchor="middle">3–&lt;6</text>
+<rect x="556.00" y="946.00" width="156.00" height="16.00" fill="#346e8c"/>
+<text x="634.0" y="994.0" font-size="23" fill="#ffffff" font-weight="600" text-anchor="middle">6–&lt;12</text>
+<rect x="722.00" y="946.00" width="156.00" height="16.00" fill="#54a2aa"/>
+<text x="800.0" y="994.0" font-size="23" fill="#ffffff" font-weight="600" text-anchor="middle">12–&lt;25</text>
+<rect x="888.00" y="946.00" width="156.00" height="16.00" fill="#9cd2b9"/>
+<text x="966.0" y="994.0" font-size="23" fill="#ffffff" font-weight="600" text-anchor="middle">25–&lt;50</text>
+<rect x="1054.00" y="946.00" width="156.00" height="16.00" fill="#f8da86"/>
+<text x="1132.0" y="994.0" font-size="23" fill="#ffffff" font-weight="600" text-anchor="middle">50–&lt;100</text>
+<rect x="1220.00" y="946.00" width="156.00" height="16.00" fill="#ff9c43"/>
+<text x="1298.0" y="994.0" font-size="23" fill="#ffffff" font-weight="600" text-anchor="middle">100–&lt;200</text>
+<rect x="1386.00" y="946.00" width="156.00" height="16.00" fill="#ffefe0"/>
+<text x="1464.0" y="994.0" font-size="23" fill="#ffffff" font-weight="600" text-anchor="middle">≥200</text>
 <text x="56.0" y="1040.0" font-size="22" fill="#c3dce7" font-weight="400" text-anchor="start">VIIRS VNL V2  ·  Earth Observation Group / OpenLandMap     •     500 m sampling grid     •     Grid north up</text>
 </svg>
