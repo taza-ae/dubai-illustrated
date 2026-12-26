@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1020" viewBox="0 0 1560 1020" font-family="DejaVu Sans, Arial, sans-serif">
+<title>Dubai Tram  /  The Marina loop</title><desc>Dubai Tram stop sequence in December 2026. The one-way loop runs from Dubai Marina via Jumeirah Beach Residence 1 and 2, Jumeirah Lakes Towers and Dubai Marina Mall back to Dubai Marina. Stops 03 and 05 connect on foot with Red Line stations DMCC and Sobha Realty, respectively. Stop 09 is named Palm Jumeirah. Distances and directions on the ground are not depicted.</desc>
+<rect x="0" y="0" width="1560" height="1020" rx="0" fill="#ffffff"/>
+<text x="54" y="75" font-size="50" font-weight="700" text-anchor="start" fill="#152F41">Dubai Tram  /  The Marina loop</text>
+<text x="56" y="127" font-size="27" font-weight="400" text-anchor="start" fill="#486373">All 11 tram stops and both pedestrian interchanges with the Metro Red Line</text>
+<text x="1506" y="74" font-size="26" font-weight="700" text-anchor="end" fill="#486373">Dec 2026</text>
+<path d="M54 164 L1506 164" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M160 859 L1488 859" fill="none" stroke="#BC322F" stroke-width="20" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M230 625 L230 854" fill="none" stroke="#486373" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 12"/>
+<circle cx="230" cy="860" r="18" fill="#ffffff" stroke="#BC322F" stroke-width="9"/>
+<text x="258" y="819" font-size="26" font-weight="700" text-anchor="start" fill="#BC322F">R37</text>
+<text x="258" y="912" font-size="28" font-weight="700" text-anchor="start" fill="#152F41">DMCC</text>
+<path d="M845 625 L845 854" fill="none" stroke="#486373" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 12"/>
+<circle cx="845" cy="860" r="18" fill="#ffffff" stroke="#BC322F" stroke-width="9"/>
+<text x="873" y="819" font-size="26" font-weight="700" text-anchor="start" fill="#BC322F">R36</text>
+<text x="873" y="912" font-size="28" font-weight="700" text-anchor="start" fill="#152F41">Sobha Realty</text>
+<text x="1460" y="907" font-size="26" font-weight="700" text-anchor="end" fill="#BC322F">Metro  /  Red Line</text>
+<path d="M845 623 V406 Q845 348 787 348 H289 Q230 348 230 406 V623 H845" fill="none" stroke="#006D73" stroke-width="19" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M845 623 H1054 Q1110 623 1110 567 V229" fill="none" stroke="#006D73" stroke-width="19" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="670" cy="348" r="28" fill="#ffffff" stroke="#006D73" stroke-width="6"/>
+<text x="670" y="356" font-size="22" font-weight="700" text-anchor="middle" fill="#006D73">01</text>
+<text x="670" y="244" font-size="26" font-weight="700" text-anchor="middle" fill="#152F41">Jumeirah Beach</text>
+<text x="670" y="279" font-size="26" font-weight="700" text-anchor="middle" fill="#152F41">Residence 1</text>
+<circle cx="397" cy="348" r="28" fill="#ffffff" stroke="#006D73" stroke-width="6"/>
+<text x="397" y="356" font-size="22" font-weight="700" text-anchor="middle" fill="#006D73">02</text>
+<text x="397" y="244" font-size="26" font-weight="700" text-anchor="middle" fill="#152F41">Jumeirah Beach</text>
+<text x="397" y="279" font-size="26" font-weight="700" text-anchor="middle" fill="#152F41">Residence 2</text>
+<circle cx="230" cy="623" r="28" fill="#ffffff" stroke="#006D73" stroke-width="6"/>
+<text x="230" y="631" font-size="22" font-weight="700" text-anchor="middle" fill="#006D73">03</text>
+<text x="268" y="692" font-size="26" font-weight="700" text-anchor="start" fill="#152F41">Jumeirah Lakes</text>
+<text x="268" y="725" font-size="26" font-weight="700" text-anchor="start" fill="#152F41">Towers</text>
+<circle cx="531" cy="623" r="28" fill="#ffffff" stroke="#006D73" stroke-width="6"/>
+<text x="531" y="631" font-size="22" font-weight="700" text-anchor="middle" fill="#006D73">04</text>
+<text x="531" y="533" font-size="26" font-weight="700" text-anchor="middle" fill="#152F41">Dubai Marina</text>
+<text x="531" y="566" font-size="26" font-weight="700" text-anchor="middle" fill="#152F41">Mall</text>
+<circle cx="845" cy="623" r="28" fill="#ffffff" stroke="#006D73" stroke-width="6"/>
+<text x="845" y="631" font-size="22" font-weight="700" text-anchor="middle" fill="#006D73">05</text>
+<text x="883" y="693" font-size="26" font-weight="700" text-anchor="start" fill="#152F41">Dubai Marina</text>
+<text x="515" y="452" font-size="28" font-weight="400" text-anchor="middle" fill="#006D73">One-way loop</text>
+<path d="M-22 -22 L22 0 L-22 22 Z" fill="#006D73" transform="translate(845,460) rotate(-90)"/>
+<path d="M-10 -10 L10 0 L-10 10 Z" fill="#ffffff" transform="translate(845,460) rotate(-90)"/>
+<path d="M-22 -22 L22 0 L-22 22 Z" fill="#006D73" transform="translate(533,348) rotate(180)"/>
+<path d="M-10 -10 L10 0 L-10 10 Z" fill="#ffffff" transform="translate(533,348) rotate(180)"/>
+<path d="M-22 -22 L22 0 L-22 22 Z" fill="#006D73" transform="translate(230,445) rotate(90)"/>
+<path d="M-10 -10 L10 0 L-10 10 Z" fill="#ffffff" transform="translate(230,445) rotate(90)"/>
+<path d="M-22 -22 L22 0 L-22 22 Z" fill="#006D73" transform="translate(386,623) rotate(0)"/>
+<path d="M-10 -10 L10 0 L-10 10 Z" fill="#ffffff" transform="translate(386,623) rotate(0)"/>
+<path d="M-22 -22 L22 0 L-22 22 Z" fill="#006D73" transform="translate(691,623) rotate(0)"/>
+<path d="M-10 -10 L10 0 L-10 10 Z" fill="#ffffff" transform="translate(691,623) rotate(0)"/>
+<circle cx="1110" cy="579" r="26" fill="#ffffff" stroke="#006D73" stroke-width="5"/>
+<text x="1110" y="587" font-size="21" font-weight="700" text-anchor="middle" fill="#006D73">06</text>
+<text x="1155" y="588" font-size="27" font-weight="700" text-anchor="start" fill="#152F41">Marina Towers</text>
+<circle cx="1110" cy="509" r="26" fill="#ffffff" stroke="#006D73" stroke-width="5"/>
+<text x="1110" y="517" font-size="21" font-weight="700" text-anchor="middle" fill="#006D73">07</text>
+<text x="1155" y="518" font-size="27" font-weight="700" text-anchor="start" fill="#152F41">Mina Seyahi</text>
+<circle cx="1110" cy="439" r="26" fill="#ffffff" stroke="#006D73" stroke-width="5"/>
+<text x="1110" y="447" font-size="21" font-weight="700" text-anchor="middle" fill="#006D73">08</text>
+<text x="1155" y="448" font-size="27" font-weight="700" text-anchor="start" fill="#152F41">Media City</text>
+<circle cx="1110" cy="369" r="26" fill="#ffffff" stroke="#006D73" stroke-width="5"/>
+<text x="1110" y="377" font-size="21" font-weight="700" text-anchor="middle" fill="#006D73">09</text>
+<text x="1155" y="378" font-size="27" font-weight="700" text-anchor="start" fill="#152F41">Palm Jumeirah</text>
+<circle cx="1110" cy="299" r="26" fill="#ffffff" stroke="#006D73" stroke-width="5"/>
+<text x="1110" y="307" font-size="21" font-weight="700" text-anchor="middle" fill="#006D73">10</text>
+<text x="1155" y="308" font-size="27" font-weight="700" text-anchor="start" fill="#152F41">Knowledge Village</text>
+<circle cx="1110" cy="229" r="26" fill="#ffffff" stroke="#006D73" stroke-width="5"/>
+<text x="1110" y="237" font-size="21" font-weight="700" text-anchor="middle" fill="#006D73">11</text>
+<text x="1155" y="238" font-size="27" font-weight="700" text-anchor="start" fill="#152F41">Al Sufouh</text>
+<text x="1138" y="687" font-size="29" font-weight="700" text-anchor="start" fill="#006D73">Dubai Tram</text>
+<path d="M54 932 L1506 932" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="985" font-size="24" font-weight="400" text-anchor="start" fill="#486373">Schematic stop order. Dotted lines show connections on foot. The loop is shown in its operating direction.</text>
+</svg>

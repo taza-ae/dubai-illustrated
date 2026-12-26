@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1120" viewBox="0 0 1560 1120" font-family="DejaVu Sans, Arial, sans-serif">
+<title>Dubai Metro and Tram  /  Annual ridership</title><desc>Annual Dubai Metro and Dubai Tram ridership from 2018 through 2025. Values are annual passenger trips in millions as reported in public statements by the Dubai Roads and Transport Authority. They are not unique individuals or sums of individual station counts. Each panel has a separate linear scale with a zero baseline.</desc>
+<rect x="0" y="0" width="1560" height="1120" rx="0" fill="#ffffff"/>
+<text x="54" y="75" font-size="50" font-weight="700" text-anchor="start" fill="#152F41">Dubai Metro and Tram  /  Annual ridership</text>
+<text x="56" y="127" font-size="27" font-weight="400" text-anchor="start" fill="#486373">Millions of passenger trips per year, as reported by the Roads and Transport Authority</text>
+<text x="1506" y="74" font-size="26" font-weight="700" text-anchor="end" fill="#486373">2018–2025</text>
+<path d="M54 164 L1506 164" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="51" y="372" font-size="35" font-weight="700" text-anchor="start" fill="#1752A4">Metro</text>
+<text x="52" y="414" font-size="24" font-weight="400" text-anchor="start" fill="#486373">million</text>
+<path d="M279 519.0 L1502 519.0" fill="none" stroke="#486373" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="256" y="528" font-size="25" font-weight="400" text-anchor="end" fill="#486373">0</text>
+<path d="M279 424.0 L1502 424.0" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="256" y="433" font-size="25" font-weight="400" text-anchor="end" fill="#486373">100</text>
+<path d="M279 329.0 L1502 329.0" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="256" y="338" font-size="25" font-weight="400" text-anchor="end" fill="#486373">200</text>
+<path d="M279 234.0 L1502 234.0" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="256" y="243" font-size="25" font-weight="400" text-anchor="end" fill="#486373">300</text>
+<rect x="304" y="324.82" width="96" height="194.18" rx="0" fill="#1752A4"/>
+<rect x="291" y="282.82" width="122" height="35" rx="0" fill="#ffffff"/>
+<text x="352" y="309.82" font-size="30" font-weight="700" text-anchor="middle" fill="#1752A4">204.4</text>
+<text x="352" y="567" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">2018</text>
+<rect x="458" y="326.169" width="96" height="192.831" rx="0" fill="#1752A4"/>
+<rect x="445" y="284.169" width="122" height="35" rx="0" fill="#ffffff"/>
+<text x="506" y="311.169" font-size="30" font-weight="700" text-anchor="middle" fill="#1752A4">202.98</text>
+<text x="506" y="567" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">2019</text>
+<rect x="612" y="411.052" width="96" height="107.948" rx="0" fill="#1752A4"/>
+<rect x="599" y="369.052" width="122" height="35" rx="0" fill="#ffffff"/>
+<text x="660" y="396.052" font-size="30" font-weight="700" text-anchor="middle" fill="#1752A4">113.63</text>
+<text x="660" y="567" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">2020</text>
+<rect x="766" y="375.265" width="96" height="143.735" rx="0" fill="#1752A4"/>
+<rect x="753" y="333.265" width="122" height="35" rx="0" fill="#ffffff"/>
+<text x="814" y="360.265" font-size="30" font-weight="700" text-anchor="middle" fill="#1752A4">151.3</text>
+<text x="814" y="567" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">2021</text>
+<rect x="920" y="305.155" width="96" height="213.845" rx="0" fill="#1752A4"/>
+<rect x="907" y="263.155" width="122" height="35" rx="0" fill="#ffffff"/>
+<text x="968" y="290.155" font-size="30" font-weight="700" text-anchor="middle" fill="#1752A4">225.1</text>
+<text x="968" y="567" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">2022</text>
+<rect x="1074" y="272" width="96" height="247" rx="0" fill="#1752A4"/>
+<rect x="1061" y="230" width="122" height="35" rx="0" fill="#ffffff"/>
+<text x="1122" y="257" font-size="30" font-weight="700" text-anchor="middle" fill="#1752A4">260</text>
+<text x="1122" y="567" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">2023</text>
+<rect x="1228" y="257.37" width="96" height="261.63" rx="0" fill="#1752A4"/>
+<rect x="1215" y="215.37" width="122" height="35" rx="0" fill="#ffffff"/>
+<text x="1276" y="242.37" font-size="30" font-weight="700" text-anchor="middle" fill="#1752A4">275.4</text>
+<text x="1276" y="567" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">2024</text>
+<rect x="1382" y="239.035" width="96" height="279.965" rx="0" fill="#1752A4"/>
+<rect x="1369" y="197.035" width="122" height="35" rx="0" fill="#ffffff"/>
+<text x="1430" y="224.035" font-size="30" font-weight="700" text-anchor="middle" fill="#1752A4">294.7</text>
+<text x="1430" y="567" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">2025</text>
+<text x="51" y="786" font-size="35" font-weight="700" text-anchor="start" fill="#006C73">Tram</text>
+<text x="52" y="828" font-size="24" font-weight="400" text-anchor="start" fill="#486373">million</text>
+<path d="M279 933.0 L1502 933.0" fill="none" stroke="#486373" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="256" y="942" font-size="25" font-weight="400" text-anchor="end" fill="#486373">0</text>
+<path d="M279 861.75 L1502 861.75" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="256" y="870.75" font-size="25" font-weight="400" text-anchor="end" fill="#486373">2.5</text>
+<path d="M279 790.5 L1502 790.5" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="256" y="799.5" font-size="25" font-weight="400" text-anchor="end" fill="#486373">5</text>
+<path d="M279 719.25 L1502 719.25" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="256" y="728.25" font-size="25" font-weight="400" text-anchor="end" fill="#486373">7.5</text>
+<path d="M279 648.0 L1502 648.0" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="256" y="657" font-size="25" font-weight="400" text-anchor="end" fill="#486373">10</text>
+<rect x="304" y="750.6" width="96" height="182.4" rx="0" fill="#006C73"/>
+<rect x="291" y="708.6" width="122" height="35" rx="0" fill="#ffffff"/>
+<text x="352" y="735.6" font-size="30" font-weight="700" text-anchor="middle" fill="#006C73">6.4</text>
+<text x="352" y="981" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">2018</text>
+<rect x="458" y="747.465" width="96" height="185.535" rx="0" fill="#006C73"/>
+<rect x="445" y="705.465" width="122" height="35" rx="0" fill="#ffffff"/>
+<text x="506" y="732.465" font-size="30" font-weight="700" text-anchor="middle" fill="#006C73">6.51</text>
+<text x="506" y="981" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">2019</text>
+<rect x="612" y="828.975" width="96" height="104.025" rx="0" fill="#006C73"/>
+<rect x="599" y="786.975" width="122" height="35" rx="0" fill="#ffffff"/>
+<text x="660" y="813.975" font-size="30" font-weight="700" text-anchor="middle" fill="#006C73">3.65</text>
+<text x="660" y="981" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">2020</text>
+<rect x="766" y="780.81" width="96" height="152.19" rx="0" fill="#006C73"/>
+<rect x="753" y="738.81" width="122" height="35" rx="0" fill="#ffffff"/>
+<text x="814" y="765.81" font-size="30" font-weight="700" text-anchor="middle" fill="#006C73">5.34</text>
+<text x="814" y="981" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">2021</text>
+<rect x="920" y="719.25" width="96" height="213.75" rx="0" fill="#006C73"/>
+<rect x="907" y="677.25" width="122" height="35" rx="0" fill="#ffffff"/>
+<text x="968" y="704.25" font-size="30" font-weight="700" text-anchor="middle" fill="#006C73">7.5</text>
+<text x="968" y="981" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">2022</text>
+<rect x="1074" y="681.06" width="96" height="251.94" rx="0" fill="#006C73"/>
+<rect x="1061" y="639.06" width="122" height="35" rx="0" fill="#ffffff"/>
+<text x="1122" y="666.06" font-size="30" font-weight="700" text-anchor="middle" fill="#006C73">8.84</text>
+<text x="1122" y="981" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">2023</text>
+<rect x="1228" y="665.1" width="96" height="267.9" rx="0" fill="#006C73"/>
+<rect x="1215" y="623.1" width="122" height="35" rx="0" fill="#ffffff"/>
+<text x="1276" y="650.1" font-size="30" font-weight="700" text-anchor="middle" fill="#006C73">9.4</text>
+<text x="1276" y="981" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">2024</text>
+<rect x="1382" y="650.85" width="96" height="282.15" rx="0" fill="#006C73"/>
+<rect x="1369" y="608.85" width="122" height="35" rx="0" fill="#ffffff"/>
+<text x="1430" y="635.85" font-size="30" font-weight="700" text-anchor="middle" fill="#006C73">9.9</text>
+<text x="1430" y="981" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">2025</text>
+<path d="M54 1032 L1506 1032" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="1085" font-size="24" font-weight="400" text-anchor="start" fill="#486373">The two charts use different vertical scales. Both scales start at zero.</text>
+</svg>

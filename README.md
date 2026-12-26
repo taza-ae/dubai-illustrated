@@ -1,10 +1,68 @@
 # Dubai illustrated
 
-Ten editable illustrations by [Taza](https://taza.ae/), with captions in English, Arabic and Russian. Follow the shoreline before and after dredging, trace the air through a wind tower, or print a working sundial for Dubai.
+40 editable maps, diagrams and charts by [Taza](https://taza.ae/). Compare Dubai’s two palm islands at the same scale, see what changed along the coast or follow a cross-section through the Hajar Mountains. Each illustration has captions in English, Arabic and Russian.
 
-[Download the SVG files](figures/) · [Multilingual catalogue](catalogue.csv) · [Licence and attribution](LICENSE.md)
+[Browse all SVGs](figures/) · [Download catalogue with file links](catalogue.csv) · [Licence and source credits](LICENSE.md)
 
-All ten illustrations are released under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent that copyright applies. Credit Taza, link to the licence and note changes. Retain the source notices for the maps and climate chart. The architectural drawings illustrate building types and do not reproduce measured plans of individual properties.
+Reuse and adapt under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit Taza, link to the licence, indicate changes and retain the applicable source notices. The transport diagrams show selected connections as of December 2026. Consult the operator for current travel information.
+
+## [City growth, the Burj Khalifa and air travel](atlas/city.md)
+
+[![Satellite measurements of nighttime radiance around Dubai in 2015 and 2024](figures/Dubai_and_nearby_cities_VIIRS_night_lights_2015_and_2024.svg)](atlas/city.md) | [![Built-up surface around Dubai in 1990, 2000 and 2020 from the Global Human Settlement Layer](figures/Dubai_built_up_surface_GHSL_1990_2000_2020.svg)](atlas/city.md)
+:---: | :---:
+
+- [Satellite measurements of nighttime radiance around Dubai in 2015 and 2024](figures/Dubai_and_nearby_cities_VIIRS_night_lights_2015_and_2024.svg)
+- [Built-up surface around Dubai in 1990, 2000 and 2020 from the Global Human Settlement Layer](figures/Dubai_built_up_surface_GHSL_1990_2000_2020.svg)
+- [Dry-season vegetation near the Dubai coast in 1990 and 2023 from Landsat](figures/Dubai_coastal_vegetation_Landsat_1990_and_2023.svg)
+- [Annual passenger traffic at Dubai International Airport from 2017 to 2025](figures/Dubai_International_Airport_passenger_traffic_2017-2025.svg)
+- [The five busiest city markets at Dubai International Airport in 2025](figures/Dubai_International_Airport_five_busiest_city_markets_2025.svg)
+- [Burj Khalifa construction milestones in Dubai and the levels reached between 2004 and 2010](figures/Burj_Khalifa_construction_timeline_and_levels_2004-2010.svg)
+- [Geometric horizon distances at the 452 m and 555 m observation heights of Burj Khalifa](figures/Burj_Khalifa_geometric_horizon_from_observation_decks.svg)
+
+## [Islands, creeks and the waterfront](atlas/islands.md)
+
+[![Palm Jebel Ali and Palm Jumeirah at the same scale in Dubai, 2026](figures/Palm_Jebel_Ali_and_Palm_Jumeirah_at_the_same_scale_2026.svg)](atlas/islands.md) | [![Reclaimed land at The World archipelago in Dubai grouped by patch area, 2026](figures/The_World_Dubai_reclaimed_land_by_patch_area_2026.svg)](atlas/islands.md)
+:---: | :---:
+
+- [Palm Jebel Ali and Palm Jumeirah at the same scale in Dubai, 2026](figures/Palm_Jebel_Ali_and_Palm_Jumeirah_at_the_same_scale_2026.svg)
+- [Reclaimed land at The World archipelago in Dubai grouped by patch area, 2026](figures/The_World_Dubai_reclaimed_land_by_patch_area_2026.svg)
+- [Palm Jumeirah in Dubai, with the trunk, fronds and two openings in the crescent](figures/Palm_Jumeirah_trunk_fronds_and_crescent_map_2026.svg)
+- [Palm Jumeirah fronds at 10 m and 30 m resolution in Dubai, 2026](figures/Palm_Jumeirah_fronds_Sentinel_2_and_Landsat_pixel_sizes_2026.svg)
+- [Dubai Islands off Deira between Dubai Creek and Al Mamzar, 2026](figures/Dubai_Islands_Deira_and_Al_Mamzar_location_map_2026.svg)
+- [Dubai Creek and the Dubai Water Canal through Ras Al Khor and Business Bay, 2026](figures/Dubai_Creek_Business_Bay_and_Dubai_Water_Canal_map_2026.svg)
+- [Location of artificial islands and major ports along the coast of Dubai, 2026](figures/Dubai_artificial_islands_and_ports_overview_map_2026.svg)
+- [Distances from the Burj Khalifa to six Dubai landmarks, with 5 km rings](figures/Burj_Khalifa_distances_to_Dubai_landmarks_map_2026.svg)
+
+## [Airport terminals and public transport](atlas/transport.md)
+
+[![Dubai International Airport terminals, gate letters and metro stations, December 2026](figures/Dubai_International_Airport_terminals_gate_letters_and_metro_2026.svg)](atlas/transport.md) | [![Dubai airport links via the Red Line and buses F55 and N55, December 2026](figures/Dubai_airports_DXB_and_DWC_Red_Line_and_bus_connections_2026.svg)](atlas/transport.md)
+:---: | :---:
+
+- [Dubai International Airport terminals, gate letters and metro stations, December 2026](figures/Dubai_International_Airport_terminals_gate_letters_and_metro_2026.svg)
+- [Dubai airport links via the Red Line and buses F55 and N55, December 2026](figures/Dubai_airports_DXB_and_DWC_Red_Line_and_bus_connections_2026.svg)
+- [Dubai Tram, direction of the Marina loop and Metro interchanges, December 2026](figures/Dubai_Tram_Marina_loop_and_Metro_interchanges_2026.svg)
+- [Dubai Creek crossings between Union and BurJuman on the Red and Green lines, December 2026](figures/Dubai_Metro_Union_BurJuman_and_Creek_crossings_2026.svg)
+- [Proposed Dubai Metro Blue Line corridors and three interchanges, December 2026](figures/Dubai_Metro_Blue_Line_planned_corridors_and_interchanges_2026.svg)
+- [Dubai Metro station openings by year and line, 2009–2021](figures/Dubai_Metro_station_openings_by_year_2009-2021.svg)
+- [Annual ridership of Dubai Metro and Dubai Tram in millions, 2018–2025](figures/Dubai_Metro_and_Tram_annual_ridership_2018-2025.svg)
+
+## [Dubai, the Emirates and the Gulf](atlas/geo.md)
+
+[![Depth and elevation across the Strait of Hormuz between Qeshm and Musandam](figures/Strait_of_Hormuz_depth_and_relief_ETOPO_2022.svg)](atlas/geo.md) | [![Bathymetry of the Persian Gulf and locations of Dubai and other coastal cities](figures/Persian_Gulf_bathymetry_and_coastal_cities_ETOPO_2022.svg)](atlas/geo.md)
+:---: | :---:
+
+- [Depth and elevation across the Strait of Hormuz between Qeshm and Musandam](figures/Strait_of_Hormuz_depth_and_relief_ETOPO_2022.svg)
+- [Bathymetry of the Persian Gulf and locations of Dubai and other coastal cities](figures/Persian_Gulf_bathymetry_and_coastal_cities_ETOPO_2022.svg)
+- [Elevation profile from Dubai to Fujairah across the Hajar Mountains](figures/Dubai_to_Fujairah_Hajar_Mountains_elevation_profile.svg)
+- [Capitals of the seven emirates of the UAE in relation to the Hajar Mountains](figures/Seven_emirate_capitals_of_the_UAE_and_Hajar_Mountains.svg)
+- [Distances from Dubai International Airport to six other international airports in the UAE](figures/UAE_international_airports_geodesic_distances_from_DXB.svg)
+- [Meridian distances from Dubai, Abu Dhabi and Al Ain to the Tropic of Cancer at approximately 23.44° N](figures/Tropic_of_Cancer_distances_from_Dubai_Abu_Dhabi_and_Al_Ain.svg)
+- [World map centred on Dubai with geodesic distances and initial bearings to twelve cities](figures/World_azimuthal_equidistant_projection_centred_on_Dubai.svg)
+- [Locations of the straits of Hormuz, Bab al-Mandab, Malacca and Sunda in the Indian Ocean region](figures/Indian_Ocean_straits_Hormuz_Bab_al_Mandab_Malacca_and_Sunda.svg)
+
+## Shoreline history, traditional buildings, sun and climate
+
+The architectural drawings illustrate building types. They are schematic examples.
 
 ## Dubai Marina shoreline changes between 1999 and 2025
 

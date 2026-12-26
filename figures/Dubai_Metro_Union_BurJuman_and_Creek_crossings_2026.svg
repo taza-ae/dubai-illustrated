@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="970" viewBox="0 0 1560 970" font-family="DejaVu Sans, Arial, sans-serif">
+<title>Dubai Metro  /  Crossing Dubai Creek</title><desc>Schematic of Dubai Metro near Dubai Creek in December 2026. The Red Line serves Union and BurJuman consecutively. The Green Line serves five stations between the two interchanges, crossing from Al Ras to Al Ghubaiba. Arrows show line continuations. The creek is a diagrammatic divider between Deira and Bur Dubai. Station spacing and the shape of the waterway are schematic.</desc>
+<rect x="0" y="0" width="1560" height="970" rx="0" fill="#ffffff"/>
+<text x="54" y="75" font-size="50" font-weight="700" text-anchor="start" fill="#152F41">Dubai Metro  /  Crossing Dubai Creek</text>
+<text x="56" y="127" font-size="27" font-weight="400" text-anchor="start" fill="#486373">Union and BurJuman are served by both the Red and Green lines</text>
+<text x="1506" y="74" font-size="26" font-weight="700" text-anchor="end" fill="#486373">Dec 2026</text>
+<path d="M54 164 L1506 164" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="0" y="454" width="1560" height="132" rx="0" fill="#CAE8F3"/>
+<text x="560" y="537" font-size="40" font-weight="400" text-anchor="middle" fill="#14506C">Dubai Creek</text>
+<text x="1253" y="420" font-size="27" font-weight="700" text-anchor="end" fill="#486373">DEIRA</text>
+<text x="1253" y="632" font-size="27" font-weight="700" text-anchor="end" fill="#486373">BUR DUBAI</text>
+<path d="M1488 216 H1093 Q1064 216 1040 240 L970 310 H265 Q180 310 180 395 V638 Q180 723 265 723 H970 L1040 793 Q1064 817 1093 817 H1488" fill="none" stroke="#087354" stroke-width="20" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1488 351 H1043 Q1021 351 1004 334 L980 310 H971 V723 H980 L1004 699 Q1021 682 1043 682 H1488" fill="none" stroke="#BC322F" stroke-width="20" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-8 -8 L8 0 L-8 8 Z" fill="#ffffff" transform="translate(1484,216) rotate(0)"/>
+<text x="1448" y="263" font-size="25" font-weight="700" text-anchor="end" fill="#087354">towards e&amp;</text>
+<path d="M-8 -8 L8 0 L-8 8 Z" fill="#ffffff" transform="translate(1484,351) rotate(0)"/>
+<text x="1448" y="323" font-size="25" font-weight="700" text-anchor="end" fill="#BC322F">towards Centrepoint</text>
+<path d="M-8 -8 L8 0 L-8 8 Z" fill="#ffffff" transform="translate(1484,682) rotate(0)"/>
+<text x="1448" y="654" font-size="25" font-weight="700" text-anchor="end" fill="#BC322F">via ADCB</text>
+<path d="M-8 -8 L8 0 L-8 8 Z" fill="#ffffff" transform="translate(1484,817) rotate(0)"/>
+<text x="1448" y="789" font-size="25" font-weight="700" text-anchor="end" fill="#087354">towards Creek</text>
+<circle cx="753" cy="310" r="15" fill="#ffffff" stroke="#087354" stroke-width="7"/>
+<text x="753" y="246" font-size="28" font-weight="700" text-anchor="middle" fill="#152F41">Baniyas Square</text>
+<text x="753" y="278" font-size="24" font-weight="700" text-anchor="middle" fill="#087354">G21</text>
+<circle cx="467" cy="310" r="15" fill="#ffffff" stroke="#087354" stroke-width="7"/>
+<text x="467" y="246" font-size="28" font-weight="700" text-anchor="middle" fill="#152F41">Gold Souq</text>
+<text x="467" y="278" font-size="24" font-weight="700" text-anchor="middle" fill="#087354">G22</text>
+<circle cx="180" cy="389" r="15" fill="#ffffff" stroke="#087354" stroke-width="7"/>
+<text x="223" y="384" font-size="29" font-weight="700" text-anchor="start" fill="#152F41">Al Ras</text>
+<text x="223" y="417" font-size="24" font-weight="700" text-anchor="start" fill="#087354">G23</text>
+<circle cx="180" cy="642" r="15" fill="#ffffff" stroke="#087354" stroke-width="7"/>
+<text x="223" y="637" font-size="29" font-weight="700" text-anchor="start" fill="#152F41">Al Ghubaiba</text>
+<text x="223" y="670" font-size="24" font-weight="700" text-anchor="start" fill="#087354">G24</text>
+<circle cx="542" cy="723" r="15" fill="#ffffff" stroke="#087354" stroke-width="7"/>
+<text x="542" y="780" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">Sharaf DG</text>
+<text x="542" y="816" font-size="24" font-weight="700" text-anchor="middle" fill="#087354">G25</text>
+<circle cx="971" cy="310" r="31" fill="#ffffff" stroke="#152F41" stroke-width="9"/>
+<circle cx="971" cy="310" r="10" fill="#152F41" stroke="#152F41" stroke-width="0"/>
+<text x="915" y="391" font-size="36" font-weight="700" text-anchor="end" fill="#152F41">Union</text>
+<rect x="741.5" y="413" width="77" height="40" rx="10" fill="#BC322F"/>
+<text x="780" y="441.4" font-size="24" font-weight="700" text-anchor="middle" fill="#ffffff">R18</text>
+<rect x="832.5" y="413" width="77" height="40" rx="10" fill="#087354"/>
+<text x="871" y="441.4" font-size="24" font-weight="700" text-anchor="middle" fill="#ffffff">G20</text>
+<circle cx="971" cy="723" r="31" fill="#ffffff" stroke="#152F41" stroke-width="9"/>
+<circle cx="971" cy="723" r="10" fill="#152F41" stroke="#152F41" stroke-width="0"/>
+<text x="915" y="640" font-size="36" font-weight="700" text-anchor="end" fill="#152F41">BurJuman</text>
+<rect x="741.5" y="662" width="77" height="40" rx="10" fill="#BC322F"/>
+<text x="780" y="690.4" font-size="24" font-weight="700" text-anchor="middle" fill="#ffffff">R19</text>
+<rect x="832.5" y="662" width="77" height="40" rx="10" fill="#087354"/>
+<text x="871" y="690.4" font-size="24" font-weight="700" text-anchor="middle" fill="#ffffff">G26</text>
+<text x="180" y="252" font-size="29" font-weight="700" text-anchor="middle" fill="#087354">Green Line</text>
+<text x="1098" y="528" font-size="28" font-weight="700" text-anchor="middle" fill="#BC322F">Red Line</text>
+<path d="M54 882 L1506 882" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="935" font-size="24" font-weight="400" text-anchor="start" fill="#486373">Union to BurJuman   /   Red Line: no intermediate stop     •     Green Line: five intermediate stops</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="880" viewBox="0 0 1560 880" font-family="DejaVu Sans, Arial, sans-serif">
+<title>Dubai International Airport  /  DXB</title><desc>Departure gate letters at Dubai International Airport (DXB). Terminal 1 serves D gates, Terminal 2 serves F gates and Terminal 3 serves A, B and C gates. Dubai Metro Red Line stations R14 and R13 serve Terminals 1 and 3 respectively. Schematic grouping as of December 2026. No walking directions or connections between concourses are shown.</desc>
+<rect x="0" y="0" width="1560" height="880" rx="0" fill="#ffffff"/>
+<text x="54" y="75" font-size="50" font-weight="700" text-anchor="start" fill="#152F41">Dubai International Airport  /  DXB</text>
+<text x="56" y="127" font-size="27" font-weight="400" text-anchor="start" fill="#486373">Passenger terminals, departure gate letters and metro stations</text>
+<text x="1506" y="74" font-size="26" font-weight="700" text-anchor="end" fill="#486373">Dec 2026</text>
+<path d="M54 164 L1506 164" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="56" y="203" width="307" height="350" rx="20" fill="#E7F3F3"/>
+<rect x="386" y="203" width="304" height="350" rx="20" fill="#F0ECF7"/>
+<rect x="715" y="203" width="789" height="350" rx="20" fill="#EAF2FB"/>
+<path d="M210 307 L210 411" fill="none" stroke="#006C73" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="210" cy="299" r="62" fill="#006C73" stroke="#006C73" stroke-width="1"/>
+<text x="210" y="324" font-size="68" font-weight="700" text-anchor="middle" fill="#ffffff">D</text>
+<path d="M210 411 L210 456" fill="none" stroke="#006C73" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="210" y="509" font-size="40" font-weight="700" text-anchor="middle" fill="#006C73">Terminal 1</text>
+<path d="M538 307 L538 411" fill="none" stroke="#684593" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="538" cy="299" r="62" fill="#684593" stroke="#684593" stroke-width="1"/>
+<text x="538" y="324" font-size="68" font-weight="700" text-anchor="middle" fill="#ffffff">F</text>
+<path d="M538 411 L538 456" fill="none" stroke="#684593" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="538" y="509" font-size="40" font-weight="700" text-anchor="middle" fill="#684593">Terminal 2</text>
+<path d="M871 307 L871 411" fill="none" stroke="#1752A4" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M871 411 L1110 411" fill="none" stroke="#1752A4" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="871" cy="299" r="62" fill="#1752A4" stroke="#1752A4" stroke-width="1"/>
+<text x="871" y="324" font-size="68" font-weight="700" text-anchor="middle" fill="#ffffff">C</text>
+<path d="M1110 307 L1110 411" fill="none" stroke="#1752A4" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1110 411 L1110 411" fill="none" stroke="#1752A4" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1110" cy="299" r="62" fill="#1752A4" stroke="#1752A4" stroke-width="1"/>
+<text x="1110" y="324" font-size="68" font-weight="700" text-anchor="middle" fill="#ffffff">B</text>
+<path d="M1349 307 L1349 411" fill="none" stroke="#1752A4" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1349 411 L1110 411" fill="none" stroke="#1752A4" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1349" cy="299" r="62" fill="#1752A4" stroke="#1752A4" stroke-width="1"/>
+<text x="1349" y="324" font-size="68" font-weight="700" text-anchor="middle" fill="#ffffff">A</text>
+<path d="M1110 411 L1110 456" fill="none" stroke="#1752A4" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1110" y="509" font-size="40" font-weight="700" text-anchor="middle" fill="#1752A4">Terminal 3</text>
+<path d="M210 553 L210 669" fill="none" stroke="#486373" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 12"/>
+<path d="M1110 553 L1110 669" fill="none" stroke="#486373" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 12"/>
+<path d="M78 669 L1480 669" fill="none" stroke="#BC322F" stroke-width="21" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="210" cy="669" r="22" fill="#ffffff" stroke="#BC322F" stroke-width="10"/>
+<rect x="162.5" y="717.5" width="95" height="43" rx="10" fill="#BC322F"/>
+<text x="210" y="747.75" font-size="25" font-weight="700" text-anchor="middle" fill="#ffffff">R14</text>
+<circle cx="1110" cy="669" r="22" fill="#ffffff" stroke="#BC322F" stroke-width="10"/>
+<rect x="1062.5" y="717.5" width="95" height="43" rx="10" fill="#BC322F"/>
+<text x="1110" y="747.75" font-size="25" font-weight="700" text-anchor="middle" fill="#ffffff">R13</text>
+<text x="538" y="603" font-size="25" font-weight="400" text-anchor="middle" fill="#486373">No metro station</text>
+<text x="655" y="746" font-size="30" font-weight="700" text-anchor="middle" fill="#BC322F">Dubai Metro   /   Red Line</text>
+<path d="M-8 -8 L8 0 L-8 8 Z" fill="#ffffff" transform="translate(1478,669) rotate(0)"/>
+<path d="M-8 -8 L8 0 L-8 8 Z" fill="#ffffff" transform="translate(81,669) rotate(180)"/>
+<path d="M54 792 L1506 792" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="845" font-size="24" font-weight="400" text-anchor="start" fill="#486373">Gate letters are grouped by terminal. The diagram does not show walking routes or distances.</text>
+</svg>
