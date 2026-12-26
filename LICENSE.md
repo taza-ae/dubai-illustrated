@@ -2,7 +2,7 @@
 
 Taza (https://taza.ae/) releases all ten SVG files in the figures directory, their captions and the text of this repository under the [Creative Commons Attribution 4.0 International licence](https://creativecommons.org/licenses/by/4.0/). [Full licence](https://creativecommons.org/licenses/by/4.0/legalcode.en).
 
-Redistribution and adaptation are allowed, including commercial use. Credit Taza, link to the licence and indicate changes. This grant covers rights held by Taza. It does not create new restrictions on public domain material or purely algorithmic elements. OpenAI Codex assisted with Python and SVG code. This release does not cover the linked reference publications.
+Redistribution and adaptation are allowed, including commercial use. Credit Taza, link to the licence and indicate changes. This grant covers rights held by Taza. It does not create new restrictions on public domain material or purely algorithmic elements. This release does not cover the linked reference publications.
 
 Suggested credit for the collection — [Dubai illustrated](https://github.com/taza-ae/dubai-illustrated) by [Taza](https://taza.ae/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
