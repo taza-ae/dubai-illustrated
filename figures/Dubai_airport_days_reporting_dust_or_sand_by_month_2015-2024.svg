@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" font-family="Liberation Sans, Arial, sans-serif">
+<title>Dust and sand reports at Dubai airport</title><desc>Days with at least one WMO present weather code 06–09 or 30–35. The darker segment counts the subset with visibility at most 5 km during a qualifying report. Reporting gaps may lower the counts. A dust code alone does not imply a dust storm.</desc>
+<rect x="0.00" y="0.00" width="1600.00" height="1000.00" fill="#ffffff"/>
+<text x="60.00" y="82.00" fill="#102e42" text-anchor="start" font-weight="700" font-size="52">Dust and sand reports at Dubai airport</text>
+<text x="62.00" y="137.00" fill="#496573" text-anchor="start" font-weight="400" font-size="29">Average days per month with dust or sand codes     /     2015–2024</text>
+<polyline points="60.00,172.00 1540.00,172.00" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="149.00,795.00 1509.00,795.00" fill="none" stroke="#496573" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="129.00" y="804.00" fill="#496573" text-anchor="end" font-weight="400" font-size="25">0</text>
+<polyline points="149.00,707.50 1509.00,707.50" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="129.00" y="716.50" fill="#496573" text-anchor="end" font-weight="400" font-size="25">5</text>
+<polyline points="149.00,620.00 1509.00,620.00" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="129.00" y="629.00" fill="#496573" text-anchor="end" font-weight="400" font-size="25">10</text>
+<polyline points="149.00,532.50 1509.00,532.50" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="129.00" y="541.50" fill="#496573" text-anchor="end" font-weight="400" font-size="25">15</text>
+<polyline points="149.00,445.00 1509.00,445.00" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="129.00" y="454.00" fill="#496573" text-anchor="end" font-weight="400" font-size="25">20</text>
+<polyline points="149.00,357.50 1509.00,357.50" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="129.00" y="366.50" fill="#496573" text-anchor="end" font-weight="400" font-size="25">25</text>
+<polyline points="149.00,270.00 1509.00,270.00" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="129.00" y="279.00" fill="#496573" text-anchor="end" font-weight="400" font-size="25">30</text>
+<text x="205.67" y="843.00" fill="#102e42" text-anchor="700" font-weight="400" font-size="25">Jan</text>
+<text x="319.00" y="843.00" fill="#102e42" text-anchor="700" font-weight="400" font-size="25">Feb</text>
+<text x="432.33" y="843.00" fill="#102e42" text-anchor="700" font-weight="400" font-size="25">Mar</text>
+<text x="545.67" y="843.00" fill="#102e42" text-anchor="700" font-weight="400" font-size="25">Apr</text>
+<text x="659.00" y="843.00" fill="#102e42" text-anchor="700" font-weight="400" font-size="25">May</text>
+<text x="772.33" y="843.00" fill="#102e42" text-anchor="700" font-weight="400" font-size="25">Jun</text>
+<text x="885.67" y="843.00" fill="#102e42" text-anchor="700" font-weight="400" font-size="25">Jul</text>
+<text x="999.00" y="843.00" fill="#102e42" text-anchor="700" font-weight="400" font-size="25">Aug</text>
+<text x="1112.33" y="843.00" fill="#102e42" text-anchor="700" font-weight="400" font-size="25">Sep</text>
+<text x="1225.67" y="843.00" fill="#102e42" text-anchor="700" font-weight="400" font-size="25">Oct</text>
+<text x="1339.00" y="843.00" fill="#102e42" text-anchor="700" font-weight="400" font-size="25">Nov</text>
+<text x="1452.33" y="843.00" fill="#102e42" text-anchor="700" font-weight="400" font-size="25">Dec</text>
+<rect x="167.17" y="712.75" width="77.00" height="82.25" fill="#e3ac62"/>
+<rect x="280.50" y="695.25" width="77.00" height="99.75" fill="#e3ac62"/>
+<rect x="393.83" y="676.00" width="77.00" height="119.00" fill="#e3ac62"/>
+<rect x="507.17" y="655.00" width="77.00" height="140.00" fill="#e3ac62"/>
+<rect x="620.50" y="627.00" width="77.00" height="168.00" fill="#e3ac62"/>
+<rect x="733.83" y="523.75" width="77.00" height="271.25" fill="#e3ac62"/>
+<rect x="847.17" y="408.25" width="77.00" height="386.75" fill="#e3ac62"/>
+<rect x="960.50" y="453.75" width="77.00" height="341.25" fill="#e3ac62"/>
+<rect x="1073.83" y="544.75" width="77.00" height="250.25" fill="#e3ac62"/>
+<rect x="1187.17" y="609.50" width="77.00" height="185.50" fill="#e3ac62"/>
+<rect x="1300.50" y="709.25" width="77.00" height="85.75" fill="#e3ac62"/>
+<rect x="1413.83" y="721.50" width="77.00" height="73.50" fill="#e3ac62"/>
+<rect x="167.17" y="760.00" width="77.00" height="35.00" fill="#7b3531"/>
+<rect x="280.50" y="763.50" width="77.00" height="31.50" fill="#7b3531"/>
+<rect x="393.83" y="735.50" width="77.00" height="59.50" fill="#7b3531"/>
+<rect x="507.17" y="760.00" width="77.00" height="35.00" fill="#7b3531"/>
+<rect x="620.50" y="730.25" width="77.00" height="64.75" fill="#7b3531"/>
+<rect x="733.83" y="716.25" width="77.00" height="78.75" fill="#7b3531"/>
+<rect x="847.17" y="646.25" width="77.00" height="148.75" fill="#7b3531"/>
+<rect x="960.50" y="679.50" width="77.00" height="115.50" fill="#7b3531"/>
+<rect x="1073.83" y="719.75" width="77.00" height="75.25" fill="#7b3531"/>
+<rect x="1187.17" y="758.25" width="77.00" height="36.75" fill="#7b3531"/>
+<rect x="1300.50" y="772.25" width="77.00" height="22.75" fill="#7b3531"/>
+<rect x="1413.83" y="781.00" width="77.00" height="14.00" fill="#7b3531"/>
+<text x="205.67" y="694.75" fill="#102e42" text-anchor="middle" font-weight="700" font-size="25">4.7</text>
+<text x="319.00" y="677.25" fill="#102e42" text-anchor="middle" font-weight="700" font-size="25">5.7</text>
+<text x="432.33" y="658.00" fill="#102e42" text-anchor="middle" font-weight="700" font-size="25">6.8</text>
+<text x="545.67" y="637.00" fill="#102e42" text-anchor="middle" font-weight="700" font-size="25">8.0</text>
+<text x="659.00" y="609.00" fill="#102e42" text-anchor="middle" font-weight="700" font-size="25">9.6</text>
+<text x="772.33" y="505.75" fill="#102e42" text-anchor="middle" font-weight="700" font-size="25">15.5</text>
+<text x="885.67" y="390.25" fill="#102e42" text-anchor="middle" font-weight="700" font-size="25">22.1</text>
+<text x="999.00" y="435.75" fill="#102e42" text-anchor="middle" font-weight="700" font-size="25">19.5</text>
+<text x="1112.33" y="526.75" fill="#102e42" text-anchor="middle" font-weight="700" font-size="25">14.3</text>
+<text x="1225.67" y="591.50" fill="#102e42" text-anchor="middle" font-weight="700" font-size="25">10.6</text>
+<text x="1339.00" y="691.25" fill="#102e42" text-anchor="middle" font-weight="700" font-size="25">4.9</text>
+<text x="1452.33" y="703.50" fill="#102e42" text-anchor="middle" font-weight="700" font-size="25">4.2</text>
+<rect x="142.00" y="204.00" width="35.00" height="23.00" fill="#e3ac62"/>
+<text x="192.00" y="226.00" fill="#102e42" text-anchor="start" font-weight="700" font-size="26">All reported dust or sand days</text>
+<rect x="792.00" y="204.00" width="35.00" height="23.00" fill="#7b3531"/>
+<text x="842.00" y="226.00" fill="#102e42" text-anchor="start" font-weight="700" font-size="26">Of these, visibility ≤5 km during dust</text>
+<polyline points="60.00,922.00 1540.00,922.00" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="61.00" y="969.00" fill="#496573" text-anchor="start" font-weight="400" font-size="22">Dubai International Airport    /    NOAA ISD 41194099999    /    Taza, dubai-air    /    Report coverage varies</text>
+</svg>

@@ -267,3 +267,87 @@ The reclaimed outline of Al Marjan Island and the nearby mainland in Ras Al Khai
 Остров Аль-Марджан у берега Рас-эль-Хаймы и прилегающее побережье в 2021 году
 
 [Zanaga et al., ESA WorldCover 10 m 2021 v200](https://doi.org/10.5281/zenodo.7254221), [CC BY 4.0](https://esa-worldcover.org/en/data-access). © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. Reprojected, grouped, filtered and simplified. Reference points from Wikidata P625 (CC0). [Al Marjan Island](https://www.wikidata.org/wiki/Q4704385). Map grids, NW corner and source sampling interval in metres (UTM 40N) — E369950 N2843033, 10 m, 760 × 570.
+
+## Dubai Creek, the gold and spice souks of Deira and the historic Bur Dubai bank in 2026
+
+[![Dubai Creek, the gold and spice souks of Deira and the historic Bur Dubai bank in 2026](../figures/Old_Dubai_Creek_Deira_souks_and_Bur_Dubai_location_map_2026.svg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Old_Dubai_Creek_Deira_souks_and_Bur_Dubai_location_map_2026.svg)
+
+[Original](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Old_Dubai_Creek_Deira_souks_and_Bur_Dubai_location_map_2026.svg)
+
+Location of the Gold Souk and Spice Souk in Deira across the creek from Dubai Museum in Bur Dubai. DXB locates Dubai International Airport. The map uses water connected to the Gulf, with gaps under bridges. Points show locations only. Water masks from 10 m Sentinel-2 composites for 2026. Small patches are omitted. Bridges, shadows and narrow channels affect the outline. WGS 84 / UTM zone 40N, grid north up.
+
+خور دبي وسوقا الذهب والتوابل في ديرة وضفة بر دبي التاريخية عام 2026
+
+Дубай-Крик, рынки золота и специй в Дейре и исторический берег Бур-Дубая, 2026 год
+
+[Taza, dubai-coastline](https://github.com/taza-ae/dubai-coastline/blob/18215792f8324cc14956b702daf39e0f98d25e48/scripts/build.py) ([source scenes](https://github.com/taza-ae/dubai-coastline/blob/18215792f8324cc14956b702daf39e0f98d25e48/scenes.csv) · [method](https://github.com/taza-ae/dubai-coastline/blob/18215792f8324cc14956b702daf39e0f98d25e48/METHOD.md)). Contains modified Copernicus Sentinel data (2026). Reference points from Wikidata P625 (CC0). [Dubai Gold Souk](https://www.wikidata.org/wiki/Q5310547), [Dubai Spice Souk](https://www.wikidata.org/wiki/Q5310610), [Dubai Museum](https://www.wikidata.org/wiki/Q2125281), [Al Shindagha](https://www.wikidata.org/wiki/Q746705), [Dubai International Airport](https://www.wikidata.org/wiki/Q193439). Map grids, NW corner and source sampling interval in metres (UTM 40N) — E326810 N2797060, 10 m, 480 × 360 · E321700 N2800370, 10 m, 1780 × 1335.
+
+## Burj Al Arab, Jumeirah Beach Hotel and Wild Wadi Water Park on the coast of Dubai in 2026
+
+[![Burj Al Arab, Jumeirah Beach Hotel and Wild Wadi Water Park on the coast of Dubai in 2026](../figures/Burj_Al_Arab_and_Jumeirah_Beach_Hotel_shoreline_location_map_2026.svg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Burj_Al_Arab_and_Jumeirah_Beach_Hotel_shoreline_location_map_2026.svg)
+
+[Original](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Burj_Al_Arab_and_Jumeirah_Beach_Hotel_shoreline_location_map_2026.svg)
+
+Location of Burj Al Arab and nearby Jumeirah Beach Hotel and Wild Wadi Water Park, Dubai. The water mask includes only areas connected to the Gulf. No bridge or path survey is implied. Shadows around the building can register as water within the island boundary. Water masks from 10 m Sentinel-2 composites for 2026. Small patches are omitted. Bridges, shadows and narrow channels affect the outline. WGS 84 / UTM zone 40N, grid north up.
+
+برج العرب وفندق جميرا بيتش وحديقة وايلد وادي المائية على ساحل دبي في 2026
+
+Бурдж-эль-Араб, отель Jumeirah Beach и аквапарк Wild Wadi на побережье Дубая в 2026 году
+
+[Taza, dubai-coastline](https://github.com/taza-ae/dubai-coastline/blob/18215792f8324cc14956b702daf39e0f98d25e48/scripts/build.py) ([source scenes](https://github.com/taza-ae/dubai-coastline/blob/18215792f8324cc14956b702daf39e0f98d25e48/scenes.csv) · [method](https://github.com/taza-ae/dubai-coastline/blob/18215792f8324cc14956b702daf39e0f98d25e48/METHOD.md)). Contains modified Copernicus Sentinel data (2026). Reference points from Wikidata P625 (CC0). [Burj Al Arab](https://www.wikidata.org/wiki/Q62939), [Jumeirah Beach Hotel](https://www.wikidata.org/wiki/Q647585), [Wild Wadi Water Park](https://www.wikidata.org/wiki/Q200856). Map grids, NW corner and source sampling interval in metres (UTM 40N) — E316120 N2782630, 10 m, 224 × 168 · E306390 N2786020, 10 m, 1680 × 1260.
+
+## Vegetation around the sites of Zabeel and Mushrif parks in Dubai, 2000 and 2023
+
+[![Vegetation around the sites of Zabeel and Mushrif parks in Dubai, 2000 and 2023](../figures/Dubai_Zabeel_and_Mushrif_parks_vegetation_Landsat_2000_and_2023.svg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Zabeel_and_Mushrif_parks_vegetation_Landsat_2000_and_2023.svg)
+
+[Original](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Zabeel_and_Mushrif_parks_vegetation_Landsat_2000_and_2023.svg)
+
+Matching 7.2 × 3.84 km windows around the present-day sites of Zabeel Park and Mushrif Park. Green share includes all green pixels in the frame and cannot be interpreted as the percentage of vegetation within park boundaries. Earlier panels refer to the sites irrespective of when the parks opened. Dry-season Landsat median composites. Green classes show pixels with NDVI above 0.20 and MNDWI at most zero. Mixed pixels and seasonal differences affect the result. WGS 84 / UTM zone 40N, grid north up.
+
+الغطاء النباتي حول موقعي حديقتي زعبيل ومشرف في دبي في عامي 2000 و2023
+
+Растительность вокруг нынешних парков Забиль и Мушриф в Дубае в 2000 и 2023 годах
+
+[Taza, dubai-from-space](https://github.com/taza-ae/dubai-from-space/tree/20987379cd50a857e30bf7b1ee3e302910ec7164), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Landsat imagery courtesy of the U.S. Geological Survey. Reference points from Wikidata P625 (CC0). [Dubai Frame](https://www.wikidata.org/wiki/Q20386392), [Mushrif Park](https://www.wikidata.org/wiki/Q6630347). Map grids, NW corner and source sampling interval in metres (UTM 40N) — E324940 N2794020, 30 m, 240 × 128 · E324940 N2794020, 30 m, 240 × 128 · E340360 N2792010, 30 m, 240 × 128 · E340360 N2792010, 30 m, 240 × 128.
+
+## Vegetation around Dubai Creek Golf and Yacht Club, Emirates Golf Club and Jumeirah Golf Estates in 2023
+
+[![Vegetation around Dubai Creek Golf and Yacht Club, Emirates Golf Club and Jumeirah Golf Estates in 2023](../figures/Dubai_Creek_Emirates_and_Jumeirah_golf_courses_vegetation_Landsat_2023.svg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Creek_Emirates_and_Jumeirah_golf_courses_vegetation_Landsat_2023.svg)
+
+[Original](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Creek_Emirates_and_Jumeirah_golf_courses_vegetation_Landsat_2023.svg)
+
+Dubai Creek Golf and Yacht Club, Emirates Golf Club and Jumeirah Golf Estates at the same scale. Each green share is the fraction of green pixels in the full 4.8 km square. Golf courses, neighbouring residential gardens and nearby parks may all contribute. Dry-season Landsat median composites. Green classes show pixels with NDVI above 0.20 and MNDWI at most zero. Mixed pixels and seasonal differences affect the result. WGS 84 / UTM zone 40N, grid north up.
+
+الغطاء النباتي حول ثلاثة ملاعب للغولف في دبي عام 2023
+
+Растительность у гольф-клубов Dubai Creek, Emirates и Jumeirah Golf Estates в Дубае в 2023 году
+
+[Taza, dubai-from-space](https://github.com/taza-ae/dubai-from-space/tree/20987379cd50a857e30bf7b1ee3e302910ec7164), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Landsat imagery courtesy of the U.S. Geological Survey. Map grids, NW corner and source sampling interval in metres (UTM 40N) — E329590 N2794740, 30 m, 160 × 160 · E311830 N2777790, 30 m, 160 × 160 · E315790 N2771430, 30 m, 160 × 160.
+
+## Vegetation around Meydan Racecourse, Dubai, mapped with Landsat and ESA WorldCover in 2021
+
+[![Vegetation around Meydan Racecourse, Dubai, mapped with Landsat and ESA WorldCover in 2021](../figures/Meydan_Racecourse_Dubai_Landsat_and_WorldCover_vegetation_2021.svg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Meydan_Racecourse_Dubai_Landsat_and_WorldCover_vegetation_2021.svg)
+
+[Original](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Meydan_Racecourse_Dubai_Landsat_and_WorldCover_vegetation_2021.svg)
+
+The same 3.6 km square around Meydan Racecourse in Dubai. The left panel uses Landsat for May–October 2021. The right panel groups tree cover, shrubland, grassland, cropland and herbaceous wetland in WorldCover v200. Both use rounded grid alignment, with centres within one Landsat pixel. Differences between panels reflect class definitions, season and resolution. Dry-season Landsat median composites. Green classes show pixels with NDVI above 0.20 and MNDWI at most zero. Mixed pixels and seasonal differences affect the result. WGS 84 / UTM zone 40N, grid north up.
+
+الغطاء النباتي حول مضمار ميدان في دبي وفق بيانات لاندسات وورلد كوفر لعام 2021
+
+Растительность у ипподрома Мейдан в Дубае по данным Landsat и ESA WorldCover за 2021 год
+
+[Taza, dubai-from-space](https://github.com/taza-ae/dubai-from-space/tree/20987379cd50a857e30bf7b1ee3e302910ec7164), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Landsat imagery courtesy of the U.S. Geological Survey. [Zanaga et al., ESA WorldCover 10 m 2021 v200](https://doi.org/10.5281/zenodo.7254221), [CC BY 4.0](https://esa-worldcover.org/en/data-access). © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. Reprojected, grouped, filtered and simplified. Reference points from Wikidata P625 (CC0). [Meydan Racecourse](https://www.wikidata.org/wiki/Q7836567). Map grids, NW corner and source sampling interval in metres (UTM 40N) — E327850 N2784420, 30 m, 120 × 120 · E327854 N2784425, 10 m, 360 × 360.
+
+## Dubai South, the Expo 2020 site and Al Maktoum International Airport near Jebel Ali in 2021
+
+[![Dubai South, the Expo 2020 site and Al Maktoum International Airport near Jebel Ali in 2021](../figures/Dubai_South_Expo_2020_Al_Maktoum_Airport_and_Jebel_Ali_map_2021.svg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_South_Expo_2020_Al_Maktoum_Airport_and_Jebel_Ali_map_2021.svg)
+
+[Original](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_South_Expo_2020_Al_Maktoum_Airport_and_Jebel_Ali_map_2021.svg)
+
+Urban setting of the Expo 2020 site between Jebel Ali and Al Maktoum International Airport. The map represents the 2021 WorldCover epoch and predates subsequent development. No project boundaries are shown. Map percentages use all sampled cells of the main rectangle before smoothing. They do not describe administrative areas. Built-up includes roads. Vegetation includes crops and wetlands. Grouped ESA WorldCover classes for 2021. The source has nominal 10 m resolution. Maps are generalised, so narrow channels and small patches may disappear. WGS 84 / UTM zone 40N, grid north up.
+
+دبي الجنوب وموقع إكسبو 2020 ومطار آل مكتوم الدولي قرب جبل علي عام 2021
+
+Дубай-Саут, площадка Экспо-2020 и аэропорт Аль-Мактум рядом с Джебель-Али в 2021 году
+
+[Zanaga et al., ESA WorldCover 10 m 2021 v200](https://doi.org/10.5281/zenodo.7254221), [CC BY 4.0](https://esa-worldcover.org/en/data-access). © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. Reprojected, grouped, filtered and simplified. Reference points from Wikidata P625 (CC0). [Expo 2020](https://www.wikidata.org/wiki/Q2629370), [Al Maktoum International Airport](https://www.wikidata.org/wiki/Q1065223), [Dubai Parks and Resorts](https://www.wikidata.org/wiki/Q27890232). Map grids, NW corner and source sampling interval in metres (UTM 40N) — E297172 N2769107, 20 m, 1400 × 1050.

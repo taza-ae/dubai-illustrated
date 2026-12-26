@@ -323,3 +323,31 @@ The antipode of Dubai in the South Pacific near Ducie Island. An antipode has op
 Антипод Дубая в южной части Тихого океана близ острова Дюси.
 
 Original cartography by Taza. [Natural Earth](https://www.naturalearthdata.com/) land and populated places ([public domain](https://www.naturalearthdata.com/about/terms-of-use/)). City or feature points from [Wikidata P625](https://www.wikidata.org/wiki/Property:P625) (CC0, 26 December 2026 UTC). [Dubai](https://www.wikidata.org/wiki/Q612), [Pitcairn Island](https://www.wikidata.org/wiki/Q1779748), [Henderson Island (Pitcairn Islands)](https://www.wikidata.org/wiki/Q379759), [Ducie Island](https://www.wikidata.org/wiki/Q1122663).
+
+## Orthographic hemisphere centred on Dubai with the radial effect of foreshortening
+
+[![Orthographic hemisphere centred on Dubai with the radial effect of foreshortening](../figures/Dubai_centred_orthographic_projection_and_radial_foreshortening.svg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_centred_orthographic_projection_and_radial_foreshortening.svg)
+
+[Original](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_centred_orthographic_projection_and_radial_foreshortening.svg)
+
+Orthographic hemisphere centred on Dubai with the radial effect of foreshortening. Orthographic projection on a sphere centred at the Dubai reference point. Graticule interval 15 degrees. The equator is emphasised. The right panel shows normalised radius as the sine of the spherical central angle between each point and Dubai. The rim of the disc corresponds to a central angle of 90 degrees.
+
+نصف الكرة الأرضية بإسقاط متعامد مركزه دبي مع توضيح التقاصر عند الحافة.
+
+Полушарие с центром в Дубае и сокращение расстояний к краю ортографической проекции.
+
+Original cartography by Taza. [Natural Earth](https://www.naturalearthdata.com/) land and populated places ([public domain](https://www.naturalearthdata.com/about/terms-of-use/)). City or feature points from [Wikidata P625](https://www.wikidata.org/wiki/Property:P625) (CC0, 26 December 2026 UTC). [Dubai](https://www.wikidata.org/wiki/Q612). [PROJ orthographic projection](https://proj.org/en/stable/operations/projections/ortho.html).
+
+## Oblique relief from Dubai to the Gulf of Oman across the Hajar Mountains
+
+[![Oblique relief from Dubai to the Gulf of Oman across the Hajar Mountains](../figures/Dubai_to_the_Hajar_Mountains_oblique_terrain_view.svg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_to_the_Hajar_Mountains_oblique_terrain_view.svg)
+
+[Original](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_to_the_Hajar_Mountains_oblique_terrain_view.svg)
+
+Oblique relief from Dubai to the Gulf of Oman across the Hajar Mountains. The view stacks 57 west–east sections across 54.95° to 56.66° E and 24.698° to 25.71° N. The grid is sampled by bilinear interpolation. East–west extent is approximately 172.3 km, with 112.1 km north to south. Vertical exaggeration is about 30 times the east–west scale. The water surface is levelled at zero. Colours change at 0, 75, 150, 250, 400, 600, 900 and 1300 m. Points are approximate.
+
+منظر مائل للتضاريس من دبي عبر جبال الحجر إلى خليج عمان.
+
+Рельеф от Дубая через горы Хаджар до Оманского залива в косоугольной проекции.
+
+Original cartography by Taza. [NOAA National Centers for Environmental Information, ETOPO 2022 15 Arc-Second Global Relief Model](https://doi.org/10.25921/fd45-gt74) ([CC0](https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ngdc.mgg.dem:etopo_2022), surface grid, accessed 26 December 2026 UTC). City or feature points from [Wikidata P625](https://www.wikidata.org/wiki/Property:P625) (CC0, 26 December 2026 UTC). [Dubai](https://www.wikidata.org/wiki/Q612), [Sharjah](https://www.wikidata.org/wiki/Q289693), [Masafi](https://www.wikidata.org/wiki/Q3367129), [Fujairah](https://www.wikidata.org/wiki/Q4045), [Hatta, United Arab Emirates](https://www.wikidata.org/wiki/Q770233). Grid tiles N30E045.
