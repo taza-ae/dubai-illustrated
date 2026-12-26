@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="901" viewBox="0 0 1560 901" font-family="Liberation Sans, Arial, sans-serif">
+<title>Dubai Metro Red Line branches</title><desc>The two Red Line branches after National Paints R38, previously known as Jabal Ali. All four stations towards Life Pharmacy R42 and six stations towards Expo 2020 R76 are shown, with the numbering gaps used by RTA.</desc>
+<rect x="0" y="0" width="1560" height="901" rx="0" fill="#ffffff"/>
+<text x="54" y="75" font-size="50" font-weight="700" text-anchor="start" fill="#152F41">Dubai Metro Red Line branches</text>
+<text x="56" y="127" font-size="27" font-weight="400" text-anchor="start" fill="#486373">The fork at National Paints separates the Life Pharmacy and Expo 2020 services</text>
+<text x="1506" y="74" font-size="26" font-weight="700" text-anchor="end" fill="#486373">Dec 2026</text>
+<path d="M54 164 L1506 164" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M63 502 H270 Q331 502 370 448 L412 391 Q434 361 465 361 H1410" fill="none" stroke="#BC322F" stroke-width="18" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="675" cy="361" r="18" fill="#ffffff" stroke="#BC322F" stroke-width="8"/>
+<rect x="627" y="399" width="96" height="44" rx="10" fill="#BC322F"/>
+<text x="675" y="430.1" font-size="26" font-weight="700" text-anchor="middle" fill="#ffffff">R39</text>
+<text x="675" y="299" font-size="28" font-weight="700" text-anchor="middle" fill="#152F41">Ibn Battuta</text>
+<circle cx="922" cy="361" r="18" fill="#ffffff" stroke="#BC322F" stroke-width="8"/>
+<rect x="874" y="399" width="96" height="44" rx="10" fill="#BC322F"/>
+<text x="922" y="430.1" font-size="26" font-weight="700" text-anchor="middle" fill="#ffffff">R40</text>
+<text x="922" y="299" font-size="28" font-weight="700" text-anchor="middle" fill="#152F41">Energy</text>
+<circle cx="1172" cy="361" r="18" fill="#ffffff" stroke="#BC322F" stroke-width="8"/>
+<rect x="1124" y="399" width="96" height="44" rx="10" fill="#BC322F"/>
+<text x="1172" y="430.1" font-size="26" font-weight="700" text-anchor="middle" fill="#ffffff">R41</text>
+<text x="1172" y="299" font-size="28" font-weight="700" text-anchor="middle" fill="#152F41">Danube</text>
+<circle cx="1410" cy="361" r="18" fill="#ffffff" stroke="#BC322F" stroke-width="8"/>
+<rect x="1362" y="399" width="96" height="44" rx="10" fill="#BC322F"/>
+<text x="1410" y="430.1" font-size="26" font-weight="700" text-anchor="middle" fill="#ffffff">R42</text>
+<text x="1410" y="299" font-size="28" font-weight="700" text-anchor="middle" fill="#152F41">Life Pharmacy</text>
+<path d="M63 502 H270 Q331 502 370 553 L412 620 Q434 653 465 653 H1443" fill="none" stroke="#BC322F" stroke-width="18" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="481" cy="653" r="18" fill="#ffffff" stroke="#BC322F" stroke-width="8"/>
+<rect x="433" y="572" width="96" height="44" rx="10" fill="#BC322F"/>
+<text x="481" y="603.1" font-size="26" font-weight="700" text-anchor="middle" fill="#ffffff">R70</text>
+<text x="481" y="729" font-size="25" font-weight="700" text-anchor="middle" fill="#152F41">The</text>
+<text x="481" y="760" font-size="25" font-weight="700" text-anchor="middle" fill="#152F41">Gardens</text>
+<circle cx="665" cy="653" r="18" fill="#ffffff" stroke="#BC322F" stroke-width="8"/>
+<rect x="617" y="572" width="96" height="44" rx="10" fill="#BC322F"/>
+<text x="665" y="603.1" font-size="26" font-weight="700" text-anchor="middle" fill="#ffffff">R71</text>
+<text x="665" y="729" font-size="25" font-weight="700" text-anchor="middle" fill="#152F41">Discovery</text>
+<text x="665" y="760" font-size="25" font-weight="700" text-anchor="middle" fill="#152F41">Gardens</text>
+<circle cx="833" cy="653" r="18" fill="#ffffff" stroke="#BC322F" stroke-width="8"/>
+<rect x="785" y="572" width="96" height="44" rx="10" fill="#BC322F"/>
+<text x="833" y="603.1" font-size="26" font-weight="700" text-anchor="middle" fill="#ffffff">R72</text>
+<text x="833" y="729" font-size="25" font-weight="700" text-anchor="middle" fill="#152F41">Al Furjan</text>
+<circle cx="1016" cy="653" r="18" fill="#ffffff" stroke="#BC322F" stroke-width="8"/>
+<rect x="968" y="572" width="96" height="44" rx="10" fill="#BC322F"/>
+<text x="1016" y="603.1" font-size="26" font-weight="700" text-anchor="middle" fill="#ffffff">R73</text>
+<text x="1016" y="729" font-size="25" font-weight="700" text-anchor="middle" fill="#152F41">Jumeirah</text>
+<text x="1016" y="760" font-size="25" font-weight="700" text-anchor="middle" fill="#152F41">Golf Estates</text>
+<circle cx="1239" cy="653" r="18" fill="#ffffff" stroke="#BC322F" stroke-width="8"/>
+<rect x="1191" y="572" width="96" height="44" rx="10" fill="#BC322F"/>
+<text x="1239" y="603.1" font-size="26" font-weight="700" text-anchor="middle" fill="#ffffff">R74</text>
+<text x="1239" y="729" font-size="25" font-weight="700" text-anchor="middle" fill="#152F41">Dubai</text>
+<text x="1239" y="760" font-size="25" font-weight="700" text-anchor="middle" fill="#152F41">Investment Park</text>
+<circle cx="1443" cy="653" r="18" fill="#ffffff" stroke="#BC322F" stroke-width="8"/>
+<rect x="1395" y="572" width="96" height="44" rx="10" fill="#BC322F"/>
+<text x="1443" y="603.1" font-size="26" font-weight="700" text-anchor="middle" fill="#ffffff">R76</text>
+<text x="1443" y="729" font-size="25" font-weight="700" text-anchor="middle" fill="#152F41">Expo 2020</text>
+<circle cx="270" cy="502" r="24" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<rect x="222" y="421" width="96" height="44" rx="10" fill="#152F41"/>
+<text x="270" y="452.1" font-size="26" font-weight="700" text-anchor="middle" fill="#ffffff">R38</text>
+<text x="202" y="588" font-size="30" font-weight="700" text-anchor="middle" fill="#152F41">National Paints</text>
+<path d="M-12 -12 L12 0 L-12 12 Z" fill="#ffffff" transform="translate(84,502) rotate(0)"/>
+<text x="60" y="390" font-size="29" font-weight="700" text-anchor="start" fill="#486373">From Centrepoint</text>
+<path d="M54 813 L1506 813" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="866" font-size="24" font-weight="400" text-anchor="start" fill="#486373">All stations after R38 are shown. Codes follow the RTA station list. Distances are schematic.</text>
+</svg>

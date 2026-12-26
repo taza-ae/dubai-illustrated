@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="966" viewBox="0 0 1560 966" font-family="Liberation Sans, Arial, sans-serif">
+<title>Dubai Metro and Tram fares</title><desc>RTA zone fares for Dubai Metro and Tram on Silver and Gold cards and standard and Gold red tickets in December 2026. Travel within one zone and qualifying trips of less than 3 km across two zones are in the first tier. Amounts exclude the cost of the card or ticket medium, passes and concessions.</desc>
+<rect x="0" y="0" width="1560" height="966" rx="0" fill="#ffffff"/>
+<text x="54" y="75" font-size="50" font-weight="700" text-anchor="start" fill="#152F41">Dubai Metro and Tram fares</text>
+<text x="56" y="127" font-size="27" font-weight="400" text-anchor="start" fill="#486373">Single-journey fares by ticket type and zone tier in UAE dirhams</text>
+<text x="1506" y="74" font-size="26" font-weight="700" text-anchor="end" fill="#486373">Dec 2026</text>
+<path d="M54 164 L1506 164" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="422" y="228" width="342" height="554" rx="13" fill="#EEF4F5"/>
+<text x="593" y="364" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">One zone</text>
+<rect x="558" y="260" width="70" height="54" rx="9" fill="#006C73"/>
+<rect x="787" y="228" width="342" height="554" rx="13" fill="#EEF4F5"/>
+<text x="958" y="364" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">Two adjacent zones</text>
+<rect x="884" y="260" width="70" height="54" rx="9" fill="#006C73"/>
+<rect x="962" y="260" width="70" height="54" rx="9" fill="#1752A4"/>
+<rect x="1152" y="228" width="342" height="554" rx="13" fill="#EEF4F5"/>
+<text x="1323" y="364" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">Over two zones</text>
+<rect x="1210" y="260" width="70" height="54" rx="9" fill="#006C73"/>
+<rect x="1288" y="260" width="70" height="54" rx="9" fill="#1752A4"/>
+<rect x="1366" y="260" width="70" height="54" rx="9" fill="#684593"/>
+<text x="1459" y="300" font-size="36" font-weight="700" text-anchor="middle" fill="#684593">+</text>
+<text x="60" y="456" font-size="30" font-weight="700" text-anchor="start" fill="#006C73">Silver card</text>
+<rect x="464" y="473" width="259" height="11" rx="0" fill="#d4e1e5"/>
+<rect x="464" y="473" width="45.7059" height="11" rx="0" fill="#006C73"/>
+<text x="593" y="454" font-size="36" font-weight="700" text-anchor="middle" fill="#006C73">3.00</text>
+<rect x="829" y="473" width="259" height="11" rx="0" fill="#d4e1e5"/>
+<rect x="829" y="473" width="76.1765" height="11" rx="0" fill="#006C73"/>
+<text x="958" y="454" font-size="36" font-weight="700" text-anchor="middle" fill="#006C73">5.00</text>
+<rect x="1194" y="473" width="259" height="11" rx="0" fill="#d4e1e5"/>
+<rect x="1194" y="473" width="114.265" height="11" rx="0" fill="#006C73"/>
+<text x="1323" y="454" font-size="36" font-weight="700" text-anchor="middle" fill="#006C73">7.50</text>
+<text x="60" y="550" font-size="30" font-weight="700" text-anchor="start" fill="#B55E06">Gold card</text>
+<rect x="464" y="567" width="259" height="11" rx="0" fill="#d4e1e5"/>
+<rect x="464" y="567" width="91.4118" height="11" rx="0" fill="#B55E06"/>
+<text x="593" y="548" font-size="36" font-weight="700" text-anchor="middle" fill="#B55E06">6.00</text>
+<rect x="829" y="567" width="259" height="11" rx="0" fill="#d4e1e5"/>
+<rect x="829" y="567" width="152.353" height="11" rx="0" fill="#B55E06"/>
+<text x="958" y="548" font-size="36" font-weight="700" text-anchor="middle" fill="#B55E06">10.00</text>
+<rect x="1194" y="567" width="259" height="11" rx="0" fill="#d4e1e5"/>
+<rect x="1194" y="567" width="228.529" height="11" rx="0" fill="#B55E06"/>
+<text x="1323" y="548" font-size="36" font-weight="700" text-anchor="middle" fill="#B55E06">15.00</text>
+<text x="60" y="644" font-size="30" font-weight="700" text-anchor="start" fill="#BC322F">Red ticket · regular</text>
+<rect x="464" y="661" width="259" height="11" rx="0" fill="#d4e1e5"/>
+<rect x="464" y="661" width="60.9412" height="11" rx="0" fill="#BC322F"/>
+<text x="593" y="642" font-size="36" font-weight="700" text-anchor="middle" fill="#BC322F">4.00</text>
+<rect x="829" y="661" width="259" height="11" rx="0" fill="#d4e1e5"/>
+<rect x="829" y="661" width="91.4118" height="11" rx="0" fill="#BC322F"/>
+<text x="958" y="642" font-size="36" font-weight="700" text-anchor="middle" fill="#BC322F">6.00</text>
+<rect x="1194" y="661" width="259" height="11" rx="0" fill="#d4e1e5"/>
+<rect x="1194" y="661" width="129.5" height="11" rx="0" fill="#BC322F"/>
+<text x="1323" y="642" font-size="36" font-weight="700" text-anchor="middle" fill="#BC322F">8.50</text>
+<text x="60" y="738" font-size="30" font-weight="700" text-anchor="start" fill="#684593">Red ticket · gold</text>
+<rect x="464" y="755" width="259" height="11" rx="0" fill="#d4e1e5"/>
+<rect x="464" y="755" width="121.882" height="11" rx="0" fill="#684593"/>
+<text x="593" y="736" font-size="36" font-weight="700" text-anchor="middle" fill="#684593">8.00</text>
+<rect x="829" y="755" width="259" height="11" rx="0" fill="#d4e1e5"/>
+<rect x="829" y="755" width="182.824" height="11" rx="0" fill="#684593"/>
+<text x="958" y="736" font-size="36" font-weight="700" text-anchor="middle" fill="#684593">12.00</text>
+<rect x="1194" y="755" width="259" height="11" rx="0" fill="#d4e1e5"/>
+<rect x="1194" y="755" width="259" height="11" rx="0" fill="#684593"/>
+<text x="1323" y="736" font-size="36" font-weight="700" text-anchor="middle" fill="#684593">17.00</text>
+<text x="61" y="848" font-size="27" font-weight="400" text-anchor="start" fill="#152F41">Short journeys crossing two zones over less than 3 km can qualify for the first tier.</text>
+<path d="M54 878 L1506 878" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="931" font-size="24" font-weight="400" text-anchor="start" fill="#486373">AED per journey. Excludes card purchase, passes and concessions. Bars use a common scale of AED 0 to 17.</text>
+</svg>

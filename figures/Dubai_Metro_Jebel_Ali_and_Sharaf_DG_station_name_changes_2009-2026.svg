@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1002" viewBox="0 0 1560 1002" font-family="Liberation Sans, Arial, sans-serif">
+<title>When a metro station name moves</title><desc>Two instances of reusing Dubai Metro station names, highlighting Jebel Ali (also spelled Jabal Ali) at R42 and R38 and Sharaf DG at R33 and G25. The bars show approximate periods of name use up to the end of 2026. Changes to physical signs may lag announcements.</desc>
+<rect x="0" y="0" width="1560" height="1002" rx="0" fill="#ffffff"/>
+<text x="54" y="75" font-size="50" font-weight="700" text-anchor="start" fill="#152F41">When a metro station name moves</text>
+<text x="56" y="127" font-size="27" font-weight="400" text-anchor="start" fill="#486373">Two Dubai Metro names used at different locations over time</text>
+<text x="1506" y="74" font-size="26" font-weight="700" text-anchor="end" fill="#486373">2009–26</text>
+<path d="M54 164 L1506 164" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M303.0 258 L303.0 889" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="303" y="226" font-size="26" font-weight="700" text-anchor="middle" fill="#486373">2009</text>
+<path d="M499.04999999999995 258 L499.04999999999995 889" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="499.05" y="226" font-size="26" font-weight="700" text-anchor="middle" fill="#486373">2012</text>
+<path d="M695.0999999999999 258 L695.0999999999999 889" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="695.1" y="226" font-size="26" font-weight="700" text-anchor="middle" fill="#486373">2015</text>
+<path d="M891.15 258 L891.15 889" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="891.15" y="226" font-size="26" font-weight="700" text-anchor="middle" fill="#486373">2018</text>
+<path d="M1087.1999999999998 258 L1087.1999999999998 889" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1087.2" y="226" font-size="26" font-weight="700" text-anchor="middle" fill="#486373">2021</text>
+<path d="M1283.25 258 L1283.25 889" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1283.25" y="226" font-size="26" font-weight="700" text-anchor="middle" fill="#486373">2024</text>
+<path d="M1479.3 258 L1479.3 889" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1479.3" y="226" font-size="26" font-weight="700" text-anchor="middle" fill="#486373">2027</text>
+<text x="61" y="304" font-size="33" font-weight="700" text-anchor="start" fill="#152F41">Jebel Ali / Jabal Ali</text>
+<text x="61" y="645" font-size="33" font-weight="700" text-anchor="start" fill="#152F41">Sharaf DG</text>
+<rect x="67" y="356.5" width="112" height="61" rx="10" fill="#BC322F"/>
+<text x="123" y="398.55" font-size="33" font-weight="700" text-anchor="middle" fill="#ffffff">R42</text>
+<rect x="446.117" y="348" width="278.005" height="78" rx="6" fill="#006C73"/>
+<text x="586.619" y="397" font-size="28" font-weight="700" text-anchor="middle" fill="#ffffff">Jebel Ali</text>
+<rect x="727.122" y="348" width="640.697" height="78" rx="6" fill="#e4edf1"/>
+<text x="1048.97" y="397" font-size="28" font-weight="700" text-anchor="middle" fill="#152F41">UAE Exchange</text>
+<rect x="1370.82" y="348" width="105.481" height="78" rx="6" fill="#e4edf1"/>
+<text x="1425.06" y="397" font-size="28" font-weight="700" text-anchor="middle" fill="#152F41">Life</text>
+<rect x="67" y="480.5" width="112" height="61" rx="10" fill="#BC322F"/>
+<text x="123" y="522.55" font-size="33" font-weight="700" text-anchor="middle" fill="#ffffff">R38</text>
+<rect x="348.092" y="472" width="695.592" height="78" rx="6" fill="#e4edf1"/>
+<text x="697.387" y="521" font-size="28" font-weight="700" text-anchor="middle" fill="#152F41">Nakheel Harbour &amp; Tower</text>
+<rect x="1046.68" y="472" width="330.285" height="78" rx="6" fill="#006C73"/>
+<text x="1213.33" y="521" font-size="28" font-weight="700" text-anchor="middle" fill="#ffffff">Jabal Ali</text>
+<rect x="1379.97" y="472" width="96.332" height="78" rx="6" fill="#e4edf1"/>
+<text x="1429.63" y="521" font-size="28" font-weight="700" text-anchor="middle" fill="#152F41">NP</text>
+<rect x="67" y="696.5" width="112" height="61" rx="10" fill="#BC322F"/>
+<text x="123" y="738.55" font-size="33" font-weight="700" text-anchor="middle" fill="#ffffff">R33</text>
+<rect x="419.976" y="688" width="623.707" height="78" rx="6" fill="#006C73"/>
+<text x="733.33" y="737" font-size="28" font-weight="700" text-anchor="middle" fill="#ffffff">Sharaf DG</text>
+<rect x="1046.68" y="688" width="278.005" height="78" rx="6" fill="#e4edf1"/>
+<text x="1187.19" y="737" font-size="28" font-weight="700" text-anchor="middle" fill="#152F41">Mashreq</text>
+<rect x="1327.69" y="688" width="148.612" height="78" rx="6" fill="#e4edf1"/>
+<text x="1403.49" y="737" font-size="28" font-weight="700" text-anchor="middle" fill="#152F41">IM</text>
+<rect x="67" y="810.5" width="112" height="61" rx="10" fill="#087354"/>
+<text x="123" y="852.55" font-size="33" font-weight="700" text-anchor="middle" fill="#ffffff">G25</text>
+<rect x="478.792" y="802" width="598.874" height="78" rx="6" fill="#e4edf1"/>
+<text x="779.728" y="851" font-size="28" font-weight="700" text-anchor="middle" fill="#152F41">Al Fahidi</text>
+<rect x="1080.67" y="802" width="395.635" height="78" rx="6" fill="#006C73"/>
+<text x="1279.98" y="851" font-size="28" font-weight="700" text-anchor="middle" fill="#ffffff">Sharaf DG</text>
+<path d="M54 914 L1506 914" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="967" font-size="24" font-weight="400" text-anchor="start" fill="#486373">Life = Life Pharmacy     •     NP = National Paints     •     IM = InsuranceMarket     •     Dates rounded to months</text>
+</svg>

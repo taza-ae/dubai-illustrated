@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1079" viewBox="0 0 1560 1079" font-family="Liberation Sans, Arial, sans-serif">
+<title>Route 2020 above and below ground</title><desc>Route 2020 from Jabal Ali to Expo 2020. The schematic distinguishes Jumeirah Golf Estates and Dubai Investment Park underground stations. Stations are marked by month of first passenger service. The interchange existed before 2021. The length bar shows 11.8 km above ground and 3.2 km in tunnel. The profile omits engineering gradients and elevations.</desc>
+<rect x="0" y="0" width="1560" height="1079" rx="0" fill="#ffffff"/>
+<text x="54" y="75" font-size="50" font-weight="700" text-anchor="start" fill="#152F41">Route 2020 above and below ground</text>
+<text x="56" y="127" font-size="27" font-weight="400" text-anchor="start" fill="#486373">Dubai Metro extension to the Expo site, with the first service dates of the six new stations</text>
+<text x="1506" y="74" font-size="26" font-weight="700" text-anchor="end" fill="#486373">2021</text>
+<path d="M54 164 L1506 164" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="0" y="485" width="1560" height="239" rx="0" fill="#f2e8d8"/>
+<path d="M0 485 L1560 485" fill="none" stroke="#baa78c" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="107" y="354" width="34" height="130" rx="0" fill="#c9d4d8"/>
+<rect x="317" y="354" width="34" height="130" rx="0" fill="#c9d4d8"/>
+<rect x="528" y="354" width="34" height="130" rx="0" fill="#c9d4d8"/>
+<rect x="734" y="354" width="34" height="130" rx="0" fill="#c9d4d8"/>
+<rect x="1415" y="354" width="34" height="130" rx="0" fill="#c9d4d8"/>
+<path d="M124 354 H750 Q814 354 857 487 Q889 623 955 623 H1192 Q1258 623 1306 487 Q1352 354 1432 354" fill="none" stroke="#ffffff" stroke-width="45" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M124 354 H750 Q814 354 857 487 Q889 623 955 623 H1192 Q1258 623 1306 487 Q1352 354 1432 354" fill="none" stroke="#BC322F" stroke-width="16" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="124" cy="354" r="19" fill="#ffffff" stroke="#BC322F" stroke-width="8"/>
+<text x="124" y="246" font-size="26" font-weight="700" text-anchor="middle" fill="#152F41">Jabal Ali</text>
+<rect x="35" y="399" width="178" height="42" rx="10" fill="#152F41"/>
+<text x="124" y="427.7" font-size="22" font-weight="700" text-anchor="middle" fill="#ffffff">Interchange</text>
+<circle cx="334" cy="354" r="19" fill="#ffffff" stroke="#BC322F" stroke-width="8"/>
+<text x="334" y="246" font-size="26" font-weight="700" text-anchor="middle" fill="#152F41">The</text>
+<text x="334" y="278" font-size="26" font-weight="700" text-anchor="middle" fill="#152F41">Gardens</text>
+<rect x="245" y="399" width="178" height="42" rx="10" fill="#152F41"/>
+<text x="334" y="427.7" font-size="22" font-weight="700" text-anchor="middle" fill="#ffffff">Jan 2021</text>
+<circle cx="545" cy="354" r="19" fill="#ffffff" stroke="#BC322F" stroke-width="8"/>
+<text x="545" y="246" font-size="26" font-weight="700" text-anchor="middle" fill="#152F41">Discovery</text>
+<text x="545" y="278" font-size="26" font-weight="700" text-anchor="middle" fill="#152F41">Gardens</text>
+<rect x="456" y="399" width="178" height="42" rx="10" fill="#152F41"/>
+<text x="545" y="427.7" font-size="22" font-weight="700" text-anchor="middle" fill="#ffffff">Jan 2021</text>
+<circle cx="751" cy="354" r="19" fill="#ffffff" stroke="#BC322F" stroke-width="8"/>
+<text x="751" y="246" font-size="26" font-weight="700" text-anchor="middle" fill="#152F41">Al Furjan</text>
+<rect x="662" y="399" width="178" height="42" rx="10" fill="#152F41"/>
+<text x="751" y="427.7" font-size="22" font-weight="700" text-anchor="middle" fill="#ffffff">Jan 2021</text>
+<circle cx="955" cy="623" r="19" fill="#ffffff" stroke="#BC322F" stroke-width="8"/>
+<text x="982" y="515" font-size="23" font-weight="700" text-anchor="middle" fill="#152F41">Jumeirah</text>
+<text x="982" y="544" font-size="23" font-weight="700" text-anchor="middle" fill="#152F41">Golf Estates</text>
+<rect x="866" y="668" width="178" height="42" rx="10" fill="#152F41"/>
+<text x="955" y="696.7" font-size="22" font-weight="700" text-anchor="middle" fill="#ffffff">Sep 2021</text>
+<circle cx="1192" cy="623" r="19" fill="#ffffff" stroke="#BC322F" stroke-width="8"/>
+<text x="1169" y="515" font-size="23" font-weight="700" text-anchor="middle" fill="#152F41">Dubai</text>
+<text x="1169" y="544" font-size="23" font-weight="700" text-anchor="middle" fill="#152F41">Investment Park</text>
+<rect x="1103" y="668" width="178" height="42" rx="10" fill="#152F41"/>
+<text x="1192" y="696.7" font-size="22" font-weight="700" text-anchor="middle" fill="#ffffff">Jun 2021</text>
+<circle cx="1432" cy="354" r="19" fill="#ffffff" stroke="#BC322F" stroke-width="8"/>
+<text x="1432" y="246" font-size="26" font-weight="700" text-anchor="middle" fill="#152F41">Expo 2020</text>
+<rect x="1343" y="399" width="178" height="42" rx="10" fill="#152F41"/>
+<text x="1432" y="427.7" font-size="22" font-weight="700" text-anchor="middle" fill="#ffffff">Jun 2021</text>
+<text x="65" y="603" font-size="29" font-weight="700" text-anchor="start" fill="#715234">Below ground</text>
+<text x="65" y="653" font-size="34" font-weight="700" text-anchor="start" fill="#152F41">Two underground stations</text>
+<text x="55" y="790" font-size="29" font-weight="700" text-anchor="start" fill="#486373">Total track length</text>
+<text x="1500" y="790" font-size="32" font-weight="700" text-anchor="end" fill="#152F41">15 km</text>
+<rect x="56" y="819" width="1139.09" height="81" rx="0" fill="#006C73"/>
+<rect x="1195.09" y="819" width="308.907" height="81" rx="0" fill="#684593"/>
+<text x="625.547" y="871" font-size="32" font-weight="700" text-anchor="middle" fill="#ffffff">Above ground   11.8 km</text>
+<text x="1349.55" y="870" font-size="30" font-weight="700" text-anchor="middle" fill="#ffffff">Tunnel   3.2 km</text>
+<path d="M54 991 L1506 991" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="1044" font-size="24" font-weight="400" text-anchor="start" fill="#486373">Station names as in 2021. The upper diagram shows station types schematically. Only the lower bar is to scale.</text>
+</svg>

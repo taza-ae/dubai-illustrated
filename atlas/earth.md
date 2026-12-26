@@ -113,3 +113,101 @@ Qeshm, Hengam, Larak and Hormuz islands and the depth of the surrounding sea. Th
 Острова Кешм, Хенгам, Ларек и Ормуз и глубины вокруг них.
 
 Original cartography by Taza. [NOAA National Centers for Environmental Information, ETOPO 2022 15 Arc-Second Global Relief Model](https://doi.org/10.25921/fd45-gt74) ([CC0](https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ngdc.mgg.dem:etopo_2022), surface grid, accessed 26 December 2026 UTC). City or feature points from [Wikidata P625](https://www.wikidata.org/wiki/Property:P625) (CC0, 26 December 2026 UTC). [Hengam Island](https://www.wikidata.org/wiki/Q966766), [Larak Island](https://www.wikidata.org/wiki/Q967421), [Hormuz Island](https://www.wikidata.org/wiki/Q695265), [Bandar Abbas](https://www.wikidata.org/wiki/Q154814). Grid tiles N30E045.
+
+## The Gulf of Oman and the change in seabed depth between Dubai and Muscat
+
+[![The Gulf of Oman and the change in seabed depth between Dubai and Muscat](../figures/Gulf_of_Oman_bathymetry_from_Dubai_to_Muscat.svg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Gulf_of_Oman_bathymetry_from_Dubai_to_Muscat.svg)
+
+[Original](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Gulf_of_Oman_bathymetry_from_Dubai_to_Muscat.svg)
+
+The Gulf of Oman and the change in seabed depth between Dubai and Muscat. Seabed elevations at 500 m intervals to 3000 m below sea level. A Gaussian filter with standard deviation 3.2 source cells is applied before contours are sampled every third grid cell. Political boundaries are omitted. Equirectangular projection, standard parallel 25.23° N.
+
+خليج عمان وتدرج أعماق البحر بين دبي ومسقط.
+
+Оманский залив и изменение глубины моря от Дубая до Маската.
+
+Original cartography by Taza. [NOAA National Centers for Environmental Information, ETOPO 2022 15 Arc-Second Global Relief Model](https://doi.org/10.25921/fd45-gt74) ([CC0](https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ngdc.mgg.dem:etopo_2022), surface grid, accessed 26 December 2026 UTC). City or feature points from [Wikidata P625](https://www.wikidata.org/wiki/Property:P625) (CC0, 26 December 2026 UTC). [Dubai](https://www.wikidata.org/wiki/Q612), [Muscat](https://www.wikidata.org/wiki/Q3826), [Fujairah](https://www.wikidata.org/wiki/Q4045), [Sohar](https://www.wikidata.org/wiki/Q943270), [Bandar Abbas](https://www.wikidata.org/wiki/Q154814). Grid tiles N30E045, N30E060.
+
+## Relief of the Arabian Peninsula from the Red Sea highlands to the Persian Gulf
+
+[![Relief of the Arabian Peninsula from the Red Sea highlands to the Persian Gulf](../figures/Arabian_Peninsula_relief_western_highlands_and_Empty_Quarter.svg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Arabian_Peninsula_relief_western_highlands_and_Empty_Quarter.svg)
+
+[Original](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Arabian_Peninsula_relief_western_highlands_and_Empty_Quarter.svg)
+
+Relief of the Arabian Peninsula from the Red Sea highlands to the Persian Gulf. Heights above sea level in the Arabian Peninsula and adjacent regions. The zero contour forms an approximate coastline. Political and desert boundaries are omitted. Equirectangular projection with standard parallel 21.01° N. The generalised contours use one sample per eight ETOPO cells.
+
+تضاريس شبه الجزيرة العربية من مرتفعات البحر الأحمر إلى الخليج العربي.
+
+Рельеф Аравийского полуострова от гор у Красного моря до Персидского залива.
+
+Original cartography by Taza. [NOAA National Centers for Environmental Information, ETOPO 2022 15 Arc-Second Global Relief Model](https://doi.org/10.25921/fd45-gt74) ([CC0](https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ngdc.mgg.dem:etopo_2022), surface grid, accessed 26 December 2026 UTC). City or feature points from [Wikidata P625](https://www.wikidata.org/wiki/Property:P625) (CC0, 26 December 2026 UTC). [Dubai](https://www.wikidata.org/wiki/Q612), [Muscat](https://www.wikidata.org/wiki/Q3826), [Riyadh](https://www.wikidata.org/wiki/Q3692), [Jeddah](https://www.wikidata.org/wiki/Q374365), [Sanaa](https://www.wikidata.org/wiki/Q2471), [Aden](https://www.wikidata.org/wiki/Q131694), [Salalah](https://www.wikidata.org/wiki/Q1294439). Grid tiles N15E030, N15E045, N15E060, N30E030, N30E045, N30E060.
+
+## Elevation profile through the Empty Quarter between Al Ain and Salalah
+
+[![Elevation profile through the Empty Quarter between Al Ain and Salalah](../figures/Empty_Quarter_relief_profile_from_Al_Ain_to_Salalah.svg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Empty_Quarter_relief_profile_from_Al_Ain_to_Salalah.svg)
+
+[Original](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Empty_Quarter_relief_profile_from_Al_Ain_to_Salalah.svg)
+
+Elevation profile through the Empty Quarter between Al Ain and Salalah. A WGS 84 geodesic of 814.2 km crosses the eastern part of the Empty Quarter. The lower panel is sampled at 751 positions by bilinear interpolation. Small dunes are below the effective resolution of the grid. No political or desert borders are shown. Equirectangular projection, standard parallel 20.725° N.
+
+مقطع ارتفاعات عبر الربع الخالي بين العين وصلالة.
+
+Профиль высот через пустыню Руб-эль-Хали между Эль-Айном и Салалой.
+
+Original cartography by Taza. [NOAA National Centers for Environmental Information, ETOPO 2022 15 Arc-Second Global Relief Model](https://doi.org/10.25921/fd45-gt74) ([CC0](https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ngdc.mgg.dem:etopo_2022), surface grid, accessed 26 December 2026 UTC). City or feature points from [Wikidata P625](https://www.wikidata.org/wiki/Property:P625) (CC0, 26 December 2026 UTC). [Al Ain](https://www.wikidata.org/wiki/Q234600), [Salalah](https://www.wikidata.org/wiki/Q1294439), [Liwa Oasis](https://www.wikidata.org/wiki/Q615949). Grid tiles N30E030, N30E045, N30E060.
+
+## Relief near Jebel Shams and Jebel Akhdar in the central Hajar Mountains of Oman
+
+[![Relief near Jebel Shams and Jebel Akhdar in the central Hajar Mountains of Oman](../figures/Jebel_Shams_and_Jebel_Akhdar_central_Hajar_Mountains_Oman.svg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Jebel_Shams_and_Jebel_Akhdar_central_Hajar_Mountains_Oman.svg)
+
+[Original](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Jebel_Shams_and_Jebel_Akhdar_central_Hajar_Mountains_Oman.svg)
+
+Relief near Jebel Shams and Jebel Akhdar in the central Hajar Mountains of Oman. The highest bands on the map occur inland from the coastal plain. Markers identify selected geographical features. A grid smoothed for cartographic use cannot represent surveyed summit elevations. Equirectangular projection, standard parallel 23.38° N.
+
+تضاريس جبل شمس والجبل الأخضر في وسط جبال الحجر بسلطنة عمان.
+
+Рельеф гор Хаджар у Джебель-Шамса и Эль-Ахдара в Омане.
+
+Original cartography by Taza. [NOAA National Centers for Environmental Information, ETOPO 2022 15 Arc-Second Global Relief Model](https://doi.org/10.25921/fd45-gt74) ([CC0](https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ngdc.mgg.dem:etopo_2022), surface grid, accessed 26 December 2026 UTC). City or feature points from [Wikidata P625](https://www.wikidata.org/wiki/Property:P625) (CC0, 26 December 2026 UTC). [Jebel Shams](https://www.wikidata.org/wiki/Q1261915), [Jebel Akhdar (Oman)](https://www.wikidata.org/wiki/Q285951), [Nizwa](https://www.wikidata.org/wiki/Q1915327), [Muscat](https://www.wikidata.org/wiki/Q3826). Grid tiles N30E045.
+
+## Bathymetry near Bahrain, Qatar and the Hawar Islands in the Persian Gulf
+
+[![Bathymetry near Bahrain, Qatar and the Hawar Islands in the Persian Gulf](../figures/Bahrain_Qatar_and_Gulf_of_Bahrain_shallow_water_bathymetry.svg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Bahrain_Qatar_and_Gulf_of_Bahrain_shallow_water_bathymetry.svg)
+
+[Original](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Bahrain_Qatar_and_Gulf_of_Bahrain_shallow_water_bathymetry.svg)
+
+Bathymetry near Bahrain, Qatar and the Hawar Islands in the Persian Gulf. Depth contours near Bahrain and Qatar are derived from a 15 arc-second surface model. Minor islands, channels and reclaimed land are generalised. The inset locates the area relative to Dubai and Abu Dhabi. Political boundaries are omitted. Main map standard parallel 25.723° N, equirectangular projection.
+
+أعماق الخليج العربي قرب البحرين وقطر وجزر حوار.
+
+Глубины Персидского залива у Бахрейна, Катара и островов Хавар.
+
+Original cartography by Taza. [NOAA National Centers for Environmental Information, ETOPO 2022 15 Arc-Second Global Relief Model](https://doi.org/10.25921/fd45-gt74) ([CC0](https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ngdc.mgg.dem:etopo_2022), surface grid, accessed 26 December 2026 UTC). City or feature points from [Wikidata P625](https://www.wikidata.org/wiki/Property:P625) (CC0, 26 December 2026 UTC). [Manama](https://www.wikidata.org/wiki/Q3882), [Dammam](https://www.wikidata.org/wiki/Q160320), [Doha](https://www.wikidata.org/wiki/Q3861), [Hawar Islands](https://www.wikidata.org/wiki/Q1165876), [Dubai](https://www.wikidata.org/wiki/Q612), [Abu Dhabi](https://www.wikidata.org/wiki/Q1519). Grid tiles N30E045.
+
+## Seabed depth and land elevation at the straits of Hormuz and Bab al-Mandab at a common scale
+
+[![Seabed depth and land elevation at the straits of Hormuz and Bab al-Mandab at a common scale](../figures/Straits_of_Hormuz_and_Bab_al_Mandab_comparative_bathymetry.svg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Straits_of_Hormuz_and_Bab_al_Mandab_comparative_bathymetry.svg)
+
+[Original](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Straits_of_Hormuz_and_Bab_al_Mandab_comparative_bathymetry.svg)
+
+Seabed depth and land elevation at the straits of Hormuz and Bab al-Mandab at a common scale. A pair of equirectangular maps, each approximately 180 km wide at the centre. The maps use the same colours, elevation thresholds and pixel dimensions. The standard parallels are 26.597° N and 12.607° N. The scale bars are calculated at each panel centre. Boundaries are omitted.
+
+أعماق البحر وارتفاعات اليابسة عند مضيقي هرمز وباب المندب بمقياس موحد.
+
+Глубины и рельеф Ормузского и Баб-эль-Мандебского проливов в одном масштабе.
+
+Original cartography by Taza. [NOAA National Centers for Environmental Information, ETOPO 2022 15 Arc-Second Global Relief Model](https://doi.org/10.25921/fd45-gt74) ([CC0](https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ngdc.mgg.dem:etopo_2022), surface grid, accessed 26 December 2026 UTC). City or feature points from [Wikidata P625](https://www.wikidata.org/wiki/Property:P625) (CC0, 26 December 2026 UTC). [Khasab](https://www.wikidata.org/wiki/Q426646), [Bandar Abbas](https://www.wikidata.org/wiki/Q154814). Grid tiles N15E030, N30E045.
+
+## Socotra and the submerged relief between the Arabian Peninsula and the Horn of Africa
+
+[![Socotra and the submerged relief between the Arabian Peninsula and the Horn of Africa](../figures/Socotra_Gulf_of_Aden_and_Arabian_Sea_submarine_relief.svg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Socotra_Gulf_of_Aden_and_Arabian_Sea_submarine_relief.svg)
+
+[Original](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Socotra_Gulf_of_Aden_and_Arabian_Sea_submarine_relief.svg)
+
+Socotra and the submerged relief between the Arabian Peninsula and the Horn of Africa. The seabed and land elevation grid shows the islands of the Socotra archipelago relative to the Gulf of Aden, the Horn of Africa and the coast of Arabia. The elevation contours are smoothed and the coast generalised. Equirectangular projection, standard parallel 13.83° N.
+
+سقطرى وتضاريس قاع البحر بين شبه الجزيرة العربية والقرن الأفريقي.
+
+Сокотра и рельеф дна между Аравийским полуостровом и Африканским Рогом.
+
+Original cartography by Taza. [NOAA National Centers for Environmental Information, ETOPO 2022 15 Arc-Second Global Relief Model](https://doi.org/10.25921/fd45-gt74) ([CC0](https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ngdc.mgg.dem:etopo_2022), surface grid, accessed 26 December 2026 UTC). City or feature points from [Wikidata P625](https://www.wikidata.org/wiki/Property:P625) (CC0, 26 December 2026 UTC). [Hadibu](https://www.wikidata.org/wiki/Q1015916), [Salalah](https://www.wikidata.org/wiki/Q1294439). Grid tiles N15E045, N30E045.
