@@ -6,7 +6,7 @@
 
 [![Satellite measurements of nighttime radiance around Dubai in 2015 and 2024](../figures/Dubai_and_nearby_cities_VIIRS_night_lights_2015_and_2024.svg)](../figures/Dubai_and_nearby_cities_VIIRS_night_lights_2015_and_2024.svg)
 
-[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_and_nearby_cities_VIIRS_night_lights_2015_and_2024.svg)
+[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_and_nearby_cities_VIIRS_night_lights_2015_and_2024.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_and_nearby_cities_VIIRS_night_lights_2015_and_2024.svg)
 
 Annual VIIRS radiance near Dubai on a common scale, including parts of neighbouring emirates and the Gulf. DXB marks Dubai International Airport. A 72 km square sampled at 500 m intervals in UTM zone 40N. Pixel values can include offshore lights and atmospheric scattering. Annual composites differ in processing and rounding.
 
@@ -20,7 +20,7 @@ Annual VIIRS radiance near Dubai on a common scale, including parts of neighbour
 
 [![Built-up surface around Dubai in 1990, 2000 and 2020 from the Global Human Settlement Layer](../figures/Dubai_built_up_surface_GHSL_1990_2000_2020.svg)](../figures/Dubai_built_up_surface_GHSL_1990_2000_2020.svg)
 
-[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_built_up_surface_GHSL_1990_2000_2020.svg)
+[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_built_up_surface_GHSL_1990_2000_2020.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_built_up_surface_GHSL_1990_2000_2020.svg)
 
 Built-up surface fractions in matching 57 km windows. GHSL values are sampled on a 30 m grid and averaged to 300 m. The 2020 epoch is interpolated. Water is shown where more than half the Landsat pixels have MNDWI above zero and building coverage is below 0.5%. This measures footprint, not height or population.
 
@@ -34,7 +34,7 @@ Built-up surface fractions in matching 57 km windows. GHSL values are sampled on
 
 [![Dry-season vegetation near the Dubai coast in 1990 and 2023 from Landsat](../figures/Dubai_coastal_vegetation_Landsat_1990_and_2023.svg)](../figures/Dubai_coastal_vegetation_Landsat_1990_and_2023.svg)
 
-[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_coastal_vegetation_Landsat_1990_and_2023.svg)
+[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_coastal_vegetation_Landsat_1990_and_2023.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_coastal_vegetation_Landsat_1990_and_2023.svg)
 
 Fraction of 30 m pixels with median NDVI above 0.20 and MNDWI at or below zero in each 150 m cell. Cells with a majority of water pixels are blue. Both panels show the same part of Dubai. Green cover includes irrigated areas and natural vegetation. Thresholds and sensors affect results. Fewer than 0.002% of sample pixels lack observations and count as unclassified background.
 
@@ -48,7 +48,7 @@ Fraction of 30 m pixels with median NDVI above 0.20 and MNDWI at or below zero i
 
 [![Annual passenger traffic at Dubai International Airport from 2017 to 2025](../figures/Dubai_International_Airport_passenger_traffic_2017-2025.svg)](../figures/Dubai_International_Airport_passenger_traffic_2017-2025.svg)
 
-[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_International_Airport_passenger_traffic_2017-2025.svg)
+[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_International_Airport_passenger_traffic_2017-2025.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_International_Airport_passenger_traffic_2017-2025.svg)
 
 Annual passengers at Dubai International Airport (DXB), in millions, rounded to one decimal. The dashed line marks the 2019 volume. The series excludes Al Maktoum International Airport.
 
@@ -62,7 +62,7 @@ Original chart from reported annual totals. [Dubai Airports, Fact File](https://
 
 [![The five busiest city markets at Dubai International Airport in 2025](../figures/Dubai_International_Airport_five_busiest_city_markets_2025.svg)](../figures/Dubai_International_Airport_five_busiest_city_markets_2025.svg)
 
-[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_International_Airport_five_busiest_city_markets_2025.svg)
+[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_International_Airport_five_busiest_city_markets_2025.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_International_Airport_five_busiest_city_markets_2025.svg)
 
 Passenger totals by city market in 2025. Lines join representative city points on WGS 84 geodesics. They do not show aircraft tracks or individual airports. Equirectangular map, standard parallel about 37° N.
 
@@ -76,7 +76,7 @@ City totals from [Dubai Airports, Fact File](https://media.dubaiairports.ae/down
 
 [![Burj Khalifa construction milestones in Dubai and the levels reached between 2004 and 2010](../figures/Burj_Khalifa_construction_timeline_and_levels_2004-2010.svg)](../figures/Burj_Khalifa_construction_timeline_and_levels_2004-2010.svg)
 
-[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Burj_Khalifa_construction_timeline_and_levels_2004-2010.svg)
+[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Burj_Khalifa_construction_timeline_and_levels_2004-2010.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Burj_Khalifa_construction_timeline_and_levels_2004-2010.svg)
 
 Construction chronology for Burj Khalifa, Dubai. Green points show reported levels reached, joined as a visual guide. Orange marks indicate events on the time axis only. Dates other than the opening are specified to the month.
 
@@ -90,7 +90,7 @@ Construction chronology for Burj Khalifa, Dubai. Green points show reported leve
 
 [![Geometric horizon distances at the 452 m and 555 m observation heights of Burj Khalifa](../figures/Burj_Khalifa_geometric_horizon_from_observation_decks.svg)](../figures/Burj_Khalifa_geometric_horizon_from_observation_decks.svg)
 
-[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Burj_Khalifa_geometric_horizon_from_observation_decks.svg)
+[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Burj_Khalifa_geometric_horizon_from_observation_decks.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Burj_Khalifa_geometric_horizon_from_observation_decks.svg)
 
 Straight-line distance to the tangent point on a sphere with radius 6371 km. The observer is placed 452 or 555 m above the idealised surface at the base of the tower. Vertical exaggeration approximately 42 times. Refraction, terrain, buildings and weather are excluded.
 

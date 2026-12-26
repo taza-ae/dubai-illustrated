@@ -6,7 +6,7 @@
 
 [![Dubai International Airport terminals, gate letters and metro stations, December 2026](../figures/Dubai_International_Airport_terminals_gate_letters_and_metro_2026.svg)](../figures/Dubai_International_Airport_terminals_gate_letters_and_metro_2026.svg)
 
-[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_International_Airport_terminals_gate_letters_and_metro_2026.svg)
+[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_International_Airport_terminals_gate_letters_and_metro_2026.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_International_Airport_terminals_gate_letters_and_metro_2026.svg)
 
 Departure gate letters at Dubai International Airport (DXB). Terminal 1 serves D gates, Terminal 2 serves F gates and Terminal 3 serves A, B and C gates. Dubai Metro Red Line stations R14 and R13 serve Terminals 1 and 3 respectively. Schematic grouping as of December 2026. No walking directions or connections between concourses are shown.
 
@@ -20,7 +20,7 @@ Original vector diagram by Taza from published facts. [Dubai Airports, terminals
 
 [![Dubai airport links via the Red Line and buses F55 and N55, December 2026](../figures/Dubai_airports_DXB_and_DWC_Red_Line_and_bus_connections_2026.svg)](../figures/Dubai_airports_DXB_and_DWC_Red_Line_and_bus_connections_2026.svg)
 
-[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_airports_DXB_and_DWC_Red_Line_and_bus_connections_2026.svg)
+[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_airports_DXB_and_DWC_Red_Line_and_bus_connections_2026.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_airports_DXB_and_DWC_Red_Line_and_bus_connections_2026.svg)
 
 Surface transport links at Dubai International Airport (DXB) and Al Maktoum International Airport (DWC), December 2026. The Red Line serves DXB Terminals 3 and 1, then divides at National Paints. Bus F55 links Expo 2020 to DWC. Night bus N55 calls at Ibn Battuta on its way to DWC. Only the relevant segments are shown. The diagram does not imply coordinated service hours, a through ticket or a guaranteed connection.
 
@@ -34,7 +34,7 @@ Original vector diagram by Taza from published facts. [Dubai Airports, metro](ht
 
 [![Dubai Tram, direction of the Marina loop and Metro interchanges, December 2026](../figures/Dubai_Tram_Marina_loop_and_Metro_interchanges_2026.svg)](../figures/Dubai_Tram_Marina_loop_and_Metro_interchanges_2026.svg)
 
-[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Tram_Marina_loop_and_Metro_interchanges_2026.svg)
+[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Tram_Marina_loop_and_Metro_interchanges_2026.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_Tram_Marina_loop_and_Metro_interchanges_2026.svg)
 
 Dubai Tram stop sequence in December 2026. The one-way loop runs from Dubai Marina via Jumeirah Beach Residence 1 and 2, Jumeirah Lakes Towers and Dubai Marina Mall back to Dubai Marina. Stops 03 and 05 connect on foot with Red Line stations DMCC and Sobha Realty, respectively. Stop 09 is named Palm Jumeirah. Distances and directions on the ground are not depicted.
 
@@ -48,7 +48,7 @@ Original vector diagram by Taza from published facts. [Roads and Transport Autho
 
 [![Dubai Creek crossings between Union and BurJuman on the Red and Green lines, December 2026](../figures/Dubai_Metro_Union_BurJuman_and_Creek_crossings_2026.svg)](../figures/Dubai_Metro_Union_BurJuman_and_Creek_crossings_2026.svg)
 
-[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_Union_BurJuman_and_Creek_crossings_2026.svg)
+[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_Union_BurJuman_and_Creek_crossings_2026.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_Metro_Union_BurJuman_and_Creek_crossings_2026.svg)
 
 Schematic of Dubai Metro near Dubai Creek in December 2026. The Red Line serves Union and BurJuman consecutively. The Green Line serves five stations between the two interchanges, crossing from Al Ras to Al Ghubaiba. Arrows show line continuations. The creek is a diagrammatic divider between Deira and Bur Dubai. Station spacing and the shape of the waterway are schematic.
 
@@ -62,7 +62,7 @@ Original vector diagram by Taza from published facts. [Roads and Transport Autho
 
 [![Proposed Dubai Metro Blue Line corridors and three interchanges, December 2026](../figures/Dubai_Metro_Blue_Line_planned_corridors_and_interchanges_2026.svg)](../figures/Dubai_Metro_Blue_Line_planned_corridors_and_interchanges_2026.svg)
 
-[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_Blue_Line_planned_corridors_and_interchanges_2026.svg)
+[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_Blue_Line_planned_corridors_and_interchanges_2026.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_Metro_Blue_Line_planned_corridors_and_interchanges_2026.svg)
 
 Dubai Metro Blue Line project as described by the Roads and Transport Authority in 2026. The 21 km route starts at Creek and continues through International City 1 towards Dubai Academic City. The 9 km route links Centrepoint to International City 1. The project has 14 planned stations in total. The diagram singles out only the three interchanges. The remaining labels refer to districts along the route, not station names or surveyed sites.
 
@@ -76,7 +76,7 @@ Original vector diagram by Taza from published facts. [RTA, tunnelling works and
 
 [![Dubai Metro station openings by year and line, 2009–2021](../figures/Dubai_Metro_station_openings_by_year_2009-2021.svg)](../figures/Dubai_Metro_station_openings_by_year_2009-2021.svg)
 
-[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_station_openings_by_year_2009-2021.svg)
+[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_station_openings_by_year_2009-2021.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_Metro_station_openings_by_year_2009-2021.svg)
 
 First openings of the 53 Dubai Metro stations in service by the end of 2021. Each symbol represents one station. Union and BurJuman opened on the Red Line in 2009 and became Green Line interchanges in 2011. Each counts once. Transfers, name changes, temporary closures and reopenings do not increase the total. Years without openings are omitted.
 
@@ -90,7 +90,7 @@ Original vector diagram by Taza from published facts. [Taza, station chronology 
 
 [![Annual ridership of Dubai Metro and Dubai Tram in millions, 2018–2025](../figures/Dubai_Metro_and_Tram_annual_ridership_2018-2025.svg)](../figures/Dubai_Metro_and_Tram_annual_ridership_2018-2025.svg)
 
-[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_and_Tram_annual_ridership_2018-2025.svg)
+[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_and_Tram_annual_ridership_2018-2025.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_Metro_and_Tram_annual_ridership_2018-2025.svg)
 
 Annual Dubai Metro and Dubai Tram ridership from 2018 through 2025. Values are annual passenger trips in millions as reported in public statements by the Dubai Roads and Transport Authority. They are not unique individuals or sums of individual station counts. Each panel has a separate linear scale with a zero baseline.
 

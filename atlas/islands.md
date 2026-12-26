@@ -6,7 +6,7 @@
 
 [![Palm Jebel Ali and Palm Jumeirah at the same scale in Dubai, 2026](../figures/Palm_Jebel_Ali_and_Palm_Jumeirah_at_the_same_scale_2026.svg)](../figures/Palm_Jebel_Ali_and_Palm_Jumeirah_at_the_same_scale_2026.svg)
 
-[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Palm_Jebel_Ali_and_Palm_Jumeirah_at_the_same_scale_2026.svg)
+[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Palm_Jebel_Ali_and_Palm_Jumeirah_at_the_same_scale_2026.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Palm_Jebel_Ali_and_Palm_Jumeirah_at_the_same_scale_2026.svg)
 
 Two palm-shaped developments at the same scale in Dubai. Land mapped as sea in 1984 and dry in the 2026 composite is shown in cream. Dry area includes beaches, breakwaters and temporary works. The approximate margin is 5 metres times outline length. These satellite estimates are distinct from developer figures. The two panels are centred separately. Grid north up.
 
@@ -20,7 +20,7 @@ Two palm-shaped developments at the same scale in Dubai. Land mapped as sea in 1
 
 [![Reclaimed land at The World archipelago in Dubai grouped by patch area, 2026](../figures/The_World_Dubai_reclaimed_land_by_patch_area_2026.svg)](../figures/The_World_Dubai_reclaimed_land_by_patch_area_2026.svg)
 
-[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/The_World_Dubai_reclaimed_land_by_patch_area_2026.svg)
+[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/The_World_Dubai_reclaimed_land_by_patch_area_2026.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_World_Dubai_reclaimed_land_by_patch_area_2026.svg)
 
 Reclaimed land at The World archipelago, Dubai, coloured by the UTM area of each of the 207 separate polygons in the published 2026 outlines. These polygons include breakwaters. Small fragments were filtered in the source. The count reflects satellite resolution, land connections and outline simplification, and does not count named islands or plots. Grid north up.
 
@@ -34,7 +34,7 @@ Reclaimed land at The World archipelago, Dubai, coloured by the UTM area of each
 
 [![Palm Jumeirah in Dubai, with the trunk, fronds and two openings in the crescent](../figures/Palm_Jumeirah_trunk_fronds_and_crescent_map_2026.svg)](../figures/Palm_Jumeirah_trunk_fronds_and_crescent_map_2026.svg)
 
-[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Palm_Jumeirah_trunk_fronds_and_crescent_map_2026.svg)
+[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Palm_Jumeirah_trunk_fronds_and_crescent_map_2026.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Palm_Jumeirah_trunk_fronds_and_crescent_map_2026.svg)
 
 The trunk, fronds and three sections of the crescent at Palm Jumeirah in Dubai. Two gaps in the outer breakwater are marked. The locator shows the same stretch of coast in a wider context. The main panel uses a 10 m Sentinel-2 composite for 2026. Small water patches below 0.5 hectare are omitted. Point labels are approximate. Grid north up.
 
@@ -48,7 +48,7 @@ The trunk, fronds and three sections of the crescent at Palm Jumeirah in Dubai. 
 
 [![Palm Jumeirah fronds at 10 m and 30 m resolution in Dubai, 2026](../figures/Palm_Jumeirah_fronds_Sentinel_2_and_Landsat_pixel_sizes_2026.svg)](../figures/Palm_Jumeirah_fronds_Sentinel_2_and_Landsat_pixel_sizes_2026.svg)
 
-[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Palm_Jumeirah_fronds_Sentinel_2_and_Landsat_pixel_sizes_2026.svg)
+[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Palm_Jumeirah_fronds_Sentinel_2_and_Landsat_pixel_sizes_2026.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Palm_Jumeirah_fronds_Sentinel_2_and_Landsat_pixel_sizes_2026.svg)
 
 Dubai, Palm Jumeirah. The two panels cover exactly the same 2.3 km wide area, with the original pixel boundaries retained. Sea-connected water for 2026 is blue and other cells are cream. Sentinel-2 uses 10 m cells and Landsat 30 m cells. The strips below compare the number of cells along 300 m at an enlarged scale. Acquisition dates and sensor responses also differ, so changes cannot be attributed to resolution alone. Grid north up.
 
@@ -62,7 +62,7 @@ Dubai, Palm Jumeirah. The two panels cover exactly the same 2.3 km wide area, wi
 
 [![Dubai Islands off Deira between Dubai Creek and Al Mamzar, 2026](../figures/Dubai_Islands_Deira_and_Al_Mamzar_location_map_2026.svg)](../figures/Dubai_Islands_Deira_and_Al_Mamzar_location_map_2026.svg)
 
-[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Islands_Deira_and_Al_Mamzar_location_map_2026.svg)
+[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Islands_Deira_and_Al_Mamzar_location_map_2026.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_Islands_Deira_and_Al_Mamzar_location_map_2026.svg)
 
 Location of Dubai Islands off Deira, with the entrance to Dubai Creek, the Gold Souk and Al Hamriya Port. The map shows the observed shoreline in the 2026 Sentinel-2 composite. Narrow channels beneath bridges may be missing. The map does not depict planned island boundaries. Grid north up.
 
@@ -76,7 +76,7 @@ Location of Dubai Islands off Deira, with the entrance to Dubai Creek, the Gold 
 
 [![Dubai Creek and the Dubai Water Canal through Ras Al Khor and Business Bay, 2026](../figures/Dubai_Creek_Business_Bay_and_Dubai_Water_Canal_map_2026.svg)](../figures/Dubai_Creek_Business_Bay_and_Dubai_Water_Canal_map_2026.svg)
 
-[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Creek_Business_Bay_and_Dubai_Water_Canal_map_2026.svg)
+[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Creek_Business_Bay_and_Dubai_Water_Canal_map_2026.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_Creek_Business_Bay_and_Dubai_Water_Canal_map_2026.svg)
 
 Waterways of central Dubai from Dubai Creek through Ras Al Khor and Business Bay to the Dubai Water Canal. The two openings to the Gulf are visible at top and lower left. Three road crossings are marked. Satellite water detections for 2026 show discontinuities at bridges. Small water bodies are omitted. Grid north up. Not for navigation.
 
@@ -90,7 +90,7 @@ Waterways of central Dubai from Dubai Creek through Ras Al Khor and Business Bay
 
 [![Location of artificial islands and major ports along the coast of Dubai, 2026](../figures/Dubai_artificial_islands_and_ports_overview_map_2026.svg)](../figures/Dubai_artificial_islands_and_ports_overview_map_2026.svg)
 
-[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_artificial_islands_and_ports_overview_map_2026.svg)
+[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_artificial_islands_and_ports_overview_map_2026.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_artificial_islands_and_ports_overview_map_2026.svg)
 
 Overview of the Dubai coast in 2026 from Jebel Ali to Deira. Seven selected areas of reclaimed land are highlighted, including Palm Jebel Ali, Palm Jumeirah and The World. The map also shows major port locations. The colours represent the satellite outlines in the source dataset, not property boundaries. Small inland water bodies are omitted. Grid north up.
 
@@ -104,7 +104,7 @@ Overview of the Dubai coast in 2026 from Jebel Ali to Deira. Seven selected area
 
 [![Distances from the Burj Khalifa to six Dubai landmarks, with 5 km rings](../figures/Burj_Khalifa_distances_to_Dubai_landmarks_map_2026.svg)](../figures/Burj_Khalifa_distances_to_Dubai_landmarks_map_2026.svg)
 
-[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Burj_Khalifa_distances_to_Dubai_landmarks_map_2026.svg)
+[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Burj_Khalifa_distances_to_Dubai_landmarks_map_2026.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Burj_Khalifa_distances_to_Dubai_landmarks_map_2026.svg)
 
 Distances from the Burj Khalifa to Dubai Frame, Dubai Museum, Dubai International Airport (DXB), Burj Al Arab, Atlantis The Palm and Ain Dubai. Rings are geodesic distances at 5 km intervals on WGS 84. Values refer to approximate landmark points and are rounded to 0.1 km. The airport point is a reference point, not a terminal entrance. The satellite water outline is generalised. Grid north up.
 
