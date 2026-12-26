@@ -2,7 +2,7 @@
 <title>International airports of the UAE</title><desc>Distances from Dubai International Airport to six other international airports in the UAE. Lines show WGS 84 geodesics between points in the OurAirports dataset, rounded to the nearest kilometre. Rings are spaced every 50 km from DXB. The diagram does not represent air routes, travel times or operational coverage. Equirectangular projection, standard parallel 24.98° N.</desc>
 <rect x="0.0" y="0.0" width="1480.0" height="1040.0" fill="#ffffff" opacity="1"/>
 <text x="39.0" y="60.0" fill="#102f41" text-anchor="start" font-size="47" font-weight="700">International airports of the UAE</text>
-<text x="42.0" y="105.0" fill="#446070" text-anchor="start" font-size="27" font-weight="400">Distances from Dubai International (DXB) to six other airports, measured between airport reference points</text>
+<text x="42.0" y="105.0" fill="#446070" text-anchor="start" font-size="27" font-weight="400">From Dubai International (DXB) to six airports, measured between reference points</text>
 <rect x="38.0" y="133.0" width="1044.0" height="804.0" fill="#bde4ee" opacity="1"/>
 <defs><clipPath id="frame38133"><rect x="38" y="133" width="1044" height="804"/></clipPath></defs><g clip-path="url(#frame38133)">
 <rect x="38.0" y="133.0" width="1044.0" height="804.0" fill="#bde4ee" opacity="1"/>
