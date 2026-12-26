@@ -1,101 +1,211 @@
-# City growth, the Burj Khalifa and air travel
+# A changing city
 
-[All collections](../README.md) · [Credits and reuse](../LICENSE.md)
+[All chapters](../README.md) · [Русский](../RU.md) · [العربية](../AR.md) · [CC BY 4.0](../LICENSE.md)
 
-## Satellite measurements of nighttime radiance around Dubai in 2015 and 2024
+See where new buildings, artificial waterways and green areas appeared. Each comparison holds the map extent constant within the figure.
 
-[![Satellite measurements of nighttime radiance around Dubai in 2015 and 2024](../figures/Dubai_and_nearby_cities_VIIRS_night_lights_2015_and_2024.svg)](../figures/Dubai_and_nearby_cities_VIIRS_night_lights_2015_and_2024.svg)
+## Dubai and its neighbours at night
 
-[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_and_nearby_cities_VIIRS_night_lights_2015_and_2024.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_and_nearby_cities_VIIRS_night_lights_2015_and_2024.svg)
+[![Satellite measurements of nighttime radiance around Dubai in 2015 and 2024](../previews/Dubai_and_nearby_cities_VIIRS_night_lights_2015_and_2024.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_and_nearby_cities_VIIRS_night_lights_2015_and_2024.svg)
+
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_and_nearby_cities_VIIRS_night_lights_2015_and_2024.svg) · [File on GitHub](../figures/Dubai_and_nearby_cities_VIIRS_night_lights_2015_and_2024.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_and_nearby_cities_VIIRS_night_lights_2015_and_2024.svg)
+
+Satellite measurements of nighttime radiance around Dubai in 2015 and 2024
+
+<p dir="rtl" lang="ar">الإضاءة الليلية في دبي ومحيطها كما رصدتها الأقمار الصناعية في عامي 2015 و2024</p>
+
+Спутниковые измерения ночного освещения Дубая и окрестностей в 2015 и 2024 годах
+
+<details>
+<summary>Sources, method and limits</summary>
 
 Annual VIIRS radiance near Dubai on a common scale, including parts of neighbouring emirates and the Gulf. DXB marks Dubai International Airport. A 72 km square sampled at 500 m intervals in UTM zone 40N. Pixel values can include offshore lights and atmospheric scattering. Annual composites differ in processing and rounding.
 
-الإشعاع الضوئي الليلي في دبي والمناطق المجاورة في عامي 2015 و2024 بمقياس موحد. طول ضلع كل خريطة 72 كم.
-
-Средняя ночная яркость у Дубая за 2015 и 2024 годы по данным VIIRS. Поля шириной 72 км показаны в едином масштабе. Включены части соседних эмиратов и акватория.
-
 [Earth Observation Group, VIIRS VNL V2](https://doi.org/10.3390/rs13050922), [OpenLandMap, Hengl 2025, v0.4](https://doi.org/10.5281/zenodo.17294744), CC BY 4.0. [Taza, dubai-night-lights](https://github.com/taza-ae/dubai-night-lights/tree/e5468296de363eb15827609d448a3a01c78320b3), regional rasters, 2015 in tenths and 2024 in whole units. Nearest samples, reclassified. North-west corner E285000 N2812000, EPSG:32640.
 
-## Built-up surface around Dubai in 1990, 2000 and 2020 from the Global Human Settlement Layer
+</details>
 
-[![Built-up surface around Dubai in 1990, 2000 and 2020 from the Global Human Settlement Layer](../figures/Dubai_built_up_surface_GHSL_1990_2000_2020.svg)](../figures/Dubai_built_up_surface_GHSL_1990_2000_2020.svg)
+## Dubai’s built-up surface
 
-[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_built_up_surface_GHSL_1990_2000_2020.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_built_up_surface_GHSL_1990_2000_2020.svg)
+[![Built-up surface around Dubai in 1990, 2000 and 2020 from the Global Human Settlement Layer](../previews/Dubai_built_up_surface_GHSL_1990_2000_2020.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_built_up_surface_GHSL_1990_2000_2020.svg)
+
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_built_up_surface_GHSL_1990_2000_2020.svg) · [File on GitHub](../figures/Dubai_built_up_surface_GHSL_1990_2000_2020.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_built_up_surface_GHSL_1990_2000_2020.svg)
+
+Built-up surface around Dubai in 1990, 2000 and 2020 from the Global Human Settlement Layer
+
+<p dir="rtl" lang="ar">نسبة مساحة المباني في دبي ومحيطها في 1990 و2000 و2020</p>
+
+Площадь застройки Дубая и окрестностей в 1990, 2000 и 2020 годах по данным GHSL
+
+<details>
+<summary>Sources, method and limits</summary>
 
 Built-up surface fractions in matching 57 km windows. GHSL values are sampled on a 30 m grid and averaged to 300 m. The 2020 epoch is interpolated. Water is shown where more than half the Landsat pixels have MNDWI above zero and building coverage is below 0.5%. This measures footprint, not height or population.
 
-نسبة المساحة التي تشغلها المباني ضمن خلايا طول ضلعها 300 متر في دبي والمناطق المجاورة. قيم 2020 تقديرات بالاستيفاء.
-
-Доля земли под зданиями на сетке 300 м. Для 2020 года использована интерполяция. Синий цвет обозначает преимущественно водные ячейки с застройкой менее 0,5%.
-
 [Taza, dubai-from-space](https://github.com/taza-ae/dubai-from-space/tree/20987379cd50a857e30bf7b1ee3e302910ec7164), CC BY 4.0. Landsat imagery courtesy of the U.S. Geological Survey. [GHS-BUILT-S R2023A](https://doi.org/10.2905/9F06F36F-4B11-47EC-ABB0-4F8B7B1D72EA), © European Union, European Commission JRC, CC BY 4.0. Reprojected and aggregated. NW corner E286000 N2802000, UTM 40N.
 
-## Dry-season vegetation near the Dubai coast in 1990 and 2023 from Landsat
+</details>
 
-[![Dry-season vegetation near the Dubai coast in 1990 and 2023 from Landsat](../figures/Dubai_coastal_vegetation_Landsat_1990_and_2023.svg)](../figures/Dubai_coastal_vegetation_Landsat_1990_and_2023.svg)
+## Vegetation along the Dubai coast
 
-[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_coastal_vegetation_Landsat_1990_and_2023.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_coastal_vegetation_Landsat_1990_and_2023.svg)
+[![Dry-season vegetation near the Dubai coast in 1990 and 2023 from Landsat](../previews/Dubai_coastal_vegetation_Landsat_1990_and_2023.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_coastal_vegetation_Landsat_1990_and_2023.svg)
+
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_coastal_vegetation_Landsat_1990_and_2023.svg) · [File on GitHub](../figures/Dubai_coastal_vegetation_Landsat_1990_and_2023.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_coastal_vegetation_Landsat_1990_and_2023.svg)
+
+Dry-season vegetation near the Dubai coast in 1990 and 2023 from Landsat
+
+<p dir="rtl" lang="ar">الغطاء النباتي قرب ساحل دبي في موسم الجفاف في عامي 1990 و2023 من بيانات لاندسات</p>
+
+Растительность на побережье Дубая в сухой сезон 1990 и 2023 годов по данным Landsat
+
+<details>
+<summary>Sources, method and limits</summary>
 
 Fraction of 30 m pixels with median NDVI above 0.20 and MNDWI at or below zero in each 150 m cell. Cells with a majority of water pixels are blue. Both panels show the same part of Dubai. Green cover includes irrigated areas and natural vegetation. Thresholds and sensors affect results. Fewer than 0.002% of sample pixels lack observations and count as unclassified background.
 
-نسبة الغطاء النباتي في خلايا طول ضلعها 150 متراً خلال موسم الجفاف. يشمل الغطاء النباتات الطبيعية والمناطق المروية.
-
-Доля пикселей с индексом NDVI выше 0,20 вне воды в каждой ячейке 150 м. Показаны как поливные, так и природные участки. На результат влияют различия сенсоров и выбор порогов.
-
 [Taza, dubai-from-space](https://github.com/taza-ae/dubai-from-space/tree/20987379cd50a857e30bf7b1ee3e302910ec7164), CC BY 4.0. Landsat imagery courtesy of the U.S. Geological Survey. Dry-season medians harmonised between Landsat sensors, aggregated in 5 × 5 blocks. NW corner E298000 N2790000, UTM 40N.
 
-## Annual passenger traffic at Dubai International Airport from 2017 to 2025
+</details>
 
-[![Annual passenger traffic at Dubai International Airport from 2017 to 2025](../figures/Dubai_International_Airport_passenger_traffic_2017-2025.svg)](../figures/Dubai_International_Airport_passenger_traffic_2017-2025.svg)
+## Dubai Marina, Dubai — shoreline change, 1999–2025
 
-[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_International_Airport_passenger_traffic_2017-2025.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_International_Airport_passenger_traffic_2017-2025.svg)
+[![Dubai Marina shoreline changes between 1999 and 2025](../previews/Dubai_Marina_shoreline_1999-2025.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Marina_shoreline_1999-2025.svg)
 
-Annual passengers at Dubai International Airport (DXB), in millions, rounded to one decimal. The dashed line marks the 2019 volume. The series excludes Al Maktoum International Airport.
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Marina_shoreline_1999-2025.svg) · [File on GitHub](../figures/Dubai_Marina_shoreline_1999-2025.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_Marina_shoreline_1999-2025.svg)
 
-عدد المسافرين عبر مطار دبي الدولي بالملايين. يشير الخط المتقطع إلى مستوى عام 2019. لا تشمل الأرقام مطار آل مكتوم الدولي.
+Dubai Marina shoreline changes between 1999 and 2025
 
-Годовой пассажиропоток аэропорта DXB в миллионах. Пунктиром показан уровень 2019 года. Аэропорт Аль-Мактум в расчёт не входит.
+<p dir="rtl" lang="ar">تغير ساحل مرسى دبي بين عامي 1999 و2025</p>
 
-Original chart from reported annual totals. [Dubai Airports, Fact File](https://media.dubaiairports.ae/download/709f7b3a-b60a-4de3-a3de-2466423a7e16/dubaiairportsfactfile.pdf) and [Dubai Airports, 2025 annual results](https://media.dubaiairports.ae/dxb-sets-global-benchmark-as-record-traffic-become-the-norm/).
+Как появился канал Дубай Марина, 1999–2025
 
-## The five busiest city markets at Dubai International Airport in 2025
+<details>
+<summary>Sources, method and limits</summary>
 
-[![The five busiest city markets at Dubai International Airport in 2025](../figures/Dubai_International_Airport_five_busiest_city_markets_2025.svg)](../figures/Dubai_International_Airport_five_busiest_city_markets_2025.svg)
+Dubai Marina, Dubai, United Arab Emirates. Dubai Marina curves behind the beach. The mapped channel appears broken in places where bridges cross it. The separate island to the west is Bluewaters. Small maps show the same extent in 1999 and 2002. On the 2025 map orange shows water mapped as land since 1999, dark blue the reverse. The outline is derived from annual satellite imagery. Grid north is up. The red box on the 2025 locator marks the extent of the three local maps. The water classification on eastern Bluewaters Island is uncertain because of possible shadow. Light blue represents sea-connected water and cream represents land, including enclosed water. Coordinates mark the centre of the map. Orange and dark blue are endpoint differences, not construction dates. Change patches smaller than 0.5 ha are omitted. Shadows and differences in sensor resolution can affect the outline. Narrow structures and channels may be unresolved. Projection WGS 84 / UTM 40N.
 
-[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_International_Airport_five_busiest_city_markets_2025.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dubai_International_Airport_five_busiest_city_markets_2025.svg)
+Original map drawn from Taza, *dubai-coastline*, annual shoreline vectors ([1999](https://github.com/taza-ae/dubai-coastline/blob/18215792f8324cc14956b702daf39e0f98d25e48/coastline/1999.geojson), [2002](https://github.com/taza-ae/dubai-coastline/blob/18215792f8324cc14956b702daf39e0f98d25e48/coastline/2002.geojson), [2025](https://github.com/taza-ae/dubai-coastline/blob/18215792f8324cc14956b702daf39e0f98d25e48/coastline/2025.geojson)). [Method](https://github.com/taza-ae/dubai-coastline/blob/18215792f8324cc14956b702daf39e0f98d25e48/METHOD.md) · [Data licence](https://github.com/taza-ae/dubai-coastline/blob/18215792f8324cc14956b702daf39e0f98d25e48/LICENSE.md). Landsat imagery courtesy of the U.S. Geological Survey. Contains modified Copernicus Sentinel data (2025).
 
-Passenger totals by city market in 2025. Lines join representative city points on WGS 84 geodesics. They do not show aircraft tracks or individual airports. Equirectangular map, standard parallel about 37° N.
+</details>
 
-حركة المسافرين بالملايين حسب المدينة عام 2025. تربط الخطوط نقاطاً تمثل المدن ولا تبين مسارات الرحلات الفعلية.
+## Port Rashid and Dubai Maritime City, Dubai — shoreline change, 2003–2025
 
-Пассажиропоток по городам в миллионах за 2025 год. Показаны геодезические линии между условными центрами городов. Реальные трассы полётов могут отличаться.
+[![Shoreline of Port Rashid and Dubai Maritime City from 2003 to 2025](../previews/Port_Rashid_and_Dubai_Maritime_City_shoreline_2003-2025.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Port_Rashid_and_Dubai_Maritime_City_shoreline_2003-2025.svg)
 
-City totals from [Dubai Airports, Fact File](https://media.dubaiairports.ae/download/709f7b3a-b60a-4de3-a3de-2466423a7e16/dubaiairportsfactfile.pdf) and [Dubai Airports, 2025 annual results](https://media.dubaiairports.ae/dxb-sets-global-benchmark-as-record-traffic-become-the-norm/). [Natural Earth](https://www.naturalearthdata.com/) public domain land at 1:110 million and populated places (1:110 million, Jeddah at 1:50 million).
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Port_Rashid_and_Dubai_Maritime_City_shoreline_2003-2025.svg) · [File on GitHub](../figures/Port_Rashid_and_Dubai_Maritime_City_shoreline_2003-2025.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Port_Rashid_and_Dubai_Maritime_City_shoreline_2003-2025.svg)
 
-## Burj Khalifa construction milestones in Dubai and the levels reached between 2004 and 2010
+Shoreline of Port Rashid and Dubai Maritime City from 2003 to 2025
 
-[![Burj Khalifa construction milestones in Dubai and the levels reached between 2004 and 2010](../figures/Burj_Khalifa_construction_timeline_and_levels_2004-2010.svg)](../figures/Burj_Khalifa_construction_timeline_and_levels_2004-2010.svg)
+<p dir="rtl" lang="ar">ساحل ميناء راشد ومدينة دبي الملاحية من 2003 إلى 2025</p>
 
-[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Burj_Khalifa_construction_timeline_and_levels_2004-2010.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Burj_Khalifa_construction_timeline_and_levels_2004-2010.svg)
+Изменения берега у порта Рашид и Dubai Maritime City с 2003 по 2025 год
 
-Construction chronology for Burj Khalifa, Dubai. Green points show reported levels reached, joined as a visual guide. Orange marks indicate events on the time axis only. Dates other than the opening are specified to the month.
+<details>
+<summary>Sources, method and limits</summary>
 
-تبيّن النقاط الخضراء الطوابق التي وصل إليها البناء. تشير العلامات البرتقالية إلى توقيت مراحل المشروع فقط.
+Port Rashid and Dubai Maritime City, Dubai, United Arab Emirates. Dubai Maritime City occupies the broad projection west of the older docks. Dubai Creek enters the map at the eastern edge. Small maps show the same extent in 2003 and 2006. On the 2025 map orange shows water mapped as land since 2003, dark blue the reverse. The outline is derived from annual satellite imagery. Grid north is up. The red box on the 2025 locator marks the extent of the three local maps. Light blue represents sea-connected water and cream represents land, including enclosed water. Coordinates mark the centre of the map. Orange and dark blue are endpoint differences, not construction dates. Change patches smaller than 0.5 ha are omitted. Shadows and differences in sensor resolution can affect the outline. Narrow structures and channels may be unresolved. Projection WGS 84 / UTM 40N.
 
-Зелёные точки показывают достигнутые этажи. Оранжевые отметки обозначают даты этапов работ. Даты приведены с точностью до месяца, кроме даты открытия.
+Original map drawn from Taza, *dubai-coastline*, annual shoreline vectors ([2003](https://github.com/taza-ae/dubai-coastline/blob/18215792f8324cc14956b702daf39e0f98d25e48/coastline/2003.geojson), [2006](https://github.com/taza-ae/dubai-coastline/blob/18215792f8324cc14956b702daf39e0f98d25e48/coastline/2006.geojson), [2025](https://github.com/taza-ae/dubai-coastline/blob/18215792f8324cc14956b702daf39e0f98d25e48/coastline/2025.geojson)). [Method](https://github.com/taza-ae/dubai-coastline/blob/18215792f8324cc14956b702daf39e0f98d25e48/METHOD.md) · [Data licence](https://github.com/taza-ae/dubai-coastline/blob/18215792f8324cc14956b702daf39e0f98d25e48/LICENSE.md). Landsat imagery courtesy of the U.S. Geological Survey. Contains modified Copernicus Sentinel data (2025).
 
-[Emaar, Burj Khalifa fact sheet, milestones and facts at a glance](https://www.burjkhalifa.ae/img/fact-sheet.pdf).
+</details>
 
-## Geometric horizon distances at the 452 m and 555 m observation heights of Burj Khalifa
+## Bluewaters Island, Dubai — shoreline change, 2012–2025
 
-[![Geometric horizon distances at the 452 m and 555 m observation heights of Burj Khalifa](../figures/Burj_Khalifa_geometric_horizon_from_observation_decks.svg)](../figures/Burj_Khalifa_geometric_horizon_from_observation_decks.svg)
+[![Bluewaters Island and the changing Dubai shoreline from 2012 to 2025](../previews/Bluewaters_Island_shoreline_2012-2025.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Bluewaters_Island_shoreline_2012-2025.svg)
 
-[SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Burj_Khalifa_geometric_horizon_from_observation_decks.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Burj_Khalifa_geometric_horizon_from_observation_decks.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Bluewaters_Island_shoreline_2012-2025.svg) · [File on GitHub](../figures/Bluewaters_Island_shoreline_2012-2025.svg) · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bluewaters_Island_shoreline_2012-2025.svg)
 
-Straight-line distance to the tangent point on a sphere with radius 6371 km. The observer is placed 452 or 555 m above the idealised surface at the base of the tower. Vertical exaggeration approximately 42 times. Refraction, terrain, buildings and weather are excluded.
+Bluewaters Island and the changing Dubai shoreline from 2012 to 2025
 
-المسافة المستقيمة إلى نقطة التماس على كرة نصف قطرها 6371 كم. المقياس الرأسي مبالغ فيه. لا يشمل الحساب الانكسار الجوي أو التضاريس أو المباني.
+<p dir="rtl" lang="ar">جزيرة بلوواترز وتغير ساحل دبي من 2012 إلى 2025</p>
 
-Расстояние по прямой до точки касания на сфере радиусом 6371 км. Высоты отсчитаны от условной поверхности у основания здания. Вертикальный масштаб увеличен примерно в 42 раза. Рефракция, рельеф и застройка не учтены.
+Остров Блууотерс и изменение побережья Дубая с 2012 по 2025 год
 
-Observation heights from [Emaar](https://www.emaar.com/en/at-the-top-burj-khalifa). Original calculations by the Pythagorean theorem, d² = (R + h)² − R².
+<details>
+<summary>Sources, method and limits</summary>
+
+Bluewaters Island, Dubai, United Arab Emirates. A small offshore patch is visible in 2013. The 2025 outline faces the southwestern entrance to Dubai Marina. Shadows near Ain Dubai may appear as water on the eastern side of the island. Small maps show the same extent in 2012 and 2013. On the 2025 map orange shows water mapped as land since 2012, dark blue the reverse. The outline is derived from annual satellite imagery. Grid north is up. The red box on the 2025 locator marks the extent of the three local maps. Light blue represents sea-connected water and cream represents land, including enclosed water. Coordinates mark the centre of the map. Orange and dark blue are endpoint differences, not construction dates. Change patches smaller than 0.5 ha are omitted. Shadows and differences in sensor resolution can affect the outline. Narrow structures and channels may be unresolved. Projection WGS 84 / UTM 40N.
+
+Original map drawn from Taza, *dubai-coastline*, annual shoreline vectors ([2012](https://github.com/taza-ae/dubai-coastline/blob/18215792f8324cc14956b702daf39e0f98d25e48/coastline/2012.geojson), [2013](https://github.com/taza-ae/dubai-coastline/blob/18215792f8324cc14956b702daf39e0f98d25e48/coastline/2013.geojson), [2025](https://github.com/taza-ae/dubai-coastline/blob/18215792f8324cc14956b702daf39e0f98d25e48/coastline/2025.geojson)). [Method](https://github.com/taza-ae/dubai-coastline/blob/18215792f8324cc14956b702daf39e0f98d25e48/METHOD.md) · [Data licence](https://github.com/taza-ae/dubai-coastline/blob/18215792f8324cc14956b702daf39e0f98d25e48/LICENSE.md). Landsat imagery courtesy of the U.S. Geological Survey. Contains modified Copernicus Sentinel data (2025).
+
+</details>
+
+## Vegetation around the sites of Zabeel and Mushrif parks in Dubai, 2000 and 2023
+
+[![Vegetation around the sites of Zabeel and Mushrif parks in Dubai, 2000 and 2023](../previews/Dubai_Zabeel_and_Mushrif_parks_vegetation_Landsat_2000_and_2023.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Zabeel_and_Mushrif_parks_vegetation_Landsat_2000_and_2023.svg)
+
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Zabeel_and_Mushrif_parks_vegetation_Landsat_2000_and_2023.svg) · [File on GitHub](../figures/Dubai_Zabeel_and_Mushrif_parks_vegetation_Landsat_2000_and_2023.svg)
+
+<p dir="rtl" lang="ar">الغطاء النباتي حول موقعي حديقتي زعبيل ومشرف في دبي في عامي 2000 و2023</p>
+
+Растительность вокруг нынешних парков Забиль и Мушриф в Дубае в 2000 и 2023 годах
+
+<details>
+<summary>Sources, method and limits</summary>
+
+Matching 7.2 × 3.84 km windows around the present-day sites of Zabeel Park and Mushrif Park. Green share includes all green pixels in the frame and cannot be interpreted as the percentage of vegetation within park boundaries. Earlier panels refer to the sites irrespective of when the parks opened. Dry-season Landsat median composites. Green classes show pixels with NDVI above 0.20 and MNDWI at most zero. Mixed pixels and seasonal differences affect the result. WGS 84 / UTM zone 40N, grid north up.
+
+[Taza, dubai-from-space](https://github.com/taza-ae/dubai-from-space/tree/20987379cd50a857e30bf7b1ee3e302910ec7164), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Landsat imagery courtesy of the U.S. Geological Survey. Reference points from Wikidata P625 (CC0). [Dubai Frame](https://www.wikidata.org/wiki/Q20386392), [Mushrif Park](https://www.wikidata.org/wiki/Q6630347). Map grids, NW corner and source sampling interval in metres (UTM 40N) — E324940 N2794020, 30 m, 240 × 128 · E324940 N2794020, 30 m, 240 × 128 · E340360 N2792010, 30 m, 240 × 128 · E340360 N2792010, 30 m, 240 × 128.
+
+</details>
+
+## Vegetation around Dubai Creek Golf and Yacht Club, Emirates Golf Club and Jumeirah Golf Estates in 2023
+
+[![Vegetation around Dubai Creek Golf and Yacht Club, Emirates Golf Club and Jumeirah Golf Estates in 2023](../previews/Dubai_Creek_Emirates_and_Jumeirah_golf_courses_vegetation_Landsat_2023.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Creek_Emirates_and_Jumeirah_golf_courses_vegetation_Landsat_2023.svg)
+
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Creek_Emirates_and_Jumeirah_golf_courses_vegetation_Landsat_2023.svg) · [File on GitHub](../figures/Dubai_Creek_Emirates_and_Jumeirah_golf_courses_vegetation_Landsat_2023.svg)
+
+<p dir="rtl" lang="ar">الغطاء النباتي حول ثلاثة ملاعب للغولف في دبي عام 2023</p>
+
+Растительность у гольф-клубов Dubai Creek, Emirates и Jumeirah Golf Estates в Дубае в 2023 году
+
+<details>
+<summary>Sources, method and limits</summary>
+
+Dubai Creek Golf and Yacht Club, Emirates Golf Club and Jumeirah Golf Estates at the same scale. Each green share is the fraction of green pixels in the full 4.8 km square. Golf courses, neighbouring residential gardens and nearby parks may all contribute. Dry-season Landsat median composites. Green classes show pixels with NDVI above 0.20 and MNDWI at most zero. Mixed pixels and seasonal differences affect the result. WGS 84 / UTM zone 40N, grid north up.
+
+[Taza, dubai-from-space](https://github.com/taza-ae/dubai-from-space/tree/20987379cd50a857e30bf7b1ee3e302910ec7164), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Landsat imagery courtesy of the U.S. Geological Survey. Map grids, NW corner and source sampling interval in metres (UTM 40N) — E329590 N2794740, 30 m, 160 × 160 · E311830 N2777790, 30 m, 160 × 160 · E315790 N2771430, 30 m, 160 × 160.
+
+</details>
+
+## Vegetation around Meydan Racecourse, Dubai, mapped with Landsat and ESA WorldCover in 2021
+
+[![Vegetation around Meydan Racecourse, Dubai, mapped with Landsat and ESA WorldCover in 2021](../previews/Meydan_Racecourse_Dubai_Landsat_and_WorldCover_vegetation_2021.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Meydan_Racecourse_Dubai_Landsat_and_WorldCover_vegetation_2021.svg)
+
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Meydan_Racecourse_Dubai_Landsat_and_WorldCover_vegetation_2021.svg) · [File on GitHub](../figures/Meydan_Racecourse_Dubai_Landsat_and_WorldCover_vegetation_2021.svg)
+
+<p dir="rtl" lang="ar">الغطاء النباتي حول مضمار ميدان في دبي وفق بيانات لاندسات وورلد كوفر لعام 2021</p>
+
+Растительность у ипподрома Мейдан в Дубае по данным Landsat и ESA WorldCover за 2021 год
+
+<details>
+<summary>Sources, method and limits</summary>
+
+The same 3.6 km square around Meydan Racecourse in Dubai. The left panel uses Landsat for May–October 2021. The right panel groups tree cover, shrubland, grassland, cropland and herbaceous wetland in WorldCover v200. Both use rounded grid alignment, with centres within one Landsat pixel. Differences between panels reflect class definitions, season and resolution. Dry-season Landsat median composites. Green classes show pixels with NDVI above 0.20 and MNDWI at most zero. Mixed pixels and seasonal differences affect the result. WGS 84 / UTM zone 40N, grid north up.
+
+[Taza, dubai-from-space](https://github.com/taza-ae/dubai-from-space/tree/20987379cd50a857e30bf7b1ee3e302910ec7164), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Landsat imagery courtesy of the U.S. Geological Survey. [Zanaga et al., ESA WorldCover 10 m 2021 v200](https://doi.org/10.5281/zenodo.7254221), [CC BY 4.0](https://esa-worldcover.org/en/data-access). © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. Reprojected, grouped, filtered and simplified. Reference points from Wikidata P625 (CC0). [Meydan Racecourse](https://www.wikidata.org/wiki/Q7836567). Map grids, NW corner and source sampling interval in metres (UTM 40N) — E327850 N2784420, 30 m, 120 × 120 · E327854 N2784425, 10 m, 360 × 360.
+
+</details>
+
+## Dubai South, the Expo 2020 site and Al Maktoum International Airport near Jebel Ali in 2021
+
+[![Dubai South, the Expo 2020 site and Al Maktoum International Airport near Jebel Ali in 2021](../previews/Dubai_South_Expo_2020_Al_Maktoum_Airport_and_Jebel_Ali_map_2021.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_South_Expo_2020_Al_Maktoum_Airport_and_Jebel_Ali_map_2021.svg)
+
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_South_Expo_2020_Al_Maktoum_Airport_and_Jebel_Ali_map_2021.svg) · [File on GitHub](../figures/Dubai_South_Expo_2020_Al_Maktoum_Airport_and_Jebel_Ali_map_2021.svg)
+
+<p dir="rtl" lang="ar">دبي الجنوب وموقع إكسبو 2020 ومطار آل مكتوم الدولي قرب جبل علي عام 2021</p>
+
+Дубай-Саут, площадка Экспо-2020 и аэропорт Аль-Мактум рядом с Джебель-Али в 2021 году
+
+<details>
+<summary>Sources, method and limits</summary>
+
+Urban setting of the Expo 2020 site between Jebel Ali and Al Maktoum International Airport. The map represents the 2021 WorldCover epoch and predates subsequent development. No project boundaries are shown. Map percentages use all sampled cells of the main rectangle before smoothing. They do not describe administrative areas. Built-up includes roads. Vegetation includes crops and wetlands. Grouped ESA WorldCover classes for 2021. The source has nominal 10 m resolution. Maps are generalised, so narrow channels and small patches may disappear. WGS 84 / UTM zone 40N, grid north up.
+
+[Zanaga et al., ESA WorldCover 10 m 2021 v200](https://doi.org/10.5281/zenodo.7254221), [CC BY 4.0](https://esa-worldcover.org/en/data-access). © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. Reprojected, grouped, filtered and simplified. Reference points from Wikidata P625 (CC0). [Expo 2020](https://www.wikidata.org/wiki/Q2629370), [Al Maktoum International Airport](https://www.wikidata.org/wiki/Q1065223), [Dubai Parks and Resorts](https://www.wikidata.org/wiki/Q27890232). Map grids, NW corner and source sampling interval in metres (UTM 40N) — E297172 N2769107, 20 m, 1400 × 1050.
+
+</details>
+
+---
+
+[← Islands and waterways](islands.md) · [All chapters](../README.md) · [Buildings and architecture →](buildings.md)
