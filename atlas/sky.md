@@ -197,7 +197,7 @@ Original vector diagram by Taza. The hour-line angle measured clockwise from tru
 
 [![Circumpolar and never-rising declination limits at the latitude of Dubai](../previews/Dubai_circumpolar_sky_limits_by_stellar_declination.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_circumpolar_sky_limits_by_stellar_declination.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_circumpolar_sky_limits_by_stellar_declination.svg) · [GitHub](../figures/Dubai_circumpolar_sky_limits_by_stellar_declination.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_circumpolar_sky_limits_by_stellar_declination.svg) · [GitHub](../figures/Dubai_circumpolar_sky_limits_by_stellar_declination.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_circumpolar_sky_limits_by_stellar_declination.svg)
 
 Circumpolar and never-rising declination limits at the latitude of Dubai
 

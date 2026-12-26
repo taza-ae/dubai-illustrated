@@ -109,11 +109,13 @@ Observation heights from [Emaar](https://www.emaar.com/en/at-the-top-burj-khalif
 
 </details>
 
-## Distances from the Burj Khalifa to six Dubai landmarks, with 5 km rings
+## Distances from the Burj Khalifa
 
 [![Distances from the Burj Khalifa to six Dubai landmarks, with 5 km rings](../previews/Burj_Khalifa_distances_to_Dubai_landmarks_map_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Burj_Khalifa_distances_to_Dubai_landmarks_map_2026.svg)
 
 [Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Burj_Khalifa_distances_to_Dubai_landmarks_map_2026.svg) · [GitHub](../figures/Burj_Khalifa_distances_to_Dubai_landmarks_map_2026.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Burj_Khalifa_distances_to_Dubai_landmarks_map_2026.svg)
+
+Distances from the Burj Khalifa to six Dubai landmarks, with 5 km rings
 
 <p dir="rtl" lang="ar">المسافات من برج خليفة إلى ستة معالم في دبي مع دوائر كل خمسة كيلومترات</p>
 

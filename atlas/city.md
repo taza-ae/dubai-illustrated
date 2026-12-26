@@ -130,11 +130,13 @@ Original map drawn from Taza, *dubai-coastline*, annual shoreline vectors ([2012
 
 </details>
 
-## Vegetation around the sites of Zabeel and Mushrif parks in Dubai, 2000 and 2023
+## Vegetation around two Dubai parks
 
 [![Vegetation around the sites of Zabeel and Mushrif parks in Dubai, 2000 and 2023](../previews/Dubai_Zabeel_and_Mushrif_parks_vegetation_Landsat_2000_and_2023.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Zabeel_and_Mushrif_parks_vegetation_Landsat_2000_and_2023.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Zabeel_and_Mushrif_parks_vegetation_Landsat_2000_and_2023.svg) · [GitHub](../figures/Dubai_Zabeel_and_Mushrif_parks_vegetation_Landsat_2000_and_2023.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Zabeel_and_Mushrif_parks_vegetation_Landsat_2000_and_2023.svg) · [GitHub](../figures/Dubai_Zabeel_and_Mushrif_parks_vegetation_Landsat_2000_and_2023.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_Zabeel_and_Mushrif_parks_vegetation_Landsat_2000_and_2023.svg)
+
+Vegetation around the sites of Zabeel and Mushrif parks in Dubai, 2000 and 2023
 
 <p dir="rtl" lang="ar">الغطاء النباتي حول موقعي حديقتي زعبيل ومشرف في دبي في عامي 2000 و2023</p>
 
@@ -149,11 +151,13 @@ Matching 7.2 × 3.84 km windows around the present-day sites of Zabeel Park and 
 
 </details>
 
-## Vegetation around Dubai Creek Golf and Yacht Club, Emirates Golf Club and Jumeirah Golf Estates in 2023
+## Green patterns around Dubai golf courses
 
 [![Vegetation around Dubai Creek Golf and Yacht Club, Emirates Golf Club and Jumeirah Golf Estates in 2023](../previews/Dubai_Creek_Emirates_and_Jumeirah_golf_courses_vegetation_Landsat_2023.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Creek_Emirates_and_Jumeirah_golf_courses_vegetation_Landsat_2023.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Creek_Emirates_and_Jumeirah_golf_courses_vegetation_Landsat_2023.svg) · [GitHub](../figures/Dubai_Creek_Emirates_and_Jumeirah_golf_courses_vegetation_Landsat_2023.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Creek_Emirates_and_Jumeirah_golf_courses_vegetation_Landsat_2023.svg) · [GitHub](../figures/Dubai_Creek_Emirates_and_Jumeirah_golf_courses_vegetation_Landsat_2023.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_Creek_Emirates_and_Jumeirah_golf_courses_vegetation_Landsat_2023.svg)
+
+Vegetation around Dubai Creek Golf and Yacht Club, Emirates Golf Club and Jumeirah Golf Estates in 2023
 
 <p dir="rtl" lang="ar">الغطاء النباتي حول ثلاثة ملاعب للغولف في دبي عام 2023</p>
 
@@ -168,11 +172,13 @@ Dubai Creek Golf and Yacht Club, Emirates Golf Club and Jumeirah Golf Estates at
 
 </details>
 
-## Vegetation around Meydan Racecourse, Dubai, mapped with Landsat and ESA WorldCover in 2021
+## Meydan Racecourse from two satellite products
 
 [![Vegetation around Meydan Racecourse, Dubai, mapped with Landsat and ESA WorldCover in 2021](../previews/Meydan_Racecourse_Dubai_Landsat_and_WorldCover_vegetation_2021.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Meydan_Racecourse_Dubai_Landsat_and_WorldCover_vegetation_2021.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Meydan_Racecourse_Dubai_Landsat_and_WorldCover_vegetation_2021.svg) · [GitHub](../figures/Meydan_Racecourse_Dubai_Landsat_and_WorldCover_vegetation_2021.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Meydan_Racecourse_Dubai_Landsat_and_WorldCover_vegetation_2021.svg) · [GitHub](../figures/Meydan_Racecourse_Dubai_Landsat_and_WorldCover_vegetation_2021.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Meydan_Racecourse_Dubai_Landsat_and_WorldCover_vegetation_2021.svg)
+
+Vegetation around Meydan Racecourse, Dubai, mapped with Landsat and ESA WorldCover in 2021
 
 <p dir="rtl" lang="ar">الغطاء النباتي حول مضمار ميدان في دبي وفق بيانات لاندسات وورلد كوفر لعام 2021</p>
 
@@ -187,11 +193,13 @@ The same 3.6 km square around Meydan Racecourse in Dubai. The left panel uses La
 
 </details>
 
-## Dubai South, the Expo 2020 site and Al Maktoum International Airport near Jebel Ali in 2021
+## Dubai South and Jebel Ali
 
 [![Dubai South, the Expo 2020 site and Al Maktoum International Airport near Jebel Ali in 2021](../previews/Dubai_South_Expo_2020_Al_Maktoum_Airport_and_Jebel_Ali_map_2021.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_South_Expo_2020_Al_Maktoum_Airport_and_Jebel_Ali_map_2021.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_South_Expo_2020_Al_Maktoum_Airport_and_Jebel_Ali_map_2021.svg) · [GitHub](../figures/Dubai_South_Expo_2020_Al_Maktoum_Airport_and_Jebel_Ali_map_2021.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_South_Expo_2020_Al_Maktoum_Airport_and_Jebel_Ali_map_2021.svg) · [GitHub](../figures/Dubai_South_Expo_2020_Al_Maktoum_Airport_and_Jebel_Ali_map_2021.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_South_Expo_2020_Al_Maktoum_Airport_and_Jebel_Ali_map_2021.svg)
+
+Dubai South, the Expo 2020 site and Al Maktoum International Airport near Jebel Ali in 2021
 
 <p dir="rtl" lang="ar">دبي الجنوب وموقع إكسبو 2020 ومطار آل مكتوم الدولي قرب جبل علي عام 2021</p>
 

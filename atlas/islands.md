@@ -4,11 +4,13 @@
 
 Compare reclaimed islands at the same scale and follow Dubai Creek to the sea. Satellite outlines can miss narrow channels, especially under bridges.
 
-## Palm Jebel Ali and Palm Jumeirah at the same scale in Dubai, 2026
+## Palm Jebel Ali and Palm Jumeirah
 
 [![Palm Jebel Ali and Palm Jumeirah at the same scale in Dubai, 2026](../previews/Palm_Jebel_Ali_and_Palm_Jumeirah_at_the_same_scale_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Palm_Jebel_Ali_and_Palm_Jumeirah_at_the_same_scale_2026.svg)
 
 [Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Palm_Jebel_Ali_and_Palm_Jumeirah_at_the_same_scale_2026.svg) · [GitHub](../figures/Palm_Jebel_Ali_and_Palm_Jumeirah_at_the_same_scale_2026.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Palm_Jebel_Ali_and_Palm_Jumeirah_at_the_same_scale_2026.svg)
+
+Palm Jebel Ali and Palm Jumeirah at the same scale in Dubai, 2026
 
 <p dir="rtl" lang="ar">مقارنة نخلة جبل علي ونخلة جميرا في دبي بمقياس رسم واحد عام 2026</p>
 
@@ -23,11 +25,13 @@ Two palm-shaped developments at the same scale in Dubai. Land mapped as sea in 1
 
 </details>
 
-## Palm Jumeirah in Dubai, with the trunk, fronds and two openings in the crescent
+## Palm Jumeirah, Dubai
 
 [![Palm Jumeirah in Dubai, with the trunk, fronds and two openings in the crescent](../previews/Palm_Jumeirah_trunk_fronds_and_crescent_map_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Palm_Jumeirah_trunk_fronds_and_crescent_map_2026.svg)
 
 [Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Palm_Jumeirah_trunk_fronds_and_crescent_map_2026.svg) · [GitHub](../figures/Palm_Jumeirah_trunk_fronds_and_crescent_map_2026.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Palm_Jumeirah_trunk_fronds_and_crescent_map_2026.svg)
+
+Palm Jumeirah in Dubai, with the trunk, fronds and two openings in the crescent
 
 <p dir="rtl" lang="ar">خريطة نخلة جميرا في دبي مع الجذع والسعفات والفتحتين في الهلال الخارجي</p>
 
@@ -42,11 +46,13 @@ The trunk, fronds and three sections of the crescent at Palm Jumeirah in Dubai. 
 
 </details>
 
-## Reclaimed land at The World archipelago in Dubai grouped by patch area, 2026
+## The World, Dubai
 
 [![Reclaimed land at The World archipelago in Dubai grouped by patch area, 2026](../previews/The_World_Dubai_reclaimed_land_by_patch_area_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/The_World_Dubai_reclaimed_land_by_patch_area_2026.svg)
 
 [Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/The_World_Dubai_reclaimed_land_by_patch_area_2026.svg) · [GitHub](../figures/The_World_Dubai_reclaimed_land_by_patch_area_2026.svg) · [Commons](https://commons.wikimedia.org/wiki/File:The_World_Dubai_reclaimed_land_by_patch_area_2026.svg)
+
+Reclaimed land at The World archipelago in Dubai grouped by patch area, 2026
 
 <p dir="rtl" lang="ar">توزيع مساحات اليابسة المستصلحة في جزر العالم بدبي حسب المساحة عام 2026</p>
 
@@ -61,11 +67,13 @@ Reclaimed land at The World archipelago, Dubai, coloured by the UTM area of each
 
 </details>
 
-## Palm Jumeirah fronds at 10 m and 30 m resolution in Dubai, 2026
+## Palm Jumeirah at two pixel sizes
 
 [![Palm Jumeirah fronds at 10 m and 30 m resolution in Dubai, 2026](../previews/Palm_Jumeirah_fronds_Sentinel_2_and_Landsat_pixel_sizes_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Palm_Jumeirah_fronds_Sentinel_2_and_Landsat_pixel_sizes_2026.svg)
 
 [Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Palm_Jumeirah_fronds_Sentinel_2_and_Landsat_pixel_sizes_2026.svg) · [GitHub](../figures/Palm_Jumeirah_fronds_Sentinel_2_and_Landsat_pixel_sizes_2026.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Palm_Jumeirah_fronds_Sentinel_2_and_Landsat_pixel_sizes_2026.svg)
+
+Palm Jumeirah fronds at 10 m and 30 m resolution in Dubai, 2026
 
 <p dir="rtl" lang="ar">سعفات نخلة جميرا في دبي بدقة عشرة أمتار وثلاثين متراً عام 2026</p>
 
@@ -80,11 +88,13 @@ Dubai, Palm Jumeirah. The two panels cover exactly the same 2.3 km wide area, wi
 
 </details>
 
-## Location of artificial islands and major ports along the coast of Dubai, 2026
+## Dubai’s artificial islands and ports
 
 [![Location of artificial islands and major ports along the coast of Dubai, 2026](../previews/Dubai_artificial_islands_and_ports_overview_map_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_artificial_islands_and_ports_overview_map_2026.svg)
 
 [Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_artificial_islands_and_ports_overview_map_2026.svg) · [GitHub](../figures/Dubai_artificial_islands_and_ports_overview_map_2026.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_artificial_islands_and_ports_overview_map_2026.svg)
+
+Location of artificial islands and major ports along the coast of Dubai, 2026
 
 <p dir="rtl" lang="ar">مواقع الجزر الاصطناعية والموانئ الرئيسية على ساحل دبي عام 2026</p>
 
@@ -99,11 +109,13 @@ Overview of the Dubai coast in 2026 from Jebel Ali to Deira. Seven selected area
 
 </details>
 
-## Dubai Islands off Deira between Dubai Creek and Al Mamzar, 2026
+## Dubai Islands and the Deira waterfront
 
 [![Dubai Islands off Deira between Dubai Creek and Al Mamzar, 2026](../previews/Dubai_Islands_Deira_and_Al_Mamzar_location_map_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Islands_Deira_and_Al_Mamzar_location_map_2026.svg)
 
 [Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Islands_Deira_and_Al_Mamzar_location_map_2026.svg) · [GitHub](../figures/Dubai_Islands_Deira_and_Al_Mamzar_location_map_2026.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_Islands_Deira_and_Al_Mamzar_location_map_2026.svg)
+
+Dubai Islands off Deira between Dubai Creek and Al Mamzar, 2026
 
 <p dir="rtl" lang="ar">جزر دبي قبالة ديرة بين خور دبي والممزر عام 2026</p>
 
@@ -118,11 +130,13 @@ Location of Dubai Islands off Deira, with the entrance to Dubai Creek, the Gold 
 
 </details>
 
-## Dubai Creek and the Dubai Water Canal through Ras Al Khor and Business Bay, 2026
+## Dubai Creek and the Dubai Water Canal
 
 [![Dubai Creek and the Dubai Water Canal through Ras Al Khor and Business Bay, 2026](../previews/Dubai_Creek_Business_Bay_and_Dubai_Water_Canal_map_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Creek_Business_Bay_and_Dubai_Water_Canal_map_2026.svg)
 
 [Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Creek_Business_Bay_and_Dubai_Water_Canal_map_2026.svg) · [GitHub](../figures/Dubai_Creek_Business_Bay_and_Dubai_Water_Canal_map_2026.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_Creek_Business_Bay_and_Dubai_Water_Canal_map_2026.svg)
+
+Dubai Creek and the Dubai Water Canal through Ras Al Khor and Business Bay, 2026
 
 <p dir="rtl" lang="ar">خور دبي وقناة دبي المائية عبر رأس الخور والخليج التجاري عام 2026</p>
 
@@ -137,11 +151,13 @@ Waterways of central Dubai from Dubai Creek through Ras Al Khor and Business Bay
 
 </details>
 
-## Dubai Creek, the gold and spice souks of Deira and the historic Bur Dubai bank in 2026
+## The two banks of old Dubai
 
 [![Dubai Creek, the gold and spice souks of Deira and the historic Bur Dubai bank in 2026](../previews/Old_Dubai_Creek_Deira_souks_and_Bur_Dubai_location_map_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Old_Dubai_Creek_Deira_souks_and_Bur_Dubai_location_map_2026.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Old_Dubai_Creek_Deira_souks_and_Bur_Dubai_location_map_2026.svg) · [GitHub](../figures/Old_Dubai_Creek_Deira_souks_and_Bur_Dubai_location_map_2026.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Old_Dubai_Creek_Deira_souks_and_Bur_Dubai_location_map_2026.svg) · [GitHub](../figures/Old_Dubai_Creek_Deira_souks_and_Bur_Dubai_location_map_2026.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Old_Dubai_Creek_Deira_souks_and_Bur_Dubai_location_map_2026.svg)
+
+Dubai Creek, the gold and spice souks of Deira and the historic Bur Dubai bank in 2026
 
 <p dir="rtl" lang="ar">خور دبي وسوقا الذهب والتوابل في ديرة وضفة بر دبي التاريخية عام 2026</p>
 
@@ -156,11 +172,13 @@ Location of the Gold Souk and Spice Souk in Deira across the creek from Dubai Mu
 
 </details>
 
-## Burj Al Arab, Jumeirah Beach Hotel and Wild Wadi Water Park on the coast of Dubai in 2026
+## Burj Al Arab and the Jumeirah shore
 
 [![Burj Al Arab, Jumeirah Beach Hotel and Wild Wadi Water Park on the coast of Dubai in 2026](../previews/Burj_Al_Arab_and_Jumeirah_Beach_Hotel_shoreline_location_map_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Burj_Al_Arab_and_Jumeirah_Beach_Hotel_shoreline_location_map_2026.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Burj_Al_Arab_and_Jumeirah_Beach_Hotel_shoreline_location_map_2026.svg) · [GitHub](../figures/Burj_Al_Arab_and_Jumeirah_Beach_Hotel_shoreline_location_map_2026.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Burj_Al_Arab_and_Jumeirah_Beach_Hotel_shoreline_location_map_2026.svg) · [GitHub](../figures/Burj_Al_Arab_and_Jumeirah_Beach_Hotel_shoreline_location_map_2026.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Burj_Al_Arab_and_Jumeirah_Beach_Hotel_shoreline_location_map_2026.svg)
+
+Burj Al Arab, Jumeirah Beach Hotel and Wild Wadi Water Park on the coast of Dubai in 2026
 
 <p dir="rtl" lang="ar">برج العرب وفندق جميرا بيتش وحديقة وايلد وادي المائية على ساحل دبي في 2026</p>
 

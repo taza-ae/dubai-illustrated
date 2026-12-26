@@ -8,7 +8,7 @@ See how the winds at Dubai International change during a day and compare visibil
 
 [![Wind roses at Dubai International Airport at 06:00 and 15:00 local time, 2015–2024](../previews/Dubai_International_Airport_wind_roses_morning_and_afternoon_2015-2024.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_International_Airport_wind_roses_morning_and_afternoon_2015-2024.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_International_Airport_wind_roses_morning_and_afternoon_2015-2024.svg) · [GitHub](../figures/Dubai_International_Airport_wind_roses_morning_and_afternoon_2015-2024.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_International_Airport_wind_roses_morning_and_afternoon_2015-2024.svg) · [GitHub](../figures/Dubai_International_Airport_wind_roses_morning_and_afternoon_2015-2024.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_International_Airport_wind_roses_morning_and_afternoon_2015-2024.svg)
 
 Wind roses at Dubai International Airport at 06:00 and 15:00 local time, 2015–2024
 
@@ -29,7 +29,7 @@ Wind roses at Dubai International Airport at 06:00 and 15:00 local time, 2015–
 
 [![Mean air temperature by month and hour at Dubai International Airport, 2015–2024](../previews/Dubai_airport_air_temperature_by_month_and_hour_2015-2024.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_airport_air_temperature_by_month_and_hour_2015-2024.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_airport_air_temperature_by_month_and_hour_2015-2024.svg) · [GitHub](../figures/Dubai_airport_air_temperature_by_month_and_hour_2015-2024.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_airport_air_temperature_by_month_and_hour_2015-2024.svg) · [GitHub](../figures/Dubai_airport_air_temperature_by_month_and_hour_2015-2024.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_airport_air_temperature_by_month_and_hour_2015-2024.svg)
 
 Mean air temperature by month and hour at Dubai International Airport, 2015–2024
 
@@ -50,7 +50,7 @@ Mean air temperature by month and hour at Dubai International Airport, 2015–20
 
 [![Median wind speed and hourly percentile band at Dubai International Airport, 2015–2024](../previews/Dubai_airport_hourly_wind_speed_median_and_percentiles_2015-2024.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_airport_hourly_wind_speed_median_and_percentiles_2015-2024.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_airport_hourly_wind_speed_median_and_percentiles_2015-2024.svg) · [GitHub](../figures/Dubai_airport_hourly_wind_speed_median_and_percentiles_2015-2024.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_airport_hourly_wind_speed_median_and_percentiles_2015-2024.svg) · [GitHub](../figures/Dubai_airport_hourly_wind_speed_median_and_percentiles_2015-2024.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_airport_hourly_wind_speed_median_and_percentiles_2015-2024.svg)
 
 Median wind speed and hourly percentile band at Dubai International Airport, 2015–2024
 
@@ -71,7 +71,7 @@ Median wind speed and hourly percentile band at Dubai International Airport, 201
 
 [![Visibility below 5 km by month and local hour at Dubai International Airport, 2015–2024](../previews/Dubai_airport_frequency_of_visibility_below_5_km_2015-2024.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_airport_frequency_of_visibility_below_5_km_2015-2024.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_airport_frequency_of_visibility_below_5_km_2015-2024.svg) · [GitHub](../figures/Dubai_airport_frequency_of_visibility_below_5_km_2015-2024.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_airport_frequency_of_visibility_below_5_km_2015-2024.svg) · [GitHub](../figures/Dubai_airport_frequency_of_visibility_below_5_km_2015-2024.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_airport_frequency_of_visibility_below_5_km_2015-2024.svg)
 
 Visibility below 5 km by month and local hour at Dubai International Airport, 2015–2024
 
@@ -92,7 +92,7 @@ Visibility below 5 km by month and local hour at Dubai International Airport, 20
 
 [![Seasonal daily cycles of mean sea-level pressure at Dubai International Airport, 2015–2024](../previews/Dubai_airport_daily_sea_level_pressure_cycle_by_season_2015-2024.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_airport_daily_sea_level_pressure_cycle_by_season_2015-2024.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_airport_daily_sea_level_pressure_cycle_by_season_2015-2024.svg) · [GitHub](../figures/Dubai_airport_daily_sea_level_pressure_cycle_by_season_2015-2024.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_airport_daily_sea_level_pressure_cycle_by_season_2015-2024.svg) · [GitHub](../figures/Dubai_airport_daily_sea_level_pressure_cycle_by_season_2015-2024.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_airport_daily_sea_level_pressure_cycle_by_season_2015-2024.svg)
 
 Seasonal daily cycles of mean sea-level pressure at Dubai International Airport, 2015–2024
 
@@ -113,7 +113,7 @@ Seasonal daily cycles of mean sea-level pressure at Dubai International Airport,
 
 [![Monthly counts of days reporting dust or sand at Dubai International Airport, 2015–2024](../previews/Dubai_airport_days_reporting_dust_or_sand_by_month_2015-2024.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_airport_days_reporting_dust_or_sand_by_month_2015-2024.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_airport_days_reporting_dust_or_sand_by_month_2015-2024.svg) · [GitHub](../figures/Dubai_airport_days_reporting_dust_or_sand_by_month_2015-2024.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_airport_days_reporting_dust_or_sand_by_month_2015-2024.svg) · [GitHub](../figures/Dubai_airport_days_reporting_dust_or_sand_by_month_2015-2024.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_airport_days_reporting_dust_or_sand_by_month_2015-2024.svg)
 
 Monthly counts of days reporting dust or sand at Dubai International Airport, 2015–2024
 
@@ -134,7 +134,7 @@ Monthly counts of days reporting dust or sand at Dubai International Airport, 20
 
 [![Monthly distributions of daily aerosol optical depth over Dubai, 2001–2025](../previews/Dubai_aerosol_optical_depth_monthly_distribution_2001-2025.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_aerosol_optical_depth_monthly_distribution_2001-2025.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_aerosol_optical_depth_monthly_distribution_2001-2025.svg) · [GitHub](../figures/Dubai_aerosol_optical_depth_monthly_distribution_2001-2025.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_aerosol_optical_depth_monthly_distribution_2001-2025.svg) · [GitHub](../figures/Dubai_aerosol_optical_depth_monthly_distribution_2001-2025.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_aerosol_optical_depth_monthly_distribution_2001-2025.svg)
 
 Monthly distributions of daily aerosol optical depth over Dubai, 2001–2025
 
@@ -155,7 +155,7 @@ Monthly distributions of daily aerosol optical depth over Dubai, 2001–2025. Al
 
 [![Days with aerosol optical depth of at least 0.5 over Dubai by year, 2001–2025](../previews/Dubai_days_by_aerosol_optical_depth_threshold_2001-2025.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_days_by_aerosol_optical_depth_threshold_2001-2025.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_days_by_aerosol_optical_depth_threshold_2001-2025.svg) · [GitHub](../figures/Dubai_days_by_aerosol_optical_depth_threshold_2001-2025.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_days_by_aerosol_optical_depth_threshold_2001-2025.svg) · [GitHub](../figures/Dubai_days_by_aerosol_optical_depth_threshold_2001-2025.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_days_by_aerosol_optical_depth_threshold_2001-2025.svg)
 
 Days with aerosol optical depth of at least 0.5 over Dubai by year, 2001–2025
 

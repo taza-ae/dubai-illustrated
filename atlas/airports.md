@@ -4,7 +4,7 @@
 
 Find the terminal for a gate letter, compare distances between airports and explore passenger markets. Routes between city centres are geographic illustrations.
 
-## Dubai International Airport  /  DXB
+## DXB terminals and gates
 
 [![Dubai International Airport terminals, gate letters and metro stations, December 2026](../previews/Dubai_International_Airport_terminals_gate_letters_and_metro_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_International_Airport_terminals_gate_letters_and_metro_2026.svg)
 
@@ -88,7 +88,7 @@ City totals from [Dubai Airports, Fact File](https://media.dubaiairports.ae/down
 
 </details>
 
-## Dubai International Airport
+## DXB passenger traffic, 2017–2025
 
 [![Annual passenger traffic at Dubai International Airport from 2017 to 2025](../previews/Dubai_International_Airport_passenger_traffic_2017-2025.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_International_Airport_passenger_traffic_2017-2025.svg)
 
