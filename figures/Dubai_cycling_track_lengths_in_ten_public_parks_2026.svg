@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1048" viewBox="0 0 1560 1048" font-family="Liberation Sans, Arial, sans-serif">
+<title>Cycling tracks in Dubai parks</title><desc>Published lengths of ten municipal park cycling tracks from the individual RTA entries, sorted by metres. RTA also gives an aggregate of 18.441 km on the source page. The individual values add to 17.441 km. This chart uses the listed track lengths without attempting to reconcile the difference.</desc>
+<rect x="0" y="0" width="1560" height="1048" rx="0" fill="#ffffff"/>
+<text x="54" y="75" font-size="50" font-weight="700" text-anchor="start" fill="#152F41">Cycling tracks in Dubai parks</text>
+<text x="56" y="127" font-size="27" font-weight="400" text-anchor="start" fill="#486373">Individual track lengths reported for ten public parks, in metres</text>
+<text x="1506" y="74" font-size="26" font-weight="700" text-anchor="end" fill="#486373">Dec 2026</text>
+<path d="M54 164 L1506 164" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="519" y="224" font-size="25" font-weight="700" text-anchor="middle" fill="#486373">0</text>
+<path d="M519 247 L519 933" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="721" y="224" font-size="25" font-weight="700" text-anchor="middle" fill="#486373">1,000</text>
+<path d="M721 247 L721 933" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="923" y="224" font-size="25" font-weight="700" text-anchor="middle" fill="#486373">2,000</text>
+<path d="M923 247 L923 933" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1125" y="224" font-size="25" font-weight="700" text-anchor="middle" fill="#486373">3,000</text>
+<path d="M1125 247 L1125 933" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1327" y="224" font-size="25" font-weight="700" text-anchor="middle" fill="#486373">4,000</text>
+<path d="M1327 247 L1327 933" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="55" y="301" font-size="29" font-weight="700" text-anchor="start" fill="#152F41">Mushrif Park</text>
+<rect x="519" y="274" width="808" height="34" rx="0" fill="#006C73"/>
+<text x="1492" y="301" font-size="31" font-weight="700" text-anchor="end" fill="#006C73">4,000</text>
+<text x="55" y="369" font-size="29" font-weight="700" text-anchor="start" fill="#152F41">Quranic Park, Al Khawaneej</text>
+<rect x="519" y="342" width="646.4" height="34" rx="0" fill="#006C73"/>
+<text x="1492" y="369" font-size="31" font-weight="700" text-anchor="end" fill="#006C73">3,200</text>
+<text x="55" y="437" font-size="29" font-weight="700" text-anchor="start" fill="#152F41">Al Warqaa Park</text>
+<rect x="519" y="410" width="606" height="34" rx="0" fill="#006C73"/>
+<text x="1492" y="437" font-size="31" font-weight="700" text-anchor="end" fill="#006C73">3,000</text>
+<text x="55" y="505" font-size="29" font-weight="700" text-anchor="start" fill="#152F41">Al Barsha South Park</text>
+<rect x="519" y="478" width="404" height="34" rx="0" fill="#006C73"/>
+<text x="1492" y="505" font-size="31" font-weight="700" text-anchor="end" fill="#006C73">2,000</text>
+<text x="55" y="573" font-size="29" font-weight="700" text-anchor="start" fill="#152F41">Al Khawaneej Pond Park</text>
+<rect x="519" y="546" width="404" height="34" rx="0" fill="#006C73"/>
+<text x="1492" y="573" font-size="31" font-weight="700" text-anchor="end" fill="#006C73">2,000</text>
+<text x="55" y="641" font-size="29" font-weight="700" text-anchor="start" fill="#152F41">Al Barsha Pond Park</text>
+<rect x="519" y="614" width="292.9" height="34" rx="0" fill="#006C73"/>
+<text x="1492" y="641" font-size="31" font-weight="700" text-anchor="end" fill="#006C73">1,450</text>
+<text x="55" y="709" font-size="29" font-weight="700" text-anchor="start" fill="#152F41">Nad Al Sheba Park</text>
+<rect x="519" y="682" width="183.012" height="34" rx="0" fill="#006C73"/>
+<text x="1492" y="709" font-size="31" font-weight="700" text-anchor="end" fill="#006C73">906</text>
+<text x="55" y="777" font-size="29" font-weight="700" text-anchor="start" fill="#152F41">Al Nahda Pond Park</text>
+<rect x="519" y="750" width="69.69" height="34" rx="0" fill="#006C73"/>
+<text x="1492" y="777" font-size="31" font-weight="700" text-anchor="end" fill="#006C73">345</text>
+<text x="55" y="845" font-size="29" font-weight="700" text-anchor="start" fill="#152F41">Abu Hail Garden</text>
+<rect x="519" y="818" width="62.62" height="34" rx="0" fill="#006C73"/>
+<text x="1492" y="845" font-size="31" font-weight="700" text-anchor="end" fill="#006C73">310</text>
+<text x="55" y="913" font-size="29" font-weight="700" text-anchor="start" fill="#152F41">Al Sufouh Park</text>
+<rect x="519" y="886" width="46.46" height="34" rx="0" fill="#006C73"/>
+<text x="1492" y="913" font-size="31" font-weight="700" text-anchor="end" fill="#006C73">230</text>
+<path d="M54 960 L1506 960" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="1013" font-size="24" font-weight="400" text-anchor="start" fill="#486373">Values are the listed cycle track lengths. They exclude unlisted paths and do not measure park perimeters.</text>
+</svg>

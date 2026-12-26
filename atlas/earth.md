@@ -267,3 +267,59 @@ Great circle and rhumb line between Dubai and New York City on a Mercator map. I
 Дуга большого круга и локсодромия между Дубаем и Нью-Йорком в проекции Меркатора.
 
 Original cartography by Taza. [Natural Earth](https://www.naturalearthdata.com/) land and populated places ([public domain](https://www.naturalearthdata.com/about/terms-of-use/)). City or feature points from [Wikidata P625](https://www.wikidata.org/wiki/Property:P625) (CC0, 26 December 2026 UTC). [Dubai](https://www.wikidata.org/wiki/Q612), [New York City](https://www.wikidata.org/wiki/Q60). [PROJ, Mercator projection](https://proj.org/en/stable/operations/projections/merc.html).
+
+## Dubai and five other cities near the 25th parallel north at a common scale
+
+[![Dubai and five other cities near the 25th parallel north at a common scale](../figures/Cities_near_25_degrees_north_Dubai_Miami_Taipei_Karachi_Luxor_Monterrey.svg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Cities_near_25_degrees_north_Dubai_Miami_Taipei_Karachi_Luxor_Monterrey.svg)
+
+[Original](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Cities_near_25_degrees_north_Dubai_Miami_Taipei_Karachi_Luxor_Monterrey.svg)
+
+Dubai and five other cities near the 25th parallel north at a common scale. Panels ordered from west to east. Each panel shows 14° of longitude centred on the city point, with the same equirectangular projection and standard parallel of 25° N. At this scale the shoreline and small islands are generalised. Coordinates are rounded to two decimal places.
+
+دبي وخمس مدن أخرى قرب خط عرض 25 درجة شمالا بمقياس موحد.
+
+Дубай и ещё пять городов вблизи 25-й параллели северной широты в одном масштабе.
+
+Original cartography by Taza. [Natural Earth](https://www.naturalearthdata.com/) land and populated places ([public domain](https://www.naturalearthdata.com/about/terms-of-use/)). City or feature points from [Wikidata P625](https://www.wikidata.org/wiki/Property:P625) (CC0, 26 December 2026 UTC). [Monterrey](https://www.wikidata.org/wiki/Q81033), [Miami](https://www.wikidata.org/wiki/Q8652), [Luxor](https://www.wikidata.org/wiki/Q130514), [Dubai](https://www.wikidata.org/wiki/Q612), [Karachi](https://www.wikidata.org/wiki/Q8660), [Taipei](https://www.wikidata.org/wiki/Q1867).
+
+## Qibla in Dubai from the initial great-circle bearing to the Kaaba in Mecca
+
+[![Qibla in Dubai from the initial great-circle bearing to the Kaaba in Mecca](../figures/Qibla_from_Dubai_to_the_Kaaba_great_circle_and_bearing.svg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Qibla_from_Dubai_to_the_Kaaba_great_circle_and_bearing.svg)
+
+[Original](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Qibla_from_Dubai_to_the_Kaaba_great_circle_and_bearing.svg)
+
+Qibla in Dubai from the initial great-circle bearing to the Kaaba in Mecca. The clockwise bearing of 258.0° from true north is calculated with a spherical inverse geodesic between representative coordinates of Dubai and the Kaaba. A mean radius of 6371.0088 km gives a distance of 1636.4 km. The compass shows the initial bearing. Angles on the equirectangular map are distorted. Positions elsewhere in Dubai yield slightly different values.
+
+اتجاه القبلة من دبي إلى الكعبة في مكة المكرمة على مسار الدائرة العظمى.
+
+Направление киблы из Дубая на Каабу в Мекке по дуге большого круга.
+
+Original cartography by Taza. [Natural Earth](https://www.naturalearthdata.com/) land and populated places ([public domain](https://www.naturalearthdata.com/about/terms-of-use/)). City or feature points from [Wikidata P625](https://www.wikidata.org/wiki/Property:P625) (CC0, 26 December 2026 UTC). [Dubai](https://www.wikidata.org/wiki/Q612), [Kaaba](https://www.wikidata.org/wiki/Q29466). [PROJ geodesic calculations](https://proj.org/en/stable/geodesic.html).
+
+## Longitude and mean solar noon in Abu Dhabi, Dubai, Fujairah and Muscat at UTC+4
+
+[![Longitude and mean solar noon in Abu Dhabi, Dubai, Fujairah and Muscat at UTC+4](../figures/Dubai_and_mean_solar_noon_at_four_longitudes_UTC_plus_four.svg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_and_mean_solar_noon_at_four_longitudes_UTC_plus_four.svg)
+
+[Original](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_and_mean_solar_noon_at_four_longitudes_UTC_plus_four.svg)
+
+Longitude and mean solar noon in Abu Dhabi, Dubai, Fujairah and Muscat at UTC+4. Mean solar noon on a uniform UTC+4 clock is approximated by adding 240 seconds per degree west of 60° E to 12:00. Values are rounded to the nearest second at the stated city reference points using unrounded longitudes. The illustration ignores the sub-second difference between UT1 and UTC. Apparent solar noon also depends on the equation of time. Coastlines use an equirectangular projection, standard parallel 24.988° N.
+
+خطوط الطول ووقت الظهر الشمسي المتوسط في أبوظبي ودبي والفجيرة ومسقط بتوقيت غرينتش زائد أربع ساعات.
+
+Долгота и средний солнечный полдень в Абу-Даби, Дубае, Фуджейре и Маскате при UTC+4.
+
+Original cartography by Taza. [Natural Earth](https://www.naturalearthdata.com/) land and populated places ([public domain](https://www.naturalearthdata.com/about/terms-of-use/)). City or feature points from [Wikidata P625](https://www.wikidata.org/wiki/Property:P625) (CC0, 26 December 2026 UTC). [Abu Dhabi](https://www.wikidata.org/wiki/Q1519), [Dubai](https://www.wikidata.org/wiki/Q612), [Fujairah](https://www.wikidata.org/wiki/Q4045), [Muscat](https://www.wikidata.org/wiki/Q3826). [US Naval Observatory, apparent and mean solar time](https://aa.usno.navy.mil/faq/eqtime) and [Dubai time zone](https://www.timeanddate.com/time/zone/united-arab-emirates/dubai).
+
+## The antipode of Dubai in the South Pacific near Ducie Island
+
+[![The antipode of Dubai in the South Pacific near Ducie Island](../figures/Antipode_of_Dubai_near_Ducie_Island_South_Pacific.svg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Antipode_of_Dubai_near_Ducie_Island_South_Pacific.svg)
+
+[Original](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Antipode_of_Dubai_near_Ducie_Island_South_Pacific.svg)
+
+The antipode of Dubai in the South Pacific near Ducie Island. An antipode has opposite latitude and longitude shifted by 180 degrees. The point opposite the reference coordinates of Dubai lies 65.9 km from the reference point for Ducie Island, using the WGS 84 inverse geodesic. The world map is plate carrée. Islands on the enlarged equirectangular panel are represented by point symbols.
+
+النقطة المقابلة لدبي على سطح الأرض في جنوب المحيط الهادئ قرب جزيرة دوسي.
+
+Антипод Дубая в южной части Тихого океана близ острова Дюси.
+
+Original cartography by Taza. [Natural Earth](https://www.naturalearthdata.com/) land and populated places ([public domain](https://www.naturalearthdata.com/about/terms-of-use/)). City or feature points from [Wikidata P625](https://www.wikidata.org/wiki/Property:P625) (CC0, 26 December 2026 UTC). [Dubai](https://www.wikidata.org/wiki/Q612), [Pitcairn Island](https://www.wikidata.org/wiki/Q1779748), [Henderson Island (Pitcairn Islands)](https://www.wikidata.org/wiki/Q379759), [Ducie Island](https://www.wikidata.org/wiki/Q1122663).

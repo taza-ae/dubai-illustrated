@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="969" viewBox="0 0 1560 969" font-family="Liberation Sans, Arial, sans-serif">
+<title>Cycling in Dubai</title><desc>RTA figures published in 2026. Dubai cycling tracks extended from 6 km in 2009 to 636 km at the end of 2025. A network of 1,000 km was the announced target for 2030. The lower panel shows total cycling trips, including rides outside the rental service.</desc>
+<rect x="0" y="0" width="1560" height="969" rx="0" fill="#ffffff"/>
+<text x="54" y="75" font-size="50" font-weight="700" text-anchor="start" fill="#152F41">Cycling in Dubai</text>
+<text x="56" y="127" font-size="27" font-weight="400" text-anchor="start" fill="#486373">Track length and annual cycling trips, with the 2030 network target shown separately</text>
+<text x="1506" y="74" font-size="26" font-weight="700" text-anchor="end" fill="#486373">2009–30</text>
+<path d="M54 164 L1506 164" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="59" y="237" font-size="35" font-weight="700" text-anchor="start" fill="#152F41">Cycling track network</text>
+<text x="61" y="336" font-size="30" font-weight="700" text-anchor="start" fill="#152F41">2009</text>
+<rect x="323" y="305" width="936" height="38" rx="0" fill="#EEF4F5"/>
+<rect x="323" y="305" width="5.616" height="38" rx="0" fill="#006C73"/>
+<text x="1496" y="337" font-size="38" font-weight="700" text-anchor="end" fill="#006C73">6 km</text>
+<text x="61" y="437" font-size="30" font-weight="700" text-anchor="start" fill="#152F41">2025</text>
+<rect x="323" y="406" width="936" height="38" rx="0" fill="#EEF4F5"/>
+<rect x="323" y="406" width="595.296" height="38" rx="0" fill="#006C73"/>
+<text x="1496" y="438" font-size="38" font-weight="700" text-anchor="end" fill="#006C73">636 km</text>
+<text x="61" y="538" font-size="30" font-weight="700" text-anchor="start" fill="#152F41">2030 target</text>
+<path d="M323 507 H1259 V545 H323 Z" fill="none" stroke="#684593" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="15 12"/>
+<text x="1496" y="539" font-size="38" font-weight="700" text-anchor="end" fill="#684593">1,000 km</text>
+<path d="M55 605 L1506 605" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="59" y="668" font-size="35" font-weight="700" text-anchor="start" fill="#152F41">Annual cycling trips</text>
+<text x="61" y="750" font-size="30" font-weight="700" text-anchor="start" fill="#152F41">2024</text>
+<rect x="323" y="725" width="936" height="28" rx="0" fill="#EEF4F5"/>
+<rect x="323" y="725" width="726.96" height="28" rx="0" fill="#1752A4"/>
+<text x="1496" y="750" font-size="32" font-weight="700" text-anchor="end" fill="#1752A4">46.6 million</text>
+<text x="61" y="836" font-size="30" font-weight="700" text-anchor="start" fill="#152F41">2025</text>
+<rect x="323" y="811" width="936" height="28" rx="0" fill="#EEF4F5"/>
+<rect x="323" y="811" width="893.88" height="28" rx="0" fill="#1752A4"/>
+<text x="1496" y="836" font-size="32" font-weight="700" text-anchor="end" fill="#1752A4">57.3 million</text>
+<path d="M54 881 L1506 881" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="934" font-size="24" font-weight="400" text-anchor="start" fill="#486373">Upper scale 0–1,000 km. Dashed outline = planned length. Lower scale 0–60 million trips, covering all cycling.</text>
+</svg>

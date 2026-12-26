@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1008" viewBox="0 0 1560 1008" font-family="Liberation Sans, Arial, sans-serif">
+<title>Dubai’s ten Salik gates</title><desc>Salik toll points in Dubai, grouped by corridor or type of crossing. Highlighted additions on 24 November 2024 were Al Safa South and Business Bay Crossing. The three Creek crossings use different roads. Symbols do not indicate charge amounts or travel distances.</desc>
+<rect x="0" y="0" width="1560" height="1008" rx="0" fill="#ffffff"/>
+<text x="54" y="75" font-size="50" font-weight="700" text-anchor="start" fill="#152F41">Dubai’s ten Salik gates</text>
+<text x="56" y="127" font-size="27" font-weight="400" text-anchor="start" fill="#486373">Toll points grouped by road and crossing, after the November 2024 expansion</text>
+<text x="1506" y="74" font-size="26" font-weight="700" text-anchor="end" fill="#486373">Nov 2024</text>
+<path d="M54 164 L1506 164" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="56" y="197" width="1448" height="169" rx="14" fill="#EEF4F5"/>
+<text x="77" y="292" font-size="32" font-weight="700" text-anchor="start" fill="#152F41">Sheikh Zayed Road</text>
+<path d="M501 259 V222 H615 V259" fill="none" stroke="#006C73" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="525" y="223" width="22" height="21" rx="4" fill="#006C73"/>
+<rect x="569" y="223" width="22" height="21" rx="4" fill="#006C73"/>
+<text x="558" y="306" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">Al Safa</text>
+<text x="558" y="341" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">North</text>
+<path d="M737 259 V222 H851 V259" fill="none" stroke="#006C73" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="761" y="223" width="22" height="21" rx="4" fill="#006C73"/>
+<rect x="805" y="223" width="22" height="21" rx="4" fill="#006C73"/>
+<text x="794" y="306" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">Al Safa</text>
+<text x="794" y="341" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">South</text>
+<circle cx="873" cy="222" r="11" fill="#BC322F" stroke="#BC322F" stroke-width="1"/>
+<path d="M973 259 V222 H1087 V259" fill="none" stroke="#006C73" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="997" y="223" width="22" height="21" rx="4" fill="#006C73"/>
+<rect x="1041" y="223" width="22" height="21" rx="4" fill="#006C73"/>
+<text x="1030" y="306" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">Al Barsha</text>
+<path d="M1209 259 V222 H1323 V259" fill="none" stroke="#006C73" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1233" y="223" width="22" height="21" rx="4" fill="#006C73"/>
+<rect x="1277" y="223" width="22" height="21" rx="4" fill="#006C73"/>
+<text x="1266" y="306" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">Jebel Ali</text>
+<text x="77" y="474" font-size="32" font-weight="700" text-anchor="start" fill="#152F41">Creek crossings</text>
+<path d="M501 441 V404 H615 V441" fill="none" stroke="#1752A4" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="525" y="405" width="22" height="21" rx="4" fill="#1752A4"/>
+<rect x="569" y="405" width="22" height="21" rx="4" fill="#1752A4"/>
+<text x="558" y="488" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">Al Maktoum</text>
+<text x="558" y="523" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">Bridge</text>
+<path d="M737 441 V404 H851 V441" fill="none" stroke="#1752A4" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="761" y="405" width="22" height="21" rx="4" fill="#1752A4"/>
+<rect x="805" y="405" width="22" height="21" rx="4" fill="#1752A4"/>
+<text x="794" y="488" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">Al Garhoud</text>
+<text x="794" y="523" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">Bridge</text>
+<path d="M973 441 V404 H1087 V441" fill="none" stroke="#1752A4" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="997" y="405" width="22" height="21" rx="4" fill="#1752A4"/>
+<rect x="1041" y="405" width="22" height="21" rx="4" fill="#1752A4"/>
+<text x="1030" y="488" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">Business Bay</text>
+<text x="1030" y="523" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">Crossing</text>
+<circle cx="1109" cy="404" r="11" fill="#BC322F" stroke="#BC322F" stroke-width="1"/>
+<rect x="56" y="561" width="1448" height="169" rx="14" fill="#EEF4F5"/>
+<text x="77" y="656" font-size="32" font-weight="700" text-anchor="start" fill="#152F41">Al Ittihad Road</text>
+<path d="M501 623 V586 H615 V623" fill="none" stroke="#684593" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="525" y="587" width="22" height="21" rx="4" fill="#684593"/>
+<rect x="569" y="587" width="22" height="21" rx="4" fill="#684593"/>
+<text x="558" y="670" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">Al Mamzar</text>
+<text x="558" y="705" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">North</text>
+<path d="M737 623 V586 H851 V623" fill="none" stroke="#684593" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="761" y="587" width="22" height="21" rx="4" fill="#684593"/>
+<rect x="805" y="587" width="22" height="21" rx="4" fill="#684593"/>
+<text x="794" y="670" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">Al Mamzar</text>
+<text x="794" y="705" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">South</text>
+<text x="77" y="838" font-size="32" font-weight="700" text-anchor="start" fill="#152F41">Airport Tunnel</text>
+<path d="M501 805 V768 H615 V805" fill="none" stroke="#B55E06" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="525" y="769" width="22" height="21" rx="4" fill="#B55E06"/>
+<rect x="569" y="769" width="22" height="21" rx="4" fill="#B55E06"/>
+<text x="558" y="852" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">Airport</text>
+<text x="558" y="887" font-size="29" font-weight="700" text-anchor="middle" fill="#152F41">Tunnel</text>
+<circle cx="962" cy="815" r="11" fill="#BC322F" stroke="#BC322F" stroke-width="1"/>
+<text x="995" y="825" font-size="29" font-weight="700" text-anchor="start" fill="#152F41">Added on 24 November 2024</text>
+<path d="M54 920 L1506 920" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="973" font-size="24" font-weight="400" text-anchor="start" fill="#486373">One gantry represents one toll point. Points are grouped by corridor or crossing. Distances and fees are omitted.</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" font-family="Liberation Sans, Arial, sans-serif">
+<title>Days reaching 40 °C in Dubai</title><desc>The daily maximum of hourly 2 m air temperatures determines whether each local day reaches 40 °C. Monthly counts are averaged over 30 years. ERA5 coastal grid centre 25.25° N, 55.25° E. The cell includes sea and land. The inland point is 25.00° N, 55.50° E.</desc>
+<rect x="0.00" y="0.00" width="1600.00" height="1000.00" fill="#ffffff"/>
+<text x="60.00" y="82.00" fill="#102e42" text-anchor="start" font-weight="700" font-size="52">Days reaching 40 °C in Dubai</text>
+<text x="62.00" y="137.00" fill="#496573" text-anchor="start" font-weight="400" font-size="29">Mean days per month with at least one hourly temperature at or above 40 °C     /     1991–2020</text>
+<polyline points="60.00,172.00 1540.00,172.00" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="149.00,795.00 1509.00,795.00" fill="none" stroke="#496573" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="129.00" y="804.00" fill="#496573" text-anchor="end" font-weight="400" font-size="25">0</text>
+<polyline points="149.00,720.00 1509.00,720.00" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="129.00" y="729.00" fill="#496573" text-anchor="end" font-weight="400" font-size="25">5</text>
+<polyline points="149.00,645.00 1509.00,645.00" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="129.00" y="654.00" fill="#496573" text-anchor="end" font-weight="400" font-size="25">10</text>
+<polyline points="149.00,570.00 1509.00,570.00" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="129.00" y="579.00" fill="#496573" text-anchor="end" font-weight="400" font-size="25">15</text>
+<polyline points="149.00,495.00 1509.00,495.00" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="129.00" y="504.00" fill="#496573" text-anchor="end" font-weight="400" font-size="25">20</text>
+<polyline points="149.00,420.00 1509.00,420.00" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="129.00" y="429.00" fill="#496573" text-anchor="end" font-weight="400" font-size="25">25</text>
+<polyline points="149.00,345.00 1509.00,345.00" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="129.00" y="354.00" fill="#496573" text-anchor="end" font-weight="400" font-size="25">30</text>
+<polyline points="149.00,270.00 1509.00,270.00" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="129.00" y="279.00" fill="#496573" text-anchor="end" font-weight="400" font-size="25">35</text>
+<text x="205.67" y="843.00" fill="#102e42" text-anchor="700" font-weight="400" font-size="25">Jan</text>
+<text x="319.00" y="843.00" fill="#102e42" text-anchor="700" font-weight="400" font-size="25">Feb</text>
+<text x="432.33" y="843.00" fill="#102e42" text-anchor="700" font-weight="400" font-size="25">Mar</text>
+<text x="545.67" y="843.00" fill="#102e42" text-anchor="700" font-weight="400" font-size="25">Apr</text>
+<text x="659.00" y="843.00" fill="#102e42" text-anchor="700" font-weight="400" font-size="25">May</text>
+<text x="772.33" y="843.00" fill="#102e42" text-anchor="700" font-weight="400" font-size="25">Jun</text>
+<text x="885.67" y="843.00" fill="#102e42" text-anchor="700" font-weight="400" font-size="25">Jul</text>
+<text x="999.00" y="843.00" fill="#102e42" text-anchor="700" font-weight="400" font-size="25">Aug</text>
+<text x="1112.33" y="843.00" fill="#102e42" text-anchor="700" font-weight="400" font-size="25">Sep</text>
+<text x="1225.67" y="843.00" fill="#102e42" text-anchor="700" font-weight="400" font-size="25">Oct</text>
+<text x="1339.00" y="843.00" fill="#102e42" text-anchor="700" font-weight="400" font-size="25">Nov</text>
+<text x="1452.33" y="843.00" fill="#102e42" text-anchor="700" font-weight="400" font-size="25">Dec</text>
+<rect x="167.67" y="795.00" width="36.00" height="0.00" fill="#194f83"/>
+<rect x="281.00" y="795.00" width="36.00" height="0.00" fill="#194f83"/>
+<rect x="394.33" y="795.00" width="36.00" height="0.00" fill="#194f83"/>
+<rect x="507.67" y="795.00" width="36.00" height="0.00" fill="#194f83"/>
+<rect x="621.00" y="789.00" width="36.00" height="6.00" fill="#194f83"/>
+<rect x="734.33" y="737.00" width="36.00" height="58.00" fill="#194f83"/>
+<rect x="847.67" y="641.00" width="36.00" height="154.00" fill="#194f83"/>
+<rect x="961.00" y="606.50" width="36.00" height="188.50" fill="#194f83"/>
+<rect x="1074.33" y="752.00" width="36.00" height="43.00" fill="#194f83"/>
+<rect x="1187.67" y="795.00" width="36.00" height="0.00" fill="#194f83"/>
+<rect x="1301.00" y="795.00" width="36.00" height="0.00" fill="#194f83"/>
+<rect x="1414.33" y="795.00" width="36.00" height="0.00" fill="#194f83"/>
+<rect x="155.00" y="210.00" width="35.00" height="23.00" fill="#194f83"/>
+<text x="205.00" y="232.00" fill="#102e42" text-anchor="start" font-weight="700" font-size="26">Coastal cell    /    30.0 days per year</text>
+<rect x="207.67" y="795.00" width="36.00" height="0.00" fill="#b43e23"/>
+<rect x="321.00" y="795.00" width="36.00" height="0.00" fill="#b43e23"/>
+<rect x="434.33" y="794.50" width="36.00" height="0.50" fill="#b43e23"/>
+<rect x="547.67" y="771.50" width="36.00" height="23.50" fill="#b43e23"/>
+<rect x="661.00" y="576.00" width="36.00" height="219.00" fill="#b43e23"/>
+<rect x="774.33" y="436.50" width="36.00" height="358.50" fill="#b43e23"/>
+<rect x="887.67" y="373.50" width="36.00" height="421.50" fill="#b43e23"/>
+<rect x="1001.00" y="356.50" width="36.00" height="438.50" fill="#b43e23"/>
+<rect x="1114.33" y="554.00" width="36.00" height="241.00" fill="#b43e23"/>
+<rect x="1227.67" y="788.00" width="36.00" height="7.00" fill="#b43e23"/>
+<rect x="1341.00" y="795.00" width="36.00" height="0.00" fill="#b43e23"/>
+<rect x="1454.33" y="795.00" width="36.00" height="0.00" fill="#b43e23"/>
+<rect x="825.00" y="210.00" width="35.00" height="23.00" fill="#b43e23"/>
+<text x="875.00" y="232.00" fill="#102e42" text-anchor="start" font-weight="700" font-size="26">Inland cell    /    114.0 days per year</text>
+<polyline points="60.00,922.00 1540.00,922.00" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="61.00" y="969.00" fill="#496573" text-anchor="start" font-weight="400" font-size="22">Dubai    /    Copernicus Climate Change Service    /    ERA5 reanalysis via Open-Meteo    /    Grid cells smooth local extremes</text>
+</svg>

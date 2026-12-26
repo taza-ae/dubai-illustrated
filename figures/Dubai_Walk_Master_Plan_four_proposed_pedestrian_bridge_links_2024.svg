@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="966" viewBox="0 0 1560 966" font-family="Liberation Sans, Arial, sans-serif">
+<title>Dubai Walk bridge proposals</title><desc>Examples of planned pedestrian links in the original 2024 Dubai Walk Master Plan. Each row identifies two districts and the intervening road. This diagram depicts planning proposals as announced and does not indicate construction or opening status.</desc>
+<rect x="0" y="0" width="1560" height="966" rx="0" fill="#ffffff"/>
+<text x="54" y="75" font-size="50" font-weight="700" text-anchor="start" fill="#152F41">Dubai Walk bridge proposals</text>
+<text x="56" y="127" font-size="27" font-weight="400" text-anchor="start" fill="#486373">Four planned pedestrian links across major roads in the 2024 master plan</text>
+<text x="1506" y="74" font-size="26" font-weight="700" text-anchor="end" fill="#486373">2024 plan</text>
+<path d="M54 164 L1506 164" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="250" y="237" font-size="29" font-weight="700" text-anchor="middle" fill="#486373">District</text>
+<text x="780" y="237" font-size="29" font-weight="700" text-anchor="middle" fill="#486373">Road to cross</text>
+<text x="1315" y="237" font-size="29" font-weight="700" text-anchor="middle" fill="#486373">District</text>
+<rect x="508" y="272" width="544" height="559" rx="28" fill="#EEF4F5"/>
+<text x="367" y="368" font-size="29" font-weight="700" text-anchor="end" fill="#152F41">Al Nahda</text>
+<text x="1214" y="368" font-size="29" font-weight="700" text-anchor="start" fill="#152F41">Al Mamzar</text>
+<path d="M410 357 L1180 357" fill="none" stroke="#006C73" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="19 15"/>
+<rect x="563" y="339" width="434" height="52" rx="0" fill="#EEF4F5"/>
+<text x="780" y="368" font-size="30" font-weight="700" text-anchor="middle" fill="#486373">Al Ittihad Road</text>
+<circle cx="410" cy="357" r="13" fill="#ffffff" stroke="#006C73" stroke-width="6"/>
+<circle cx="1180" cy="357" r="13" fill="#ffffff" stroke="#006C73" stroke-width="6"/>
+<text x="367" y="504" font-size="29" font-weight="700" text-anchor="end" fill="#152F41">Al Warqa</text>
+<text x="1214" y="504" font-size="29" font-weight="700" text-anchor="start" fill="#152F41">Mirdif</text>
+<path d="M410 493 L1180 493" fill="none" stroke="#006C73" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="19 15"/>
+<rect x="563" y="475" width="434" height="52" rx="0" fill="#EEF4F5"/>
+<text x="780" y="504" font-size="30" font-weight="700" text-anchor="middle" fill="#486373">Tripoli Street</text>
+<circle cx="410" cy="493" r="13" fill="#ffffff" stroke="#006C73" stroke-width="6"/>
+<circle cx="1180" cy="493" r="13" fill="#ffffff" stroke="#006C73" stroke-width="6"/>
+<text x="367" y="640" font-size="29" font-weight="700" text-anchor="end" fill="#152F41">Mushrif</text>
+<text x="1214" y="640" font-size="29" font-weight="700" text-anchor="start" fill="#152F41">Al Khawaneej</text>
+<path d="M410 629 L1180 629" fill="none" stroke="#006C73" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="19 15"/>
+<rect x="563" y="611" width="434" height="52" rx="0" fill="#EEF4F5"/>
+<text x="780" y="640" font-size="30" font-weight="700" text-anchor="middle" fill="#486373">Al Khawaneej Street</text>
+<circle cx="410" cy="629" r="13" fill="#ffffff" stroke="#006C73" stroke-width="6"/>
+<circle cx="1180" cy="629" r="13" fill="#ffffff" stroke="#006C73" stroke-width="6"/>
+<text x="367" y="776" font-size="29" font-weight="700" text-anchor="end" fill="#152F41">Dubai Silicon Oasis</text>
+<text x="1214" y="776" font-size="29" font-weight="700" text-anchor="start" fill="#152F41">Dubailand</text>
+<path d="M410 765 L1180 765" fill="none" stroke="#006C73" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="19 15"/>
+<rect x="563" y="747" width="434" height="52" rx="0" fill="#EEF4F5"/>
+<text x="780" y="776" font-size="30" font-weight="700" text-anchor="middle" fill="#486373">Dubai–Al Ain Road</text>
+<circle cx="410" cy="765" r="13" fill="#ffffff" stroke="#006C73" stroke-width="6"/>
+<circle cx="1180" cy="765" r="13" fill="#ffffff" stroke="#006C73" stroke-width="6"/>
+<path d="M54 878 L1506 878" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="931" font-size="24" font-weight="400" text-anchor="start" fill="#486373">Dashed segments mark proposals announced in 2024. District pairs are arranged schematically. No opening dates are shown.</text>
+</svg>

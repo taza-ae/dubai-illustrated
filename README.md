@@ -1,6 +1,6 @@
 # Dubai illustrated
 
-98 editable maps, diagrams and charts by [Taza](https://taza.ae/). Compare Dubai’s two palm islands at the same scale, see what changed along the coast or follow a cross-section through the Hajar Mountains. Each illustration has captions in English, Arabic and Russian.
+123 editable maps, diagrams and charts by [Taza](https://taza.ae/). Compare Dubai’s two palm islands at the same scale, see what changed along the coast or follow a cross-section through the Hajar Mountains. Each illustration has captions in English, Arabic and Russian.
 
 [Mountains and coasts](atlas/earth.md) · [Moving around Dubai](atlas/mobility.md) · [Sky and weather](atlas/data.md) · [Earth observation](atlas/space.md)
 

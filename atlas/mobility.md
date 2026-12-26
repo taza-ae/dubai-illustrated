@@ -281,3 +281,73 @@ Etihad Rail public presentation of 23 January 2025. The first UAE passenger trai
 Заявленные скорости пассажирских поездов ОАЭ и проекта скоростной дороги Абу-Даби — Дубай, 2025
 
 Original vector diagram by Taza from published facts. [Etihad Rail, passenger fleet and high-speed project announcement, 23 January 2025](https://corporate.etihadrail.ae/en/newsroom/press/with-the-blessing-of-the-uae-president-khaled-bin-mohamed-bin-zayed-and-hamdan-bin-mohammed-bin-rashid-witness-announcement-of-high-speed-train-project-linking-abu-dhabi-and-dubai) · [Etihad Rail, high-speed rail project](https://corporate.etihadrail.ae/en/our-projects/high-speed-rail).
+
+## Ten Dubai Salik toll points grouped by road and crossing after the November 2024 expansion
+
+[![Ten Dubai Salik toll points grouped by road and crossing after the November 2024 expansion](../figures/Dubai_Salik_toll_gates_grouped_by_road_and_crossing_November_2024.svg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Salik_toll_gates_grouped_by_road_and_crossing_November_2024.svg)
+
+[Original](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Salik_toll_gates_grouped_by_road_and_crossing_November_2024.svg)
+
+Salik toll points in Dubai, grouped by corridor or type of crossing. Highlighted additions on 24 November 2024 were Al Safa South and Business Bay Crossing. The three Creek crossings use different roads. Symbols do not indicate charge amounts or travel distances.
+
+بوابات سالك العشر في دبي حسب الطرق والمعابر بعد توسعة نوفمبر 2024
+
+Десять пунктов оплаты Salik в Дубае по дорогам и переправам после расширения в ноябре 2024 года
+
+Original vector diagram by Taza from published facts. [RTA, Driving Safely in Dubai, part 5, ten gate names](https://licensing.rta.ae/handbook/DrivingSafelyInDubaiEN.pdf) · [RTA, two additions in November 2024](https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/two-salik-gates-at-business-bay-crossing-and-al-safa-south-to-be-activated-on-24th-november) · [Salik, how it works](https://www.salik.ae/en/about/how-it-works).
+
+## Four proposed pedestrian bridges and the districts they would connect in the Dubai Walk Master Plan, 2024
+
+[![Four proposed pedestrian bridges and the districts they would connect in the Dubai Walk Master Plan, 2024](../figures/Dubai_Walk_Master_Plan_four_proposed_pedestrian_bridge_links_2024.svg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Walk_Master_Plan_four_proposed_pedestrian_bridge_links_2024.svg)
+
+[Original](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Walk_Master_Plan_four_proposed_pedestrian_bridge_links_2024.svg)
+
+Examples of planned pedestrian links in the original 2024 Dubai Walk Master Plan. Each row identifies two districts and the intervening road. This diagram depicts planning proposals as announced and does not indicate construction or opening status.
+
+أربعة جسور مشاة مقترحة والأحياء التي ستربطها ضمن مخطط دبي للمشي لعام 2024
+
+Четыре предложенных пешеходных моста между районами Дубая в плане Dubai Walk 2024 года
+
+Original vector diagram by Taza from published facts. [RTA, Dubai Walk Master Plan, 2024](https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/transforming-dubai-into-a-year-round-pedestrian-friendly-city).
+
+## Numbers of vehicle and pedestrian bridges and tunnels in Dubai in 2006 and 2024
+
+[![Numbers of vehicle and pedestrian bridges and tunnels in Dubai in 2006 and 2024](../figures/Dubai_vehicle_and_pedestrian_bridges_and_tunnels_2006_and_2024.svg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_vehicle_and_pedestrian_bridges_and_tunnels_2006_and_2024.svg)
+
+[Original](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_vehicle_and_pedestrian_bridges_and_tunnels_2006_and_2024.svg)
+
+Numbers of vehicle bridges and tunnels and pedestrian bridges and tunnels reported by RTA in 2006 and at the end of 2024. Pedestrian figures include metro and tram infrastructure. Each multiple is the later count divided by the earlier one, rounded to one decimal place.
+
+أعداد الجسور والأنفاق المخصصة للمركبات وللمشاة في دبي عامي 2006 و2024
+
+Число автомобильных и пешеходных мостов и тоннелей Дубая в 2006 и 2024 годах
+
+Original vector diagram by Taza from published facts. [RTA, comparison of crossings in 2006 and 2024](https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/al-tayer-highlights-rta-role-in-strengthening-dubai-global-competitiveness?lang=en).
+
+## Dubai cycle tracks in 2009 and 2025, projected network in 2030 and cycling trips in 2024 and 2025
+
+[![Dubai cycle tracks in 2009 and 2025, projected network in 2030 and cycling trips in 2024 and 2025](../figures/Dubai_cycling_track_network_trip_counts_and_2030_target_2026.svg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_cycling_track_network_trip_counts_and_2030_target_2026.svg)
+
+[Original](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_cycling_track_network_trip_counts_and_2030_target_2026.svg)
+
+RTA figures published in 2026. Dubai cycling tracks extended from 6 km in 2009 to 636 km at the end of 2025. A network of 1,000 km was the announced target for 2030. The lower panel shows total cycling trips, including rides outside the rental service.
+
+طول مسارات الدراجات في دبي ومستهدف 2030 وعدد الرحلات في عامي 2024 و2025
+
+Протяжённость велодорожек Дубая, план на 2030 год и число поездок на велосипеде в 2024 и 2025 годах
+
+Original vector diagram by Taza from published facts. [RTA, cycling tracks and cycle trips, April 2026](https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/10-million-cycling-trips-through-careem-bike-since-its-launch).
+
+## Cycling track lengths in ten Dubai public parks, as listed in December 2026
+
+[![Cycling track lengths in ten Dubai public parks, as listed in December 2026](../figures/Dubai_cycling_track_lengths_in_ten_public_parks_2026.svg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_cycling_track_lengths_in_ten_public_parks_2026.svg)
+
+[Original](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_cycling_track_lengths_in_ten_public_parks_2026.svg)
+
+Published lengths of ten municipal park cycling tracks from the individual RTA entries, sorted by metres. RTA also gives an aggregate of 18.441 km on the source page. The individual values add to 17.441 km. This chart uses the listed track lengths without attempting to reconcile the difference.
+
+أطوال مسارات الدراجات في عشر حدائق عامة بدبي حسب قائمة ديسمبر 2026
+
+Протяжённость велодорожек в десяти парках Дубая по списку на декабрь 2026 года
+
+Original vector diagram by Taza from published facts. [RTA, Cycling Track, individual lengths under Track Areas](https://www.rta.ae/wps/portal/rta/ae/home/about-rta/cycling-track?lang=en).

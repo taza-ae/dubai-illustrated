@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1040" viewBox="0 0 1480 1040" font-family="DejaVu Sans, Arial, sans-serif">
+<title>Dubai and the 60° E meridian</title><desc>Longitude and mean solar noon in Abu Dhabi, Dubai, Fujairah and Muscat at UTC+4. Mean solar noon on a uniform UTC+4 clock is approximated by adding 240 seconds per degree west of 60° E to 12:00. Values are rounded to the nearest second at the stated city reference points using unrounded longitudes. The illustration ignores the sub-second difference between UT1 and UTC. Apparent solar noon also depends on the equation of time. Coastlines use an equirectangular projection, standard parallel 24.988° N.</desc>
+<rect x="0.0" y="0.0" width="1480.0" height="1040.0" fill="#ffffff" opacity="1"/>
+<text x="39.0" y="60.0" fill="#102f41" text-anchor="start" font-size="47" font-weight="700">Dubai and the 60° E meridian</text>
+<text x="42.0" y="105.0" fill="#446070" text-anchor="start" font-size="26" font-weight="400">Why mean solar noon in Dubai falls about 19 minutes after 12:00 Gulf Standard Time</text>
+<rect x="38.0" y="146.0" width="1404.0" height="461.0" fill="#bde4ee" opacity="1"/>
+<defs><clipPath id="frame38146"><rect x="38" y="146" width="1404" height="461"/></clipPath></defs><g clip-path="url(#frame38146)">
+<path d="M306.3,480.4 296.8,481.2 288.0,475.8 306.3,468.6 311.3,465.4 316.7,458.7 320.9,464.4 316.2,473.4 312.8,477.3 306.3,480.4ZM213.9,476.2 211.7,477.2 209.4,469.5 209.6,467.1 215.5,463.6 219.2,469.9 213.9,476.2ZM560.0,141.7 596.3,141.7 591.9,144.3 576.4,149.2 565.7,148.8 562.0,147.8 560.0,141.7ZM383.2,492.0 383.3,496.9 370.1,495.5 366.6,498.0 355.8,496.6 345.3,493.1 352.5,487.3 371.1,480.4 378.8,486.6 383.2,492.0ZM789.9,141.7 1445.9,141.7 1445.9,345.2 1437.4,352.7 1414.0,356.1 1392.7,355.1 1365.5,346.9 1360.0,352.9 1349.9,360.2 1328.1,354.6 1310.7,348.6 1253.3,334.6 1247.0,327.8 1243.4,315.9 1233.5,312.5 1219.2,330.4 1170.7,320.1 1154.2,323.2 1144.1,317.7 1117.9,317.3 1097.3,306.2 1067.7,313.8 1044.3,315.3 1012.3,295.8 977.8,290.4 949.8,292.0 935.4,290.5 912.1,283.5 901.0,276.2 882.9,281.7 874.7,271.5 823.3,262.0 813.7,243.9 806.6,227.0 806.0,209.7 793.5,179.4 789.9,141.7ZM444.7,141.7 523.9,141.7 508.3,153.0 490.6,160.3 475.9,159.8 460.0,148.3 444.7,141.7ZM34.1,611.3 34.1,213.0 38.9,210.4 55.3,230.7 75.2,246.2 79.0,263.5 73.1,277.6 67.8,300.0 71.0,310.3 72.2,319.3 77.6,334.3 82.8,353.7 83.7,367.3 80.9,379.8 74.0,390.3 60.3,422.1 56.3,425.4 39.7,430.8 48.8,436.9 58.2,436.0 59.1,441.6 52.8,449.3 45.1,468.8 56.1,471.9 66.6,473.4 74.1,476.5 78.5,476.5 83.3,469.1 85.6,474.4 90.9,481.6 100.0,479.8 104.2,481.0 107.3,506.6 114.0,515.7 122.1,519.4 149.5,521.4 166.6,518.0 200.3,501.3 218.0,495.3 266.8,496.3 306.0,503.3 366.9,507.4 378.8,506.3 411.7,492.9 431.9,481.1 443.8,477.7 451.8,466.2 457.0,451.4 461.6,441.6 467.5,437.0 473.2,428.8 477.7,415.3 489.0,401.8 534.4,368.9 560.9,341.0 563.3,332.1 577.7,318.6 589.2,303.8 643.3,261.6 654.1,244.3 660.5,224.8 672.1,202.8 676.4,199.6 680.4,201.0 690.3,198.8 695.6,187.6 699.8,181.5 704.2,182.2 706.4,185.7 704.8,202.6 704.7,216.8 699.1,260.1 693.4,267.6 690.6,273.7 689.3,282.1 697.8,293.7 699.0,372.2 714.1,415.2 733.6,450.3 750.9,469.6 768.7,495.9 795.9,520.0 808.4,528.3 859.0,545.3 886.6,551.6 924.8,557.7 951.1,570.9 960.0,571.7 973.8,567.8 983.9,568.1 1009.1,586.1 1016.5,603.2 1025.9,611.3 34.1,611.3ZM452.7,454.2 451.5,457.0 447.9,456.7 438.8,454.2 435.8,450.2 441.5,445.4 444.0,445.1 447.6,450.2 452.7,454.2Z" fill="#f8edd4" fill-rule="evenodd" stroke="#66897e" stroke-width="1.25" stroke-linejoin="round"/>
+<polyline points="443.8,146.0 443.8,607.0" fill="none" stroke="#446070" stroke-width="1.5" stroke-linejoin="round" opacity="1" stroke-dasharray="8 6"/>
+<circle cx="443.82" cy="453.01" r="9" fill="#102f41" stroke="#ffffff" stroke-width="3"/>
+<rect x="363.3" y="387.7" width="161.0" height="34.8" fill="#ffffff" opacity="0.94"/>
+<text x="443.8" y="413.2" fill="#102f41" text-anchor="middle" font-size="24" font-weight="700">Abu Dhabi</text>
+<polyline points="561.7,146.0 561.7,607.0" fill="none" stroke="#a63117" stroke-width="3" stroke-linejoin="round" opacity="1" stroke-dasharray="8 6"/>
+<circle cx="561.68" cy="336.35" r="9" fill="#102f41" stroke="#ffffff" stroke-width="3"/>
+<rect x="511.7" y="234.1" width="100.0" height="34.8" fill="#ffffff" opacity="0.94"/>
+<text x="561.7" y="259.5" fill="#a63117" text-anchor="middle" font-size="24" font-weight="700">Dubai</text>
+<polyline points="694.1,146.0 694.1,607.0" fill="none" stroke="#446070" stroke-width="1.5" stroke-linejoin="round" opacity="1" stroke-dasharray="8 6"/>
+<circle cx="694.08" cy="357.37" r="9" fill="#102f41" stroke="#ffffff" stroke-width="3"/>
+<rect x="628.1" y="404.1" width="132.0" height="34.8" fill="#ffffff" opacity="0.94"/>
+<text x="694.1" y="429.5" fill="#102f41" text-anchor="middle" font-size="24" font-weight="700">Fujairah</text>
+<polyline points="985.7,146.0 985.7,607.0" fill="none" stroke="#446070" stroke-width="1.5" stroke-linejoin="round" opacity="1" stroke-dasharray="8 6"/>
+<circle cx="985.70" cy="572.31" r="9" fill="#102f41" stroke="#ffffff" stroke-width="3"/>
+<rect x="926.7" y="492.0" width="118.0" height="34.8" fill="#ffffff" opacity="0.94"/>
+<text x="985.7" y="517.5" fill="#102f41" text-anchor="middle" font-size="24" font-weight="700">Muscat</text>
+<polyline points="1167.5,146.0 1167.5,607.0" fill="none" stroke="#a63117" stroke-width="3" stroke-linejoin="round" opacity="1"/>
+<rect x="1118.5" y="179.3" width="98.0" height="37.7" fill="#ffffff" opacity="0.94"/>
+<text x="1167.5" y="206.8" fill="#a63117" text-anchor="middle" font-size="26" font-weight="700">60° E</text>
+<text x="268.6" y="299.8" fill="#065772" text-anchor="middle" font-size="25" font-weight="400" transform="rotate(-21 268.6 299.8)" font-family="DejaVu Serif, Georgia, serif" font-style="italic">Persian Gulf</text>
+</g>
+<rect x="42.0" y="655.0" width="339.0" height="238.0" fill="#f1f6f5" opacity="1"/>
+<text x="211.0" y="708.0" fill="#102f41" text-anchor="middle" font-size="28" font-weight="700">Abu Dhabi</text>
+<text x="211.0" y="757.0" fill="#446070" text-anchor="middle" font-size="24" font-weight="400">54.40° E</text>
+<text x="211.0" y="845.0" fill="#102f41" text-anchor="middle" font-size="42" font-weight="700">12:22:25</text>
+<rect x="394.0" y="655.0" width="339.0" height="238.0" fill="#f1f6f5" opacity="1"/>
+<text x="563.0" y="708.0" fill="#a63117" text-anchor="middle" font-size="28" font-weight="700">Dubai</text>
+<text x="563.0" y="757.0" fill="#446070" text-anchor="middle" font-size="24" font-weight="400">55.31° E</text>
+<text x="563.0" y="845.0" fill="#a63117" text-anchor="middle" font-size="42" font-weight="700">12:18:46</text>
+<rect x="746.0" y="655.0" width="339.0" height="238.0" fill="#f1f6f5" opacity="1"/>
+<text x="915.0" y="708.0" fill="#102f41" text-anchor="middle" font-size="28" font-weight="700">Fujairah</text>
+<text x="915.0" y="757.0" fill="#446070" text-anchor="middle" font-size="24" font-weight="400">56.33° E</text>
+<text x="915.0" y="845.0" fill="#102f41" text-anchor="middle" font-size="42" font-weight="700">12:14:40</text>
+<rect x="1098.0" y="655.0" width="339.0" height="238.0" fill="#f1f6f5" opacity="1"/>
+<text x="1267.0" y="708.0" fill="#102f41" text-anchor="middle" font-size="28" font-weight="700">Muscat</text>
+<text x="1267.0" y="757.0" fill="#446070" text-anchor="middle" font-size="24" font-weight="400">58.59° E</text>
+<text x="1267.0" y="845.0" fill="#102f41" text-anchor="middle" font-size="42" font-weight="700">12:05:38</text>
+<text x="740.0" y="952.0" fill="#102f41" text-anchor="middle" font-size="25" font-weight="400">Mean solar noon in local clock time (UTC+4)     •     Each degree west adds four minutes</text>
+<text x="40.0" y="1010.0" fill="#446070" text-anchor="start" font-size="21" font-weight="400">Mean solar time is uniform through the year   •   Apparent solar noon varies with the equation of time</text>
+</svg>
