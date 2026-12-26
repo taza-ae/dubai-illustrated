@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="762" viewBox="0 0 1560 762" font-family="Liberation Sans, Arial, sans-serif">
+<title>Dubai Water Canal by abra</title><desc>Abra service DC2 between Al Wajeha and Sheikh Zayed Road via Al Marasi, Business Bay and Godolphin marine stations in Dubai. Schematic sequence, with no claim to represent the shape of the canal.</desc>
+<rect x="0" y="0" width="1560" height="762" rx="0" fill="#ffffff"/>
+<text x="54" y="75" font-size="50" font-weight="700" text-anchor="start" fill="#152F41">Dubai Water Canal by abra</text>
+<text x="56" y="127" font-size="27" font-weight="400" text-anchor="start" fill="#486373">The five marine stations on route DC2 through Business Bay</text>
+<text x="1506" y="74" font-size="26" font-weight="700" text-anchor="end" fill="#486373">Dec 2026</text>
+<path d="M54 164 L1506 164" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M169 460 H412 Q467 460 514 435 L724 327 Q780 295 836 327 L1046 435 Q1093 460 1148 460 H1391" fill="none" stroke="#CAE8F3" stroke-width="112" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M169 460 H412 Q467 460 514 435 L724 327 Q780 295 836 327 L1046 435 Q1093 460 1148 460 H1391" fill="none" stroke="#006C73" stroke-width="17" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="169" cy="460" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<text x="169" y="563" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Al Wajeha</text>
+<circle cx="467" cy="460" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<text x="467" y="376" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Al Marasi</text>
+<circle cx="780" cy="311" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<text x="780" y="242" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Business Bay</text>
+<circle cx="1093" cy="460" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<text x="1093" y="376" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Godolphin</text>
+<circle cx="1391" cy="460" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<text x="1391" y="559" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Sheikh Zayed</text>
+<text x="1391" y="596" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Road</text>
+<rect x="262" y="430.5" width="116" height="59" rx="10" fill="#006C73"/>
+<text x="320" y="471.9" font-size="34" font-weight="700" text-anchor="middle" fill="#ffffff">DC2</text>
+<rect x="1182" y="430.5" width="116" height="59" rx="10" fill="#006C73"/>
+<text x="1240" y="471.9" font-size="34" font-weight="700" text-anchor="middle" fill="#ffffff">DC2</text>
+<path d="M54 674 L1506 674" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="727" font-size="24" font-weight="400" text-anchor="start" fill="#486373">Schematic station sequence. Bends and distances are illustrative. Names refer to marine stations.</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="948" viewBox="0 0 1560 948" font-family="Liberation Sans, Arial, sans-serif">
+<title>Dubai Mall and its metro station</title><desc>Selected RTA bus termini at Dubai Mall and at Burj Khalifa/Dubai Mall metro station, connected by F13. Routes 30 and D03 serve the metro station. Routes 27 and 29 serve the mall. Straight lines are schematic and do not depict paths on foot.</desc>
+<rect x="0" y="0" width="1560" height="948" rx="0" fill="#ffffff"/>
+<text x="54" y="75" font-size="50" font-weight="700" text-anchor="start" fill="#152F41">Dubai Mall and its metro station</text>
+<text x="56" y="127" font-size="27" font-weight="400" text-anchor="start" fill="#486373">Two sets of bus routes with similar destination names</text>
+<text x="1506" y="74" font-size="26" font-weight="700" text-anchor="end" fill="#486373">Dec 2026</text>
+<path d="M54 164 L1506 164" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="502" y="231" width="562" height="539" rx="23" fill="#EEF4F5"/>
+<path d="M565 344 L1000 344" fill="none" stroke="#BC322F" stroke-width="17" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="780" cy="344" r="20" fill="#ffffff" stroke="#BC322F" stroke-width="8"/>
+<text x="780" y="285" font-size="34" font-weight="700" text-anchor="middle" fill="#152F41">Burj Khalifa / Dubai Mall</text>
+<rect x="556" y="319.5" width="94" height="49" rx="10" fill="#BC322F"/>
+<text x="603" y="353.8" font-size="28" font-weight="700" text-anchor="middle" fill="#ffffff">R25</text>
+<path d="M780 369 L780 667" fill="none" stroke="#006C73" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="726.5" y="485.5" width="107" height="63" rx="10" fill="#006C73"/>
+<text x="780" y="528.9" font-size="34" font-weight="700" text-anchor="middle" fill="#ffffff">F13</text>
+<circle cx="780" cy="667" r="20" fill="#ffffff" stroke="#006C73" stroke-width="8"/>
+<text x="780" y="740" font-size="36" font-weight="700" text-anchor="middle" fill="#152F41">Dubai Mall</text>
+<path d="M780 344 L668 400 H296" fill="none" stroke="#1752A4" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="296" cy="400" r="16" fill="#ffffff" stroke="#1752A4" stroke-width="8"/>
+<rect x="404" y="375" width="106" height="50" rx="10" fill="#1752A4"/>
+<text x="457" y="409.8" font-size="28" font-weight="700" text-anchor="middle" fill="#ffffff">30</text>
+<text x="296" y="477" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Dubai Sky Courts</text>
+<path d="M780 344 L892 400 H1264" fill="none" stroke="#1752A4" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1264" cy="400" r="16" fill="#ffffff" stroke="#1752A4" stroke-width="8"/>
+<rect x="1050" y="375" width="106" height="50" rx="10" fill="#1752A4"/>
+<text x="1103" y="409.8" font-size="28" font-weight="700" text-anchor="middle" fill="#ffffff">D03</text>
+<text x="1264" y="477" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Design District</text>
+<path d="M780 667 L668 611 H296" fill="none" stroke="#1752A4" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="296" cy="611" r="16" fill="#ffffff" stroke="#1752A4" stroke-width="8"/>
+<rect x="404" y="586" width="106" height="50" rx="10" fill="#1752A4"/>
+<text x="457" y="620.8" font-size="28" font-weight="700" text-anchor="middle" fill="#ffffff">27</text>
+<text x="296" y="558" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Gold Souq</text>
+<path d="M780 667 L892 611 H1264" fill="none" stroke="#1752A4" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1264" cy="611" r="16" fill="#ffffff" stroke="#1752A4" stroke-width="8"/>
+<rect x="1050" y="586" width="106" height="50" rx="10" fill="#1752A4"/>
+<text x="1103" y="620.8" font-size="28" font-weight="700" text-anchor="middle" fill="#ffffff">29</text>
+<text x="1264" y="558" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Al Ghubaiba</text>
+<circle cx="780" cy="344" r="20" fill="#ffffff" stroke="#BC322F" stroke-width="8"/>
+<circle cx="780" cy="667" r="20" fill="#ffffff" stroke="#006C73" stroke-width="8"/>
+<path d="M54 860 L1506 860" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="913" font-size="24" font-weight="400" text-anchor="start" fill="#486373">F13 connects the station and the mall. Selected bus routes only. The pedestrian link is omitted.</text>
+</svg>

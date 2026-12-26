@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="875" viewBox="0 0 1560 875" font-family="Liberation Sans, Arial, sans-serif">
+<title>Dubai Ferry routes</title><desc>Dubai Ferry services grouped by terminal. FR1 links Al Ghubaiba and Dubai Water Canal. FR5 links Al Ghubaiba and Sharjah Aquarium. FR2 links Marina Mall and Bluewaters. FR4 is a round trip from Marina Mall to Atlantis, The Palm.</desc>
+<rect x="0" y="0" width="1560" height="875" rx="0" fill="#ffffff"/>
+<text x="54" y="75" font-size="50" font-weight="700" text-anchor="start" fill="#152F41">Dubai Ferry routes</text>
+<text x="56" y="127" font-size="27" font-weight="400" text-anchor="start" fill="#486373">Two pairs of services at Al Ghubaiba and Dubai Marina Mall</text>
+<text x="1506" y="74" font-size="26" font-weight="700" text-anchor="end" fill="#486373">Dec 2026</text>
+<path d="M54 164 L1506 164" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="553" y="242" width="454" height="191" rx="15" fill="#EEF4F5"/>
+<text x="780" y="300" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Al Ghubaiba</text>
+<rect x="553" y="510" width="454" height="191" rx="15" fill="#EEF4F5"/>
+<text x="780" y="568" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Dubai Marina Mall</text>
+<path d="M202 351 L780 351" fill="none" stroke="#1752A4" stroke-width="16" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="202" cy="351" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<text x="202" y="417" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Dubai Water</text>
+<text x="202" y="454" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Canal</text>
+<rect x="436.5" y="324" width="109" height="54" rx="10" fill="#1752A4"/>
+<text x="491" y="361.85" font-size="31" font-weight="700" text-anchor="middle" fill="#ffffff">FR1</text>
+<path d="M1349 351 L780 351" fill="none" stroke="#006C73" stroke-width="16" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1349" cy="351" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<text x="1349" y="417" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Sharjah</text>
+<text x="1349" y="454" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Aquarium</text>
+<rect x="1010" y="324" width="109" height="54" rx="10" fill="#006C73"/>
+<text x="1064.5" y="361.85" font-size="31" font-weight="700" text-anchor="middle" fill="#ffffff">FR5</text>
+<circle cx="780" cy="351" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<path d="M202 619 L780 619" fill="none" stroke="#1752A4" stroke-width="16" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="202" cy="619" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<text x="202" y="685" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Bluewaters</text>
+<rect x="436.5" y="592" width="109" height="54" rx="10" fill="#1752A4"/>
+<text x="491" y="629.85" font-size="31" font-weight="700" text-anchor="middle" fill="#ffffff">FR2</text>
+<path d="M1349 619 L780 619" fill="none" stroke="#006C73" stroke-width="16" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1349" cy="619" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<text x="1349" y="685" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Palm Jumeirah </text>
+<text x="1349" y="722" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Atlantis, The Palm</text>
+<rect x="1010" y="592" width="109" height="54" rx="10" fill="#006C73"/>
+<text x="1064.5" y="629.85" font-size="31" font-weight="700" text-anchor="middle" fill="#ffffff">FR4</text>
+<circle cx="780" cy="619" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<path d="M1008 666 L1200 666" fill="none" stroke="#006C73" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="11 9"/>
+<path d="M-12 -12 L12 0 L-12 12 Z" fill="#006C73" transform="translate(1009,666) rotate(180)"/>
+<text x="1100" y="711" font-size="26" font-weight="700" text-anchor="middle" fill="#006C73">Round trip</text>
+<path d="M54 787 L1506 787" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="840" font-size="24" font-weight="400" text-anchor="start" fill="#486373">Separate route endpoints from the RTA timetable. No through service or connection time is implied.</text>
+</svg>

@@ -1,6 +1,6 @@
 # Licence and credit
 
-Taza (https://taza.ae/) releases all SVG files in the figures directory, their captions and the text of this repository under the [Creative Commons Attribution 4.0 International licence](https://creativecommons.org/licenses/by/4.0/). [Full licence](https://creativecommons.org/licenses/by/4.0/legalcode.en).
+Taza (https://taza.ae/) releases all illustrations in the figures directory, their captions and the text of this repository under the [Creative Commons Attribution 4.0 International licence](https://creativecommons.org/licenses/by/4.0/). [Full licence](https://creativecommons.org/licenses/by/4.0/legalcode.en).
 
 Redistribution and adaptation are allowed, including commercial use. Credit Taza, link to the licence and indicate changes. This grant covers rights held by Taza. It does not create new restrictions on public domain material or purely algorithmic elements. This release does not cover the linked reference publications.
 
@@ -19,3 +19,7 @@ The urban and vegetation maps use [Taza, Dubai from space](https://github.com/ta
 Night lights use [Earth Observation Group, VIIRS VNL V2](https://doi.org/10.3390/rs13050922) via [Hengl, OpenLandMap v0.4](https://doi.org/10.5281/zenodo.17294744), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), resampled and classified by Taza.
 
 Regional relief and bathymetry are derived from [NOAA NCEI, ETOPO 2022](https://doi.org/10.25921/fd45-gt74) (CC0). Other geographic sources include [Natural Earth](https://www.naturalearthdata.com/), [OurAirports](https://ourairports.com/data/) and [Wikidata](https://www.wikidata.org/). Refer to each figure's notes for the specific sources, transformations and limitations.
+
+Additional solar diagrams use [Taza, dubai-sunlight](https://github.com/taza-ae/dubai-sunlight/tree/6f4b64c0100a60e8114ae6ca9d1052ba7f937cc0), solar geometry based on NOAA equations. The climate diagrams use [Taza, dubai-climate](https://github.com/taza-ae/dubai-climate/tree/f09b03536ffff146d6ba5103b4785c3bb2722609) with the ERA5 notice above. Airport observations use [NOAA NCEI Integrated Surface Database](https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database), Dubai International station 41194099999. Atmospheric observations include [Taza, dubai-air](https://github.com/taza-ae/dubai-air/tree/173178298f99903f97fc4806083da9c564048cf9), based on NASA POWER and NOAA data. The Taza tables are available under CC BY 4.0.
+
+Where specified, land cover maps are derived from [Zanaga et al., ESA WorldCover 10 m 2021 v200](https://doi.org/10.5281/zenodo.7254221), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), reprojected and reclassified. © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium.

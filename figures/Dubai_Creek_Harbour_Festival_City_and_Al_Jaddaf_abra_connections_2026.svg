@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="880" viewBox="0 0 1560 880" font-family="Liberation Sans, Arial, sans-serif">
+<title>Dubai Creek Harbour by abra</title><desc>The BM2, CR9 and CR11 abra services in Dubai. The Al Jaddaf marine landing is linked on foot to Creek metro station G30. The diagram distinguishes this connection from the separate Al Jadaf metro station G29. Schematic only.</desc>
+<rect x="0" y="0" width="1560" height="880" rx="0" fill="#ffffff"/>
+<text x="54" y="75" font-size="50" font-weight="700" text-anchor="start" fill="#152F41">Dubai Creek Harbour by abra</text>
+<text x="56" y="127" font-size="27" font-weight="400" text-anchor="start" fill="#486373">Three routes link Al Jaddaf, Dubai Festival City and Dubai Creek Harbour</text>
+<text x="1506" y="74" font-size="26" font-weight="700" text-anchor="end" fill="#486373">Dec 2026</text>
+<path d="M54 164 L1506 164" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="54" y="215" width="454" height="528" rx="25" fill="#EEF4F5"/>
+<text x="281" y="284" font-size="34" font-weight="700" text-anchor="middle" fill="#087354">Dubai Metro</text>
+<path d="M281 337 L281 422" fill="none" stroke="#087354" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="281" cy="422" r="22" fill="#ffffff" stroke="#087354" stroke-width="8"/>
+<rect x="129" y="402" width="90" height="40" rx="10" fill="#087354"/>
+<text x="174" y="430.4" font-size="24" font-weight="700" text-anchor="middle" fill="#ffffff">G30</text>
+<text x="344" y="433" font-size="32" font-weight="700" text-anchor="start" fill="#087354">Creek</text>
+<path d="M281 450 L281 620" fill="none" stroke="#486373" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1 17"/>
+<text x="312" y="539" font-size="27" font-weight="400" text-anchor="start" fill="#486373">Walk</text>
+<path d="M281 620 L869 334 L1300 620" fill="none" stroke="#006C73" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M281 620 L1300 620" fill="none" stroke="#1752A4" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="281" cy="620" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<text x="281" y="694" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Al Jaddaf</text>
+<circle cx="869" cy="334" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<text x="869" y="278" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Dubai Festival City</text>
+<circle cx="1300" cy="620" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<text x="1300" y="690" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Dubai Creek</text>
+<text x="1300" y="727" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Harbour</text>
+<rect x="530.5" y="442" width="123" height="54" rx="10" fill="#006C73"/>
+<text x="592" y="480.2" font-size="32" font-weight="700" text-anchor="middle" fill="#ffffff">BM2</text>
+<rect x="1032.5" y="458" width="123" height="54" rx="10" fill="#006C73"/>
+<text x="1094" y="496.2" font-size="32" font-weight="700" text-anchor="middle" fill="#ffffff">CR9</text>
+<rect x="805.5" y="593" width="123" height="54" rx="10" fill="#1752A4"/>
+<text x="867" y="631.2" font-size="32" font-weight="700" text-anchor="middle" fill="#ffffff">CR11</text>
+<path d="M54 792 L1506 792" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="845" font-size="24" font-weight="400" text-anchor="start" fill="#486373">Creek is the Green Line terminus. Al Jaddaf is the nearby marine station. Connections shown schematically.</text>
+</svg>

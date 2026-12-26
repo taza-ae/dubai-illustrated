@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1052" viewBox="0 0 1560 1052" font-family="Liberation Sans, Arial, sans-serif">
+<title>Dubai to Sharjah</title><desc>Terminals on six bus routes in the RTA intercity route list, including E308 from Stadium, and the FR5 ferry service. Al Ghubaiba bus and marine stations are separate. Etisalat is the bus station name in the published list. Schematic, with no claim of service frequency.</desc>
+<rect x="0" y="0" width="1560" height="1052" rx="0" fill="#ffffff"/>
+<text x="54" y="75" font-size="50" font-weight="700" text-anchor="start" fill="#152F41">Dubai to Sharjah</text>
+<text x="56" y="127" font-size="27" font-weight="400" text-anchor="start" fill="#486373">Six intercity bus routes and the ferry crossing between the two cities</text>
+<text x="1506" y="74" font-size="26" font-weight="700" text-anchor="end" fill="#486373">Dec 2026</text>
+<path d="M54 164 L1506 164" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="79" y="224" font-size="29" font-weight="700" text-anchor="start" fill="#486373">Dubai terminal</text>
+<text x="1080" y="224" font-size="29" font-weight="700" text-anchor="start" fill="#486373">Sharjah terminal</text>
+<rect x="53" y="258" width="1454" height="345" rx="14" fill="#EEF4F5"/>
+<rect x="53" y="824" width="1454" height="95" rx="14" fill="#CAE8F3"/>
+<text x="80" y="311" font-size="32" font-weight="700" text-anchor="start" fill="#152F41">Union</text>
+<path d="M534 300 H870 L982 430 H1030" fill="none" stroke="#006C73" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="534" cy="300" r="15" fill="#ffffff" stroke="#006C73" stroke-width="8"/>
+<rect x="647.5" y="275" width="121" height="50" rx="10" fill="#006C73"/>
+<text x="708" y="309.8" font-size="28" font-weight="700" text-anchor="middle" fill="#ffffff">E303</text>
+<text x="80" y="398" font-size="32" font-weight="700" text-anchor="start" fill="#152F41">Al Ghubaiba</text>
+<path d="M534 387 H870 L982 430 H1030" fill="none" stroke="#006C73" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="534" cy="387" r="15" fill="#ffffff" stroke="#006C73" stroke-width="8"/>
+<rect x="647.5" y="362" width="121" height="50" rx="10" fill="#006C73"/>
+<text x="708" y="396.8" font-size="28" font-weight="700" text-anchor="middle" fill="#ffffff">E306</text>
+<text x="80" y="485" font-size="32" font-weight="700" text-anchor="start" fill="#152F41">Deira City Centre</text>
+<path d="M534 474 H870 L982 430 H1030" fill="none" stroke="#006C73" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="534" cy="474" r="15" fill="#ffffff" stroke="#006C73" stroke-width="8"/>
+<rect x="647.5" y="449" width="121" height="50" rx="10" fill="#006C73"/>
+<text x="708" y="483.8" font-size="28" font-weight="700" text-anchor="middle" fill="#ffffff">E307</text>
+<text x="80" y="572" font-size="32" font-weight="700" text-anchor="start" fill="#152F41">Stadium</text>
+<path d="M534 561 H870 L982 430 H1030" fill="none" stroke="#006C73" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="534" cy="561" r="15" fill="#ffffff" stroke="#006C73" stroke-width="8"/>
+<rect x="647.5" y="536" width="121" height="50" rx="10" fill="#006C73"/>
+<text x="708" y="570.8" font-size="28" font-weight="700" text-anchor="middle" fill="#ffffff">E308</text>
+<circle cx="1030" cy="430" r="18" fill="#ffffff" stroke="#006C73" stroke-width="8"/>
+<text x="1080" y="441" font-size="34" font-weight="700" text-anchor="start" fill="#152F41">Al Jubail</text>
+<text x="80" y="673" font-size="32" font-weight="700" text-anchor="start" fill="#152F41">Abu Hail</text>
+<path d="M534 662 L1030 662" fill="none" stroke="#684593" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="534" cy="662" r="15" fill="#ffffff" stroke="#684593" stroke-width="8"/>
+<circle cx="1030" cy="662" r="15" fill="#ffffff" stroke="#684593" stroke-width="8"/>
+<rect x="718.5" y="637" width="127" height="50" rx="10" fill="#684593"/>
+<text x="782" y="672.15" font-size="29" font-weight="700" text-anchor="middle" fill="#ffffff">E307A</text>
+<text x="1078" y="673" font-size="32" font-weight="700" text-anchor="start" fill="#152F41">Al Qasba</text>
+<text x="80" y="776" font-size="32" font-weight="700" text-anchor="start" fill="#152F41">Etisalat</text>
+<path d="M534 765 L1030 765" fill="none" stroke="#684593" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="534" cy="765" r="15" fill="#ffffff" stroke="#684593" stroke-width="8"/>
+<circle cx="1030" cy="765" r="15" fill="#ffffff" stroke="#684593" stroke-width="8"/>
+<rect x="718.5" y="740" width="127" height="50" rx="10" fill="#684593"/>
+<text x="782" y="775.15" font-size="29" font-weight="700" text-anchor="middle" fill="#ffffff">E315</text>
+<text x="1078" y="776" font-size="32" font-weight="700" text-anchor="start" fill="#152F41">Muwailah</text>
+<text x="80" y="881" font-size="32" font-weight="700" text-anchor="start" fill="#152F41">Al Ghubaiba</text>
+<path d="M534 870 L1030 870" fill="none" stroke="#1752A4" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="534" cy="870" r="15" fill="#ffffff" stroke="#1752A4" stroke-width="8"/>
+<circle cx="1030" cy="870" r="15" fill="#ffffff" stroke="#1752A4" stroke-width="8"/>
+<rect x="718.5" y="845" width="127" height="50" rx="10" fill="#1752A4"/>
+<text x="782" y="880.15" font-size="29" font-weight="700" text-anchor="middle" fill="#ffffff">FR5</text>
+<text x="1078" y="881" font-size="32" font-weight="700" text-anchor="start" fill="#152F41">Sharjah Aquarium</text>
+<path d="M54 964 L1506 964" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="1017" font-size="24" font-weight="400" text-anchor="start" fill="#486373">E numbers denote bus routes. FR5 connects marine stations. Intermediate stops and walking paths are omitted.</text>
+</svg>

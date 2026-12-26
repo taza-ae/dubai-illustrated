@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="925" viewBox="0 0 1560 925" font-family="Liberation Sans, Arial, sans-serif">
+<title>Water taxis in Dubai Marina</title><desc>Water taxi routes in Dubai Marina. BM1 has a full four-stop service and a short Marina Mall North to Marina Walk service. BM3 links Marina Mall South to Bluewaters. The illustration groups landings by name and does not show geographical positions.</desc>
+<rect x="0" y="0" width="1560" height="925" rx="0" fill="#ffffff"/>
+<text x="54" y="75" font-size="50" font-weight="700" text-anchor="start" fill="#152F41">Water taxis in Dubai Marina</text>
+<text x="56" y="127" font-size="27" font-weight="400" text-anchor="start" fill="#486373">The north and south landings at Dubai Marina Mall serve different routes</text>
+<text x="1506" y="74" font-size="26" font-weight="700" text-anchor="end" fill="#486373">Dec 2026</text>
+<path d="M54 164 L1506 164" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="515" y="216" width="539" height="565" rx="26" fill="#EEF4F5"/>
+<text x="784" y="274" font-size="35" font-weight="700" text-anchor="middle" fill="#152F41">Dubai Marina Mall</text>
+<path d="M178 412 L1358 412" fill="none" stroke="#006C73" stroke-width="16" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="178" cy="412" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<text x="178" y="488" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Marina</text>
+<text x="178" y="525" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Promenade</text>
+<circle cx="696" cy="412" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<text x="696" y="488" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Mall North</text>
+<circle cx="1097" cy="412" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<text x="1097" y="488" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Marina Walk</text>
+<circle cx="1358" cy="412" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<text x="1358" y="488" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Marina</text>
+<text x="1358" y="525" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Terrace</text>
+<rect x="295.5" y="382" width="119" height="60" rx="10" fill="#006C73"/>
+<text x="355" y="423.55" font-size="33" font-weight="700" text-anchor="middle" fill="#ffffff">BM1</text>
+<path d="M696 566 L1097 566" fill="none" stroke="#006C73" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 12"/>
+<path d="M696 549 L696 583" fill="none" stroke="#006C73" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1097 549 L1097 583" fill="none" stroke="#006C73" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="898" y="610" font-size="27" font-weight="700" text-anchor="middle" fill="#006C73">Short BM1 service</text>
+<path d="M178 711 L696 711" fill="none" stroke="#1752A4" stroke-width="16" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="367.5" y="681" width="119" height="60" rx="10" fill="#1752A4"/>
+<text x="427" y="722.55" font-size="33" font-weight="700" text-anchor="middle" fill="#ffffff">BM3</text>
+<circle cx="178" cy="711" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<text x="178" y="653" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Bluewaters</text>
+<circle cx="696" cy="711" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<text x="696" y="778" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Mall South</text>
+<path d="M54 837 L1506 837" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="890" font-size="24" font-weight="400" text-anchor="start" fill="#486373">The full BM1 service has four landings. No boat segment between the two mall landings is implied.</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="936" viewBox="0 0 1560 936" font-family="Liberation Sans, Arial, sans-serif">
+<title>Intercity buses from Dubai</title><desc>RTA bus routes E100, E101, E201, E400, E411 and E700 between Dubai and four other cities. Both E100 and E101 serve the Abu Dhabi Central Bus Station. Etisalat is the name used in the RTA bus list. Routes are selected and schematic.</desc>
+<rect x="0" y="0" width="1560" height="936" rx="0" fill="#ffffff"/>
+<text x="54" y="75" font-size="50" font-weight="700" text-anchor="start" fill="#152F41">Intercity buses from Dubai</text>
+<text x="56" y="127" font-size="27" font-weight="400" text-anchor="start" fill="#486373">Selected destinations in Abu Dhabi, Ajman and Fujairah emirates</text>
+<text x="1506" y="74" font-size="26" font-weight="700" text-anchor="end" fill="#486373">Dec 2026</text>
+<path d="M54 164 L1506 164" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="48" y="218" width="441" height="591" rx="18" fill="#EEF4F5"/>
+<rect x="1073" y="218" width="438" height="591" rx="18" fill="#EEF4F5"/>
+<text x="269" y="287" font-size="31" font-weight="700" text-anchor="middle" fill="#486373">Dubai bus stations</text>
+<text x="1292" y="287" font-size="31" font-weight="700" text-anchor="middle" fill="#486373">Destinations</text>
+<path d="M448 368 H515 L634 368.0 H934 L1042 368 H1114" fill="none" stroke="#1752A4" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="718" y="345" width="128" height="46" rx="10" fill="#1752A4"/>
+<text x="782" y="377.8" font-size="28" font-weight="700" text-anchor="middle" fill="#ffffff">E201</text>
+<path d="M448 368 H515 L634 430.0 H934 L1042 492 H1114" fill="none" stroke="#1752A4" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="718" y="407" width="128" height="46" rx="10" fill="#1752A4"/>
+<text x="782" y="439.8" font-size="28" font-weight="700" text-anchor="middle" fill="#ffffff">E100</text>
+<path d="M448 492 H515 L634 492.0 H934 L1042 492 H1114" fill="none" stroke="#1752A4" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="718" y="469" width="128" height="46" rx="10" fill="#1752A4"/>
+<text x="782" y="501.8" font-size="28" font-weight="700" text-anchor="middle" fill="#ffffff">E101</text>
+<path d="M448 618 H515 L634 618.0 H934 L1042 618 H1114" fill="none" stroke="#006C73" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="718" y="595" width="128" height="46" rx="10" fill="#006C73"/>
+<text x="782" y="627.8" font-size="28" font-weight="700" text-anchor="middle" fill="#ffffff">E400</text>
+<path d="M448 744 H515 L634 681.0 H934 L1042 618 H1114" fill="none" stroke="#006C73" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="718" y="658" width="128" height="46" rx="10" fill="#006C73"/>
+<text x="782" y="690.8" font-size="28" font-weight="700" text-anchor="middle" fill="#ffffff">E411</text>
+<path d="M448 744 H515 L634 744.0 H934 L1042 744 H1114" fill="none" stroke="#684593" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="718" y="721" width="128" height="46" rx="10" fill="#684593"/>
+<text x="782" y="753.8" font-size="28" font-weight="700" text-anchor="middle" fill="#ffffff">E700</text>
+<circle cx="448" cy="368" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<circle cx="1114" cy="368" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<text x="403" y="379" font-size="30" font-weight="700" text-anchor="end" fill="#152F41">Al Ghubaiba</text>
+<text x="1157" y="379" font-size="30" font-weight="700" text-anchor="start" fill="#152F41">Al Ain</text>
+<circle cx="448" cy="492" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<circle cx="1114" cy="492" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<text x="403" y="503" font-size="30" font-weight="700" text-anchor="end" fill="#152F41">Ibn Battuta</text>
+<text x="1157" y="503" font-size="30" font-weight="700" text-anchor="start" fill="#152F41">Abu Dhabi Central</text>
+<circle cx="448" cy="618" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<circle cx="1114" cy="618" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<text x="403" y="629" font-size="30" font-weight="700" text-anchor="end" fill="#152F41">Union</text>
+<text x="1157" y="629" font-size="30" font-weight="700" text-anchor="start" fill="#152F41">Ajman</text>
+<circle cx="448" cy="744" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<circle cx="1114" cy="744" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<text x="403" y="755" font-size="30" font-weight="700" text-anchor="end" fill="#152F41">Etisalat</text>
+<text x="1157" y="755" font-size="30" font-weight="700" text-anchor="start" fill="#152F41">Fujairah</text>
+<path d="M54 848 L1506 848" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="901" font-size="24" font-weight="400" text-anchor="start" fill="#486373">Names refer to bus stations. Each route is drawn between its two termini. Intermediate stops are omitted.</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="944" viewBox="0 0 1560 944" font-family="Liberation Sans, Arial, sans-serif">
+<title>Hatta bus connections</title><desc>Bus services centred on Hatta in the Emirate of Dubai. E16 connects to Union and H02 to Dubai Mall. H03 serves Sheikh Khalifa Hospital in Masfut. H04 is a sightseeing circuit, with four landmarks listed in no particular order.</desc>
+<rect x="0" y="0" width="1560" height="944" rx="0" fill="#ffffff"/>
+<text x="54" y="75" font-size="50" font-weight="700" text-anchor="start" fill="#152F41">Hatta bus connections</text>
+<text x="56" y="127" font-size="27" font-weight="400" text-anchor="start" fill="#486373">Two links from Dubai, a local sightseeing service and a route to Masfut</text>
+<text x="1506" y="74" font-size="26" font-weight="700" text-anchor="end" fill="#486373">Dec 2026</text>
+<path d="M54 164 L1506 164" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="905" y="214" width="593" height="420" rx="16" fill="#EEF4F5"/>
+<rect x="946.5" y="248" width="119" height="56" rx="10" fill="#006C73"/>
+<text x="1006" y="287.55" font-size="33" font-weight="700" text-anchor="middle" fill="#ffffff">H04</text>
+<text x="1100" y="286" font-size="33" font-weight="700" text-anchor="start" fill="#006C73">Local circuit</text>
+<circle cx="1007" cy="355" r="9" fill="#006C73" stroke="#006C73" stroke-width="3"/>
+<text x="1052" y="364" font-size="31" font-weight="400" text-anchor="start" fill="#152F41">Hatta Wadi Hub</text>
+<circle cx="1007" cy="423" r="9" fill="#006C73" stroke="#006C73" stroke-width="3"/>
+<text x="1052" y="432" font-size="31" font-weight="400" text-anchor="start" fill="#152F41">Hatta Hill Park</text>
+<circle cx="1007" cy="491" r="9" fill="#006C73" stroke="#006C73" stroke-width="3"/>
+<text x="1052" y="500" font-size="31" font-weight="400" text-anchor="start" fill="#152F41">Hatta Dam</text>
+<circle cx="1007" cy="559" r="9" fill="#006C73" stroke="#006C73" stroke-width="3"/>
+<text x="1052" y="568" font-size="31" font-weight="400" text-anchor="start" fill="#152F41">Heritage Village</text>
+<rect x="509" y="313" width="314" height="216" rx="26" fill="#152F41"/>
+<text x="666" y="396" font-size="38" font-weight="700" text-anchor="middle" fill="#ffffff">Hatta</text>
+<text x="666" y="440" font-size="38" font-weight="700" text-anchor="middle" fill="#ffffff">Bus Station</text>
+<path d="M95 294 H379 L506 386" fill="none" stroke="#1752A4" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="95" cy="294" r="20" fill="#ffffff" stroke="#1752A4" stroke-width="8"/>
+<rect x="207" y="265.5" width="116" height="57" rx="10" fill="#1752A4"/>
+<text x="265" y="305.2" font-size="32" font-weight="700" text-anchor="middle" fill="#ffffff">E16</text>
+<text x="78" y="246" font-size="34" font-weight="700" text-anchor="start" fill="#152F41">Union</text>
+<path d="M95 546 H379 L506 456" fill="none" stroke="#684593" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="95" cy="546" r="20" fill="#ffffff" stroke="#684593" stroke-width="8"/>
+<rect x="207" y="517.5" width="116" height="57" rx="10" fill="#684593"/>
+<text x="265" y="557.2" font-size="32" font-weight="700" text-anchor="middle" fill="#ffffff">H02</text>
+<text x="78" y="622" font-size="34" font-weight="700" text-anchor="start" fill="#152F41">Dubai Mall</text>
+<path d="M823 419 L905 419" fill="none" stroke="#006C73" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="905" cy="419" r="15" fill="#ffffff" stroke="#006C73" stroke-width="8"/>
+<path d="M664 529 V739 H1217" fill="none" stroke="#B55E06" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="754.5" y="711" width="119" height="56" rx="10" fill="#B55E06"/>
+<text x="814" y="750.55" font-size="33" font-weight="700" text-anchor="middle" fill="#ffffff">H03</text>
+<circle cx="1217" cy="739" r="20" fill="#ffffff" stroke="#B55E06" stroke-width="8"/>
+<text x="1217" y="810" font-size="28" font-weight="700" text-anchor="middle" fill="#152F41">Masfut · Sheikh Khalifa Hospital</text>
+<path d="M54 856 L1506 856" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="909" font-size="24" font-weight="400" text-anchor="start" fill="#486373">H04 landmarks are listed without stop order. H02 is the Hatta Express. Service may vary by season.</text>
+</svg>

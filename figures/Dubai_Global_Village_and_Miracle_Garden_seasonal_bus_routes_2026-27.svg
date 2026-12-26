@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="902" viewBox="0 0 1560 902" font-family="Liberation Sans, Arial, sans-serif">
+<title>Seasonal buses in Dubai</title><desc>Five seasonal bus routes published by RTA in Dubai. Routes 102, 103, 104 and 106 connect to Global Village in its 31st season. Route 105 from Mall of the Emirates serves Miracle Garden. Operating dates vary.</desc>
+<rect x="0" y="0" width="1560" height="902" rx="0" fill="#ffffff"/>
+<text x="54" y="75" font-size="50" font-weight="700" text-anchor="start" fill="#152F41">Seasonal buses in Dubai</text>
+<text x="56" y="127" font-size="27" font-weight="400" text-anchor="start" fill="#486373">Four approaches to Global Village and the separate Miracle Garden service</text>
+<text x="1506" y="74" font-size="26" font-weight="700" text-anchor="end" fill="#486373">2026–27</text>
+<path d="M54 164 L1506 164" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1041" y="246" width="465" height="324" rx="23" fill="#e9f3ec"/>
+<rect x="1041" y="625" width="465" height="130" rx="23" fill="#f5ecde"/>
+<path d="M464 265 H525 L600 265 H823 L1041 410" fill="none" stroke="#087354" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="464" cy="265" r="16" fill="#ffffff" stroke="#087354" stroke-width="8"/>
+<text x="423" y="277" font-size="31" font-weight="700" text-anchor="end" fill="#152F41">Al Rashidiya</text>
+<rect x="624" y="236" width="108" height="58" rx="10" fill="#087354"/>
+<text x="678" y="276.55" font-size="33" font-weight="700" text-anchor="middle" fill="#ffffff">102</text>
+<path d="M464 407 H525 L600 407 H823 L1041 410" fill="none" stroke="#087354" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="464" cy="407" r="16" fill="#ffffff" stroke="#087354" stroke-width="8"/>
+<text x="423" y="419" font-size="31" font-weight="700" text-anchor="end" fill="#152F41">Union</text>
+<rect x="624" y="378" width="108" height="58" rx="10" fill="#087354"/>
+<text x="678" y="418.55" font-size="33" font-weight="700" text-anchor="middle" fill="#ffffff">103</text>
+<path d="M464 549 H525 L600 549 H823 L1041 410" fill="none" stroke="#087354" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="464" cy="549" r="16" fill="#ffffff" stroke="#087354" stroke-width="8"/>
+<text x="423" y="561" font-size="31" font-weight="700" text-anchor="end" fill="#152F41">Al Ghubaiba</text>
+<rect x="624" y="520" width="108" height="58" rx="10" fill="#087354"/>
+<text x="678" y="560.55" font-size="33" font-weight="700" text-anchor="middle" fill="#ffffff">104</text>
+<path d="M464 691 H525 L600 621 H823 L1041 410" fill="none" stroke="#087354" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="464" cy="691" r="16" fill="#ffffff" stroke="#087354" stroke-width="8"/>
+<text x="423" y="703" font-size="31" font-weight="700" text-anchor="end" fill="#152F41">Mall of the Emirates</text>
+<rect x="624" y="592" width="108" height="58" rx="10" fill="#087354"/>
+<text x="678" y="632.55" font-size="33" font-weight="700" text-anchor="middle" fill="#ffffff">106</text>
+<path d="M464 691 H1041" fill="none" stroke="#B55E06" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="624" y="662" width="108" height="58" rx="10" fill="#B55E06"/>
+<text x="678" y="702.55" font-size="33" font-weight="700" text-anchor="middle" fill="#ffffff">105</text>
+<circle cx="464" cy="691" r="17" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<circle cx="1041" cy="410" r="20" fill="#ffffff" stroke="#087354" stroke-width="8"/>
+<text x="1276" y="422" font-size="38" font-weight="700" text-anchor="middle" fill="#087354">Global Village</text>
+<circle cx="1041" cy="691" r="20" fill="#ffffff" stroke="#B55E06" stroke-width="8"/>
+<text x="1276" y="703" font-size="38" font-weight="700" text-anchor="middle" fill="#B55E06">Miracle Garden</text>
+<path d="M54 814 L1506 814" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="867" font-size="24" font-weight="400" text-anchor="start" fill="#486373">Bus stations and seasonal route endpoints. Service dates vary by attraction. Distances are schematic.</text>
+</svg>

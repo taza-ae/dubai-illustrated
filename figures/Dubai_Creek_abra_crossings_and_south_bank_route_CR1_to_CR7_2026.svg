@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="942" viewBox="0 0 1560 942" font-family="Liberation Sans, Arial, sans-serif">
+<title>Abras on Dubai Creek</title><desc>Schematic of abra routes CR1 to CR7 in Dubai. CR1 to CR6 cross Dubai Creek between Deira and Bur Dubai. CR7 connects three landings on the Bur Dubai side. On-demand departures on CR1 and CR2. Layout shows connectivity only.</desc>
+<rect x="0" y="0" width="1560" height="942" rx="0" fill="#ffffff"/>
+<text x="54" y="75" font-size="50" font-weight="700" text-anchor="start" fill="#152F41">Abras on Dubai Creek</text>
+<text x="56" y="127" font-size="27" font-weight="400" text-anchor="start" fill="#486373">Seven routes between the old markets, Al Fahidi and Al Seef</text>
+<text x="1506" y="74" font-size="26" font-weight="700" text-anchor="end" fill="#486373">Dec 2026</text>
+<path d="M54 164 L1506 164" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="0" y="336" width="1560" height="265" rx="0" fill="#ddecf3"/>
+<text x="54" y="215" font-size="25" font-weight="700" text-anchor="start" fill="#486373">DEIRA</text>
+<text x="54" y="795" font-size="25" font-weight="700" text-anchor="start" fill="#486373">BUR DUBAI</text>
+<path d="M180 601 L286 336" fill="none" stroke="#ddecf3" stroke-width="23" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M180 601 L286 336" fill="none" stroke="#1752A4" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="178.2" y="457.25" width="99" height="49" rx="10" fill="#1752A4"/>
+<text x="227.7" y="491.2" font-size="27" font-weight="700" text-anchor="middle" fill="#ffffff">CR1</text>
+<path d="M585 601 L780 336" fill="none" stroke="#ddecf3" stroke-width="23" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M585 601 L780 336" fill="none" stroke="#006C73" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="597.9" y="491.7" width="99" height="49" rx="10" fill="#006C73"/>
+<text x="647.4" y="525.65" font-size="27" font-weight="700" text-anchor="middle" fill="#ffffff">CR2</text>
+<path d="M585 601 L1290 336" fill="none" stroke="#ddecf3" stroke-width="23" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M585 601 L1290 336" fill="none" stroke="#1752A4" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1078.35" y="372.45" width="99" height="49" rx="10" fill="#1752A4"/>
+<text x="1127.85" y="406.4" font-size="27" font-weight="700" text-anchor="middle" fill="#ffffff">CR3</text>
+<path d="M1020 601 L780 336" fill="none" stroke="#ddecf3" stroke-width="23" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1020 601 L780 336" fill="none" stroke="#006C73" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="898.5" y="497" width="99" height="49" rx="10" fill="#006C73"/>
+<text x="948" y="530.95" font-size="27" font-weight="700" text-anchor="middle" fill="#ffffff">CR4</text>
+<path d="M1020 601 L286 336" fill="none" stroke="#ddecf3" stroke-width="23" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1020 601 L286 336" fill="none" stroke="#684593" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="405.32" y="372.45" width="99" height="49" rx="10" fill="#684593"/>
+<text x="454.82" y="406.4" font-size="27" font-weight="700" text-anchor="middle" fill="#ffffff">CR5</text>
+<path d="M1410 601 L1290 336" fill="none" stroke="#ddecf3" stroke-width="23" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1410 601 L1290 336" fill="none" stroke="#1752A4" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1299.3" y="441.35" width="99" height="49" rx="10" fill="#1752A4"/>
+<text x="1348.8" y="475.3" font-size="27" font-weight="700" text-anchor="middle" fill="#ffffff">CR6</text>
+<circle cx="286" cy="336" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<text x="286" y="284" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Deira Old Souq</text>
+<circle cx="780" cy="336" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<text x="780" y="284" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Al Sabkha</text>
+<circle cx="1290" cy="336" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<text x="1290" y="284" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Baniyas</text>
+<path d="M585 601 L1410 601" fill="none" stroke="#B55E06" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="180" cy="601" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<text x="180" y="670" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Bur Dubai</text>
+<circle cx="585" cy="601" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<text x="585" y="670" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Dubai Old Souq</text>
+<circle cx="1020" cy="601" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<text x="1020" y="670" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Al Fahidi</text>
+<circle cx="1410" cy="601" r="20" fill="#ffffff" stroke="#152F41" stroke-width="8"/>
+<text x="1410" y="670" font-size="31" font-weight="700" text-anchor="middle" fill="#152F41">Al Seef</text>
+<rect x="744" y="578.5" width="94" height="45" rx="10" fill="#B55E06"/>
+<text x="791" y="610.1" font-size="26" font-weight="700" text-anchor="middle" fill="#ffffff">CR7</text>
+<rect x="1169" y="578.5" width="94" height="45" rx="10" fill="#B55E06"/>
+<text x="1216" y="610.1" font-size="26" font-weight="700" text-anchor="middle" fill="#ffffff">CR7</text>
+<text x="1420" y="799" font-size="27" font-weight="700" text-anchor="end" fill="#B55E06">CR7 links three landings on the same bank</text>
+<path d="M54 854 L1506 854" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="907" font-size="24" font-weight="400" text-anchor="start" fill="#486373">Routes CR1 and CR2 run on demand. Circles mark landings. Crossing lines do not indicate transfers.</text>
+</svg>
