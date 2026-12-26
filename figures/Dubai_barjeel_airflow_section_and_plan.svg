@@ -1,0 +1,258 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1110" height="840" viewBox="0 0 1110 840">
+<title>Airflow in a Dubai barjeel</title>
+<desc>Four-sided wind tower (barjeel) of the type used in Dubai. For wind perpendicular to one face, one triangular shaft can admit air while the other three exhaust it. Section A–A′ passes through the inlet and the opposite outlet. Arrows indicate possible flow directions, not speeds or temperatures.</desc>
+<g stroke-linecap="round" stroke-linejoin="round" font-family="DejaVu Sans,Arial,sans-serif">
+<rect width="1110" height="840" fill="#ffffff"/>
+<rect x="84" y="432" width="574" height="328" fill="#f8eacb" stroke="none" stroke-width="1"/>
+<rect x="219" y="92" width="104" height="365" fill="#d4eeec" stroke="none" stroke-width="1"/>
+<rect x="323" y="92" width="102" height="365" fill="#fae1ca" stroke="none" stroke-width="1"/>
+<rect x="84" y="430" width="135" height="51" fill="#b79872" stroke="none" stroke-width="1"/>
+<rect x="425" y="430" width="213" height="51" fill="#b79872" stroke="none" stroke-width="1"/>
+<path d="M130 714 v-137 q0 -37 38 -56 q38 19 38 56 v137z" fill="#e8cc99" stroke="#b39669" stroke-width="2"/>
+<rect x="140" y="580" width="56" height="134" fill="#ab714c" stroke="#513325" stroke-width="2"/>
+<path d="M140,581 L140,713" fill="none" stroke="#79472f" stroke-width="1.8"/>
+<path d="M147,581 L147,713" fill="none" stroke="#79472f" stroke-width="1.8"/>
+<path d="M154,581 L154,713" fill="none" stroke="#79472f" stroke-width="1.8"/>
+<path d="M161,581 L161,713" fill="none" stroke="#79472f" stroke-width="1.8"/>
+<path d="M168,581 L168,713" fill="none" stroke="#79472f" stroke-width="1.8"/>
+<path d="M175,581 L175,713" fill="none" stroke="#79472f" stroke-width="1.8"/>
+<path d="M182,581 L182,713" fill="none" stroke="#79472f" stroke-width="1.8"/>
+<path d="M189,581 L189,713" fill="none" stroke="#79472f" stroke-width="1.8"/>
+<rect x="139" y="591" width="58" height="7" fill="#79472f" stroke="none" stroke-width="1"/>
+<circle cx="145" cy="594.5" r="2" fill="#e8cc99" stroke="none" stroke-width="1"/>
+<circle cx="172" cy="594.5" r="2" fill="#e8cc99" stroke="none" stroke-width="1"/>
+<rect x="139" y="642" width="58" height="7" fill="#79472f" stroke="none" stroke-width="1"/>
+<circle cx="145" cy="645.5" r="2" fill="#e8cc99" stroke="none" stroke-width="1"/>
+<circle cx="172" cy="645.5" r="2" fill="#e8cc99" stroke="none" stroke-width="1"/>
+<rect x="139" y="699" width="58" height="7" fill="#79472f" stroke="none" stroke-width="1"/>
+<circle cx="145" cy="702.5" r="2" fill="#e8cc99" stroke="none" stroke-width="1"/>
+<circle cx="172" cy="702.5" r="2" fill="#e8cc99" stroke="none" stroke-width="1"/>
+<rect x="166" y="580" width="4" height="134" fill="#513325" stroke="none" stroke-width="1"/>
+<circle cx="168" cy="538" r="4" fill="#755842" stroke="none" stroke-width="1"/>
+<circle cx="157" cy="549" r="4" fill="#755842" stroke="none" stroke-width="1"/>
+<circle cx="168" cy="549" r="4" fill="#755842" stroke="none" stroke-width="1"/>
+<circle cx="179" cy="549" r="4" fill="#755842" stroke="none" stroke-width="1"/>
+<circle cx="168" cy="560" r="4" fill="#755842" stroke="none" stroke-width="1"/>
+<path d="M461 714 v-137 q0 -37 38 -56 q38 19 38 56 v137z" fill="#e8cc99" stroke="#b39669" stroke-width="2"/>
+<rect x="471" y="580" width="56" height="134" fill="#ab714c" stroke="#513325" stroke-width="2"/>
+<path d="M471,581 L471,713" fill="none" stroke="#79472f" stroke-width="1.8"/>
+<path d="M478,581 L478,713" fill="none" stroke="#79472f" stroke-width="1.8"/>
+<path d="M485,581 L485,713" fill="none" stroke="#79472f" stroke-width="1.8"/>
+<path d="M492,581 L492,713" fill="none" stroke="#79472f" stroke-width="1.8"/>
+<path d="M499,581 L499,713" fill="none" stroke="#79472f" stroke-width="1.8"/>
+<path d="M506,581 L506,713" fill="none" stroke="#79472f" stroke-width="1.8"/>
+<path d="M513,581 L513,713" fill="none" stroke="#79472f" stroke-width="1.8"/>
+<path d="M520,581 L520,713" fill="none" stroke="#79472f" stroke-width="1.8"/>
+<rect x="470" y="591" width="58" height="7" fill="#79472f" stroke="none" stroke-width="1"/>
+<circle cx="476" cy="594.5" r="2" fill="#e8cc99" stroke="none" stroke-width="1"/>
+<circle cx="503" cy="594.5" r="2" fill="#e8cc99" stroke="none" stroke-width="1"/>
+<rect x="470" y="642" width="58" height="7" fill="#79472f" stroke="none" stroke-width="1"/>
+<circle cx="476" cy="645.5" r="2" fill="#e8cc99" stroke="none" stroke-width="1"/>
+<circle cx="503" cy="645.5" r="2" fill="#e8cc99" stroke="none" stroke-width="1"/>
+<rect x="470" y="699" width="58" height="7" fill="#79472f" stroke="none" stroke-width="1"/>
+<circle cx="476" cy="702.5" r="2" fill="#e8cc99" stroke="none" stroke-width="1"/>
+<circle cx="503" cy="702.5" r="2" fill="#e8cc99" stroke="none" stroke-width="1"/>
+<rect x="497" y="580" width="4" height="134" fill="#513325" stroke="none" stroke-width="1"/>
+<circle cx="499" cy="538" r="4" fill="#755842" stroke="none" stroke-width="1"/>
+<circle cx="488" cy="549" r="4" fill="#755842" stroke="none" stroke-width="1"/>
+<circle cx="499" cy="549" r="4" fill="#755842" stroke="none" stroke-width="1"/>
+<circle cx="510" cy="549" r="4" fill="#755842" stroke="none" stroke-width="1"/>
+<circle cx="499" cy="560" r="4" fill="#755842" stroke="none" stroke-width="1"/>
+<path d="M543 714 v-137 q0 -37 38 -56 q38 19 38 56 v137z" fill="#e8cc99" stroke="#b39669" stroke-width="2"/>
+<rect x="553" y="580" width="56" height="134" fill="#ab714c" stroke="#513325" stroke-width="2"/>
+<path d="M553,581 L553,713" fill="none" stroke="#79472f" stroke-width="1.8"/>
+<path d="M560,581 L560,713" fill="none" stroke="#79472f" stroke-width="1.8"/>
+<path d="M567,581 L567,713" fill="none" stroke="#79472f" stroke-width="1.8"/>
+<path d="M574,581 L574,713" fill="none" stroke="#79472f" stroke-width="1.8"/>
+<path d="M581,581 L581,713" fill="none" stroke="#79472f" stroke-width="1.8"/>
+<path d="M588,581 L588,713" fill="none" stroke="#79472f" stroke-width="1.8"/>
+<path d="M595,581 L595,713" fill="none" stroke="#79472f" stroke-width="1.8"/>
+<path d="M602,581 L602,713" fill="none" stroke="#79472f" stroke-width="1.8"/>
+<rect x="552" y="591" width="58" height="7" fill="#79472f" stroke="none" stroke-width="1"/>
+<circle cx="558" cy="594.5" r="2" fill="#e8cc99" stroke="none" stroke-width="1"/>
+<circle cx="585" cy="594.5" r="2" fill="#e8cc99" stroke="none" stroke-width="1"/>
+<rect x="552" y="642" width="58" height="7" fill="#79472f" stroke="none" stroke-width="1"/>
+<circle cx="558" cy="645.5" r="2" fill="#e8cc99" stroke="none" stroke-width="1"/>
+<circle cx="585" cy="645.5" r="2" fill="#e8cc99" stroke="none" stroke-width="1"/>
+<rect x="552" y="699" width="58" height="7" fill="#79472f" stroke="none" stroke-width="1"/>
+<circle cx="558" cy="702.5" r="2" fill="#e8cc99" stroke="none" stroke-width="1"/>
+<circle cx="585" cy="702.5" r="2" fill="#e8cc99" stroke="none" stroke-width="1"/>
+<rect x="579" y="580" width="4" height="134" fill="#513325" stroke="none" stroke-width="1"/>
+<circle cx="581" cy="538" r="4" fill="#755842" stroke="none" stroke-width="1"/>
+<circle cx="570" cy="549" r="4" fill="#755842" stroke="none" stroke-width="1"/>
+<circle cx="581" cy="549" r="4" fill="#755842" stroke="none" stroke-width="1"/>
+<circle cx="592" cy="549" r="4" fill="#755842" stroke="none" stroke-width="1"/>
+<circle cx="581" cy="560" r="4" fill="#755842" stroke="none" stroke-width="1"/>
+<circle cx="102" cy="432" r="11" fill="#513325" stroke="none" stroke-width="1"/>
+<circle cx="102" cy="430" r="8" fill="#b4764f" stroke="none" stroke-width="1"/>
+<circle cx="137" cy="432" r="11" fill="#513325" stroke="none" stroke-width="1"/>
+<circle cx="137" cy="430" r="8" fill="#b4764f" stroke="none" stroke-width="1"/>
+<circle cx="172" cy="432" r="11" fill="#513325" stroke="none" stroke-width="1"/>
+<circle cx="172" cy="430" r="8" fill="#b4764f" stroke="none" stroke-width="1"/>
+<circle cx="207" cy="432" r="11" fill="#513325" stroke="none" stroke-width="1"/>
+<circle cx="207" cy="430" r="8" fill="#b4764f" stroke="none" stroke-width="1"/>
+<circle cx="442" cy="432" r="11" fill="#513325" stroke="none" stroke-width="1"/>
+<circle cx="442" cy="430" r="8" fill="#b4764f" stroke="none" stroke-width="1"/>
+<circle cx="477" cy="432" r="11" fill="#513325" stroke="none" stroke-width="1"/>
+<circle cx="477" cy="430" r="8" fill="#b4764f" stroke="none" stroke-width="1"/>
+<circle cx="512" cy="432" r="11" fill="#513325" stroke="none" stroke-width="1"/>
+<circle cx="512" cy="430" r="8" fill="#b4764f" stroke="none" stroke-width="1"/>
+<circle cx="547" cy="432" r="11" fill="#513325" stroke="none" stroke-width="1"/>
+<circle cx="547" cy="430" r="8" fill="#b4764f" stroke="none" stroke-width="1"/>
+<circle cx="582" cy="432" r="11" fill="#513325" stroke="none" stroke-width="1"/>
+<circle cx="582" cy="430" r="8" fill="#b4764f" stroke="none" stroke-width="1"/>
+<circle cx="617" cy="432" r="11" fill="#513325" stroke="none" stroke-width="1"/>
+<circle cx="617" cy="430" r="8" fill="#b4764f" stroke="none" stroke-width="1"/>
+<rect x="70" y="388" width="150" height="41" fill="#e8cc99" stroke="#56443a" stroke-width="2"/>
+<rect x="425" y="388" width="246" height="41" fill="#e8cc99" stroke="#56443a" stroke-width="2"/>
+<rect x="70" y="392" width="150" height="10" fill="#f8eacb" stroke="none" stroke-width="1"/>
+<rect x="70" y="419" width="150" height="8" fill="#ae8a64" stroke="none" stroke-width="1"/>
+<path d="M82,395 L73,414" fill="none" stroke="#ac8861" stroke-width="1.5"/>
+<path d="M102,395 L93,414" fill="none" stroke="#ac8861" stroke-width="1.5"/>
+<path d="M122,395 L113,414" fill="none" stroke="#ac8861" stroke-width="1.5"/>
+<path d="M142,395 L133,414" fill="none" stroke="#ac8861" stroke-width="1.5"/>
+<path d="M162,395 L153,414" fill="none" stroke="#ac8861" stroke-width="1.5"/>
+<path d="M182,395 L173,414" fill="none" stroke="#ac8861" stroke-width="1.5"/>
+<path d="M202,395 L193,414" fill="none" stroke="#ac8861" stroke-width="1.5"/>
+<rect x="425" y="392" width="246" height="10" fill="#f8eacb" stroke="none" stroke-width="1"/>
+<rect x="425" y="419" width="246" height="8" fill="#ae8a64" stroke="none" stroke-width="1"/>
+<path d="M437,395 L428,414" fill="none" stroke="#ac8861" stroke-width="1.5"/>
+<path d="M457,395 L448,414" fill="none" stroke="#ac8861" stroke-width="1.5"/>
+<path d="M477,395 L468,414" fill="none" stroke="#ac8861" stroke-width="1.5"/>
+<path d="M497,395 L488,414" fill="none" stroke="#ac8861" stroke-width="1.5"/>
+<path d="M517,395 L508,414" fill="none" stroke="#ac8861" stroke-width="1.5"/>
+<path d="M537,395 L528,414" fill="none" stroke="#ac8861" stroke-width="1.5"/>
+<path d="M557,395 L548,414" fill="none" stroke="#ac8861" stroke-width="1.5"/>
+<path d="M577,395 L568,414" fill="none" stroke="#ac8861" stroke-width="1.5"/>
+<path d="M597,395 L588,414" fill="none" stroke="#ac8861" stroke-width="1.5"/>
+<path d="M617,395 L608,414" fill="none" stroke="#ac8861" stroke-width="1.5"/>
+<path d="M637,395 L628,414" fill="none" stroke="#ac8861" stroke-width="1.5"/>
+<path d="M657,395 L648,414" fill="none" stroke="#ac8861" stroke-width="1.5"/>
+<rect x="68" y="429" width="34" height="315" fill="#56443a" stroke="none" stroke-width="1"/>
+<rect x="73" y="433" width="24" height="308" fill="#91745a" stroke="none" stroke-width="1"/>
+<polygon points="74,437 92,440 97,455 89,465 74,461" fill="#e8cc99" stroke="none" stroke-width="1"/>
+<polygon points="74,467 92,470 97,485 89,495 74,491" fill="#e0b57e" stroke="none" stroke-width="1"/>
+<polygon points="74,497 92,500 97,515 89,525 74,521" fill="#e8cc99" stroke="none" stroke-width="1"/>
+<polygon points="74,527 92,530 97,545 89,555 74,551" fill="#e0b57e" stroke="none" stroke-width="1"/>
+<polygon points="74,557 92,560 97,575 89,585 74,581" fill="#e8cc99" stroke="none" stroke-width="1"/>
+<polygon points="74,587 92,590 97,605 89,615 74,611" fill="#e0b57e" stroke="none" stroke-width="1"/>
+<polygon points="74,617 92,620 97,635 89,645 74,641" fill="#e8cc99" stroke="none" stroke-width="1"/>
+<polygon points="74,647 92,650 97,665 89,675 74,671" fill="#e0b57e" stroke="none" stroke-width="1"/>
+<polygon points="74,677 92,680 97,695 89,705 74,701" fill="#e8cc99" stroke="none" stroke-width="1"/>
+<polygon points="74,707 92,710 97,725 89,735 74,731" fill="#e0b57e" stroke="none" stroke-width="1"/>
+<rect x="631" y="429" width="34" height="315" fill="#56443a" stroke="none" stroke-width="1"/>
+<rect x="636" y="433" width="24" height="308" fill="#91745a" stroke="none" stroke-width="1"/>
+<polygon points="637,437 655,440 660,455 652,465 637,461" fill="#e8cc99" stroke="none" stroke-width="1"/>
+<polygon points="637,467 655,470 660,485 652,495 637,491" fill="#e0b57e" stroke="none" stroke-width="1"/>
+<polygon points="637,497 655,500 660,515 652,525 637,521" fill="#e8cc99" stroke="none" stroke-width="1"/>
+<polygon points="637,527 655,530 660,545 652,555 637,551" fill="#e0b57e" stroke="none" stroke-width="1"/>
+<polygon points="637,557 655,560 660,575 652,585 637,581" fill="#e8cc99" stroke="none" stroke-width="1"/>
+<polygon points="637,587 655,590 660,605 652,615 637,611" fill="#e0b57e" stroke="none" stroke-width="1"/>
+<polygon points="637,617 655,620 660,635 652,645 637,641" fill="#e8cc99" stroke="none" stroke-width="1"/>
+<polygon points="637,647 655,650 660,665 652,675 637,671" fill="#e0b57e" stroke="none" stroke-width="1"/>
+<polygon points="637,677 655,680 660,695 652,705 637,701" fill="#e8cc99" stroke="none" stroke-width="1"/>
+<polygon points="637,707 655,710 660,725 652,735 637,731" fill="#e0b57e" stroke="none" stroke-width="1"/>
+<rect x="46" y="740" width="644" height="20" fill="#e8cc99" stroke="#56443a" stroke-width="2"/>
+<rect x="85" y="734" width="570" height="6" fill="#513325" stroke="none" stroke-width="1"/>
+<path d="M77,745 L66,757" fill="none" stroke="#56443a" stroke-width="1"/>
+<path d="M175,745 L164,757" fill="none" stroke="#56443a" stroke-width="1"/>
+<path d="M273,745 L262,757" fill="none" stroke="#56443a" stroke-width="1"/>
+<path d="M371,745 L360,757" fill="none" stroke="#56443a" stroke-width="1"/>
+<path d="M469,745 L458,757" fill="none" stroke="#56443a" stroke-width="1"/>
+<path d="M567,745 L556,757" fill="none" stroke="#56443a" stroke-width="1"/>
+<path d="M665,745 L654,757" fill="none" stroke="#56443a" stroke-width="1"/>
+<rect x="193" y="276" width="26" height="154" fill="#56443a" stroke="none" stroke-width="1"/>
+<rect x="196" y="284" width="20" height="99" fill="#e8cc99" stroke="none" stroke-width="1"/>
+<rect x="425" y="276" width="26" height="154" fill="#56443a" stroke="none" stroke-width="1"/>
+<rect x="428" y="284" width="20" height="99" fill="#e8cc99" stroke="none" stroke-width="1"/>
+<rect x="315" y="91" width="15" height="366" fill="#56443a" stroke="none" stroke-width="1"/>
+<rect x="175" y="270" width="48" height="8" fill="#79472f" stroke="none" stroke-width="1"/>
+<rect x="164" y="284" width="56" height="7" fill="#79472f" stroke="none" stroke-width="1"/>
+<rect x="422" y="270" width="48" height="8" fill="#79472f" stroke="none" stroke-width="1"/>
+<rect x="411" y="284" width="56" height="7" fill="#79472f" stroke="none" stroke-width="1"/>
+<rect x="174" y="58" width="296" height="14" fill="#e8cc99" stroke="#56443a" stroke-width="2"/>
+<rect x="187" y="72" width="270" height="17" fill="#f8eacb" stroke="#56443a" stroke-width="2"/>
+<rect x="194" y="89" width="256" height="8" fill="#56443a" stroke="#56443a" stroke-width="2"/>
+<rect x="184" y="46" width="277" height="12" fill="#f8eacb" stroke="#56443a" stroke-width="2"/>
+<polygon points="196,75 201,80 196,85 191,80" fill="#79472f" stroke="none" stroke-width="1"/>
+<polygon points="214,75 219,80 214,85 209,80" fill="#79472f" stroke="none" stroke-width="1"/>
+<polygon points="232,75 237,80 232,85 227,80" fill="#79472f" stroke="none" stroke-width="1"/>
+<polygon points="250,75 255,80 250,85 245,80" fill="#79472f" stroke="none" stroke-width="1"/>
+<polygon points="268,75 273,80 268,85 263,80" fill="#79472f" stroke="none" stroke-width="1"/>
+<polygon points="286,75 291,80 286,85 281,80" fill="#79472f" stroke="none" stroke-width="1"/>
+<polygon points="304,75 309,80 304,85 299,80" fill="#79472f" stroke="none" stroke-width="1"/>
+<polygon points="322,75 327,80 322,85 317,80" fill="#79472f" stroke="none" stroke-width="1"/>
+<polygon points="340,75 345,80 340,85 335,80" fill="#79472f" stroke="none" stroke-width="1"/>
+<polygon points="358,75 363,80 358,85 353,80" fill="#79472f" stroke="none" stroke-width="1"/>
+<polygon points="376,75 381,80 376,85 371,80" fill="#79472f" stroke="none" stroke-width="1"/>
+<polygon points="394,75 399,80 394,85 389,80" fill="#79472f" stroke="none" stroke-width="1"/>
+<polygon points="412,75 417,80 412,85 407,80" fill="#79472f" stroke="none" stroke-width="1"/>
+<polygon points="430,75 435,80 430,85 425,80" fill="#79472f" stroke="none" stroke-width="1"/>
+<polygon points="448,75 453,80 448,85 443,80" fill="#79472f" stroke="none" stroke-width="1"/>
+<rect x="178" y="96" width="38" height="7" fill="#513325" stroke="none" stroke-width="1"/>
+<rect x="433" y="96" width="38" height="7" fill="#513325" stroke="none" stroke-width="1"/>
+<path d="M52 177 H175 Q264 177 264 255 V554 Q264 677 349 677 H385" fill="none" stroke="#007588" stroke-width="16"/>
+<g transform="translate(417 677) rotate(0)">
+<polygon points="-37.7,-20.8 0,0 -37.7,20.8 -31.2,0" fill="#007588" stroke="none" stroke-width="1"/>
+</g>
+<path d="M444 619 Q375 619 375 547 V253 Q375 177 464 177 H555" fill="none" stroke="#b44223" stroke-width="16"/>
+<g transform="translate(587 177) rotate(0)">
+<polygon points="-37.7,-20.8 0,0 -37.7,20.8 -31.2,0" fill="#b44223" stroke="none" stroke-width="1"/>
+</g>
+<text x="111" y="140" text-anchor="middle" font-size="27" fill="#007588" font-weight="bold">Wind</text>
+<text x="518" y="140" text-anchor="middle" font-size="27" fill="#b44223" font-weight="bold">Exhaust</text>
+<g transform="translate(264 463) rotate(90)">
+<polygon points="-31.9,-17.6 0,0 -31.9,17.6 -26.4,0" fill="#007588" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(375 430) rotate(-90)">
+<polygon points="-31.9,-17.6 0,0 -31.9,17.6 -26.4,0" fill="#b44223" stroke="none" stroke-width="1"/>
+</g>
+<text x="369" y="808" text-anchor="middle" font-size="23" fill="#273941" font-weight="normal">Section A–A′ through opposite shafts</text>
+<g transform="translate(891 339)">
+<rect x="-126" y="-126" width="252" height="252" fill="#fae1ca" stroke="none" stroke-width="1"/>
+<text x="-200" y="-27" text-anchor="middle" font-size="22" fill="#273941" font-weight="bold">A</text>
+<path d="M-200,-11 L-200,11" fill="none" stroke="#273941" stroke-width="2.4"/>
+<text x="200" y="-27" text-anchor="middle" font-size="22" fill="#273941" font-weight="bold">A′</text>
+<path d="M200,-11 L200,11" fill="none" stroke="#273941" stroke-width="2.4"/>
+<polygon points="-126,-126 0,0 -126,126" fill="#d4eeec" stroke="none" stroke-width="1"/>
+<path d="M-200 0 H200" fill="none" stroke="#273941" stroke-width="1.8" stroke-dasharray="12 6 2 6"/>
+<g transform="rotate(0)">
+<path d="M0,0 L126,126" fill="none" stroke="#56443a" stroke-width="13"/>
+<rect x="106" y="106" width="29" height="29" fill="#56443a" stroke="none" stroke-width="1"/>
+<path d="M63,0 L151,0" fill="none" stroke="#b44223" stroke-width="13"/>
+<g transform="translate(178 0) rotate(0)">
+<polygon points="-29.0,-16.0 0,0 -29.0,16.0 -24.0,0" fill="#b44223" stroke="none" stroke-width="1"/>
+</g>
+</g>
+<g transform="rotate(90)">
+<path d="M0,0 L126,126" fill="none" stroke="#56443a" stroke-width="13"/>
+<rect x="106" y="106" width="29" height="29" fill="#56443a" stroke="none" stroke-width="1"/>
+<path d="M63,0 L151,0" fill="none" stroke="#b44223" stroke-width="13"/>
+<g transform="translate(178 0) rotate(0)">
+<polygon points="-29.0,-16.0 0,0 -29.0,16.0 -24.0,0" fill="#b44223" stroke="none" stroke-width="1"/>
+</g>
+</g>
+<g transform="rotate(180)">
+<path d="M0,0 L126,126" fill="none" stroke="#56443a" stroke-width="13"/>
+<rect x="106" y="106" width="29" height="29" fill="#56443a" stroke="none" stroke-width="1"/>
+<path d="M177,0 L87,0" fill="none" stroke="#007588" stroke-width="13"/>
+<g transform="translate(60 0) rotate(180)">
+<polygon points="-29.0,-16.0 0,0 -29.0,16.0 -24.0,0" fill="#007588" stroke="none" stroke-width="1"/>
+</g>
+</g>
+<g transform="rotate(270)">
+<path d="M0,0 L126,126" fill="none" stroke="#56443a" stroke-width="13"/>
+<rect x="106" y="106" width="29" height="29" fill="#56443a" stroke="none" stroke-width="1"/>
+<path d="M63,0 L151,0" fill="none" stroke="#b44223" stroke-width="13"/>
+<g transform="translate(178 0) rotate(0)">
+<polygon points="-29.0,-16.0 0,0 -29.0,16.0 -24.0,0" fill="#b44223" stroke="none" stroke-width="1"/>
+</g>
+</g>
+</g>
+<text x="891" y="87" text-anchor="middle" font-size="29" fill="#273941" font-weight="bold">Four-sided barjeel</text>
+<text x="891" y="570" text-anchor="middle" font-size="22" fill="#273941" font-weight="normal">Plan at the openings</text>
+<text x="891" y="653" text-anchor="middle" font-size="20" fill="#273941" font-weight="normal">Wind perpendicular to one face</text>
+<text x="891" y="700" text-anchor="middle" font-size="26" fill="#007588" font-weight="bold">One inlet</text>
+<text x="891" y="738" text-anchor="middle" font-size="26" fill="#b44223" font-weight="bold">Three outlets</text>
+</g>
+</svg>

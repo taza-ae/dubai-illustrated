@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="714" viewBox="0 0 1320 714">
+<title>Shadows at solar noon in Dubai</title><desc>At local solar noon in Dubai, the tip of a 10 m upright pole casts a shadow about 0.31 m from its base at the June solstice, 4.71 m at either equinox and 11.36 m at the December solstice. All three profiles use the same scale and show the direction of the central solar ray.</desc>
+<g font-family="Liberation Sans, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0.00" y="0.00" width="1320.00" height="714.00" fill="#ffffff"/>
+<text x="42.00" y="56.00" font-size="39" text-anchor="start" font-weight="700" fill="#132f45">Shadows at solar noon in Dubai</text>
+<text x="43.00" y="92.00" font-size="22" text-anchor="start" font-weight="400" fill="#456174">25.2° N   ·   A 10 m pole on level ground   ·   Shadows point north (right)</text>
+<text x="231.00" y="160.00" font-size="32" text-anchor="middle" font-weight="700" fill="#b64024">June solstice</text>
+<text x="231.00" y="203.00" font-size="26" text-anchor="middle" font-weight="400" fill="#456174">Sun altitude  88.2°</text>
+<path d="M149.00,333.00 149.00,538.00 155.30,538.00 Z" stroke="none" stroke-width="0" fill="#fce2d6"/>
+<path d="M146.35,222.90 146.35,216.90" stroke="#f5a11e" stroke-width="3.5" fill="none"/>
+<path d="M163.32,229.93 167.57,225.69" stroke="#f5a11e" stroke-width="3.5" fill="none"/>
+<path d="M170.35,246.90 176.35,246.90" stroke="#f5a11e" stroke-width="3.5" fill="none"/>
+<path d="M163.32,263.87 167.57,268.11" stroke="#f5a11e" stroke-width="3.5" fill="none"/>
+<path d="M146.35,270.90 146.35,276.90" stroke="#f5a11e" stroke-width="3.5" fill="none"/>
+<path d="M129.38,263.87 125.14,268.11" stroke="#f5a11e" stroke-width="3.5" fill="none"/>
+<path d="M122.35,246.90 116.35,246.90" stroke="#f5a11e" stroke-width="3.5" fill="none"/>
+<path d="M129.38,229.93 125.14,225.69" stroke="#f5a11e" stroke-width="3.5" fill="none"/>
+<path d="M146.35,246.90 155.30,538.00" stroke="#d27b0a" stroke-width="4.5" fill="none"/>
+<circle cx="146.35" cy="246.90" r="18.00" fill="#f5a11e" stroke="none" stroke-width="1"/>
+<path d="M149.00,333.00 149.00,538.00" stroke="#132f45" stroke-width="7" fill="none"/>
+<path d="M129.00,538.00 129.00,333.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<path d="M122.00,333.00 136.00,333.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<path d="M122.00,538.00 136.00,538.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<text x="116.00" y="442.50" font-size="25" text-anchor="end" font-weight="700" fill="#132f45">10 m</text>
+<path d="M38.00,538.00 424.00,538.00" stroke="#456174" stroke-width="2" fill="none"/>
+<rect x="149.00" y="538.00" width="6.30" height="12.00" fill="#b64024"/>
+<path d="M149.00,553.00 149.00,566.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<text x="149.00" y="590.00" font-size="19" text-anchor="middle" font-weight="400" fill="#456174">0</text>
+<path d="M169.50,553.00 169.50,559.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<path d="M190.00,553.00 190.00,559.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<path d="M210.50,553.00 210.50,559.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<path d="M231.00,553.00 231.00,559.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<path d="M251.50,553.00 251.50,566.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<text x="251.50" y="590.00" font-size="19" text-anchor="middle" font-weight="400" fill="#456174">5</text>
+<path d="M272.00,553.00 272.00,559.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<path d="M292.50,553.00 292.50,559.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<path d="M313.00,553.00 313.00,559.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<path d="M333.50,553.00 333.50,559.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<path d="M354.00,553.00 354.00,566.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<text x="354.00" y="590.00" font-size="19" text-anchor="middle" font-weight="400" fill="#456174">10 m</text>
+<path d="M374.50,553.00 374.50,559.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<path d="M395.00,553.00 395.00,559.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<text x="231.00" y="650.00" font-size="48" text-anchor="middle" font-weight="700" fill="#b64024">0.31 m</text>
+<text x="231.00" y="688.00" font-size="24" text-anchor="middle" font-weight="400" fill="#456174">Shadow length</text>
+<path d="M444.00,135.00 444.00,663.00" stroke="#bfd0d7" stroke-width="1.5" fill="none"/>
+<text x="658.00" y="160.00" font-size="32" text-anchor="middle" font-weight="700" fill="#007970">Equinox</text>
+<text x="658.00" y="203.00" font-size="26" text-anchor="middle" font-weight="400" fill="#456174">Sun altitude  64.8°</text>
+<path d="M576.00,333.00 576.00,538.00 672.47,538.00 Z" stroke="none" stroke-width="0" fill="#daefeb"/>
+<path d="M535.48,222.90 535.48,216.90" stroke="#f5a11e" stroke-width="3.5" fill="none"/>
+<path d="M552.45,229.93 556.70,225.69" stroke="#f5a11e" stroke-width="3.5" fill="none"/>
+<path d="M559.48,246.90 565.48,246.90" stroke="#f5a11e" stroke-width="3.5" fill="none"/>
+<path d="M552.45,263.87 556.70,268.11" stroke="#f5a11e" stroke-width="3.5" fill="none"/>
+<path d="M535.48,270.90 535.48,276.90" stroke="#f5a11e" stroke-width="3.5" fill="none"/>
+<path d="M518.51,263.87 514.27,268.11" stroke="#f5a11e" stroke-width="3.5" fill="none"/>
+<path d="M511.48,246.90 505.48,246.90" stroke="#f5a11e" stroke-width="3.5" fill="none"/>
+<path d="M518.51,229.93 514.27,225.69" stroke="#f5a11e" stroke-width="3.5" fill="none"/>
+<path d="M535.48,246.90 672.47,538.00" stroke="#d27b0a" stroke-width="4.5" fill="none"/>
+<circle cx="535.48" cy="246.90" r="18.00" fill="#f5a11e" stroke="none" stroke-width="1"/>
+<path d="M576.00,333.00 576.00,538.00" stroke="#132f45" stroke-width="7" fill="none"/>
+<path d="M556.00,538.00 556.00,333.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<path d="M549.00,333.00 563.00,333.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<path d="M549.00,538.00 563.00,538.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<text x="543.00" y="442.50" font-size="25" text-anchor="end" font-weight="700" fill="#132f45">10 m</text>
+<path d="M465.00,538.00 851.00,538.00" stroke="#456174" stroke-width="2" fill="none"/>
+<rect x="576.00" y="538.00" width="96.47" height="12.00" fill="#007970"/>
+<path d="M576.00,553.00 576.00,566.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<text x="576.00" y="590.00" font-size="19" text-anchor="middle" font-weight="400" fill="#456174">0</text>
+<path d="M596.50,553.00 596.50,559.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<path d="M617.00,553.00 617.00,559.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<path d="M637.50,553.00 637.50,559.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<path d="M658.00,553.00 658.00,559.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<path d="M678.50,553.00 678.50,566.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<text x="678.50" y="590.00" font-size="19" text-anchor="middle" font-weight="400" fill="#456174">5</text>
+<path d="M699.00,553.00 699.00,559.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<path d="M719.50,553.00 719.50,559.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<path d="M740.00,553.00 740.00,559.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<path d="M760.50,553.00 760.50,559.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<path d="M781.00,553.00 781.00,566.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<text x="781.00" y="590.00" font-size="19" text-anchor="middle" font-weight="400" fill="#456174">10 m</text>
+<path d="M801.50,553.00 801.50,559.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<path d="M822.00,553.00 822.00,559.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<text x="658.00" y="650.00" font-size="48" text-anchor="middle" font-weight="700" fill="#007970">4.71 m</text>
+<text x="658.00" y="688.00" font-size="24" text-anchor="middle" font-weight="400" fill="#456174">Shadow length</text>
+<path d="M871.00,135.00 871.00,663.00" stroke="#bfd0d7" stroke-width="1.5" fill="none"/>
+<text x="1085.00" y="160.00" font-size="32" text-anchor="middle" font-weight="700" fill="#265497">December solstice</text>
+<text x="1085.00" y="203.00" font-size="26" text-anchor="middle" font-weight="400" fill="#456174">Sun altitude  41.4°</text>
+<path d="M1003.00,333.00 1003.00,538.00 1235.85,538.00 Z" stroke="none" stroke-width="0" fill="#dbe9fa"/>
+<path d="M905.20,222.90 905.20,216.90" stroke="#f5a11e" stroke-width="3.5" fill="none"/>
+<path d="M922.17,229.93 926.41,225.69" stroke="#f5a11e" stroke-width="3.5" fill="none"/>
+<path d="M929.20,246.90 935.20,246.90" stroke="#f5a11e" stroke-width="3.5" fill="none"/>
+<path d="M922.17,263.87 926.41,268.11" stroke="#f5a11e" stroke-width="3.5" fill="none"/>
+<path d="M905.20,270.90 905.20,276.90" stroke="#f5a11e" stroke-width="3.5" fill="none"/>
+<path d="M888.23,263.87 883.99,268.11" stroke="#f5a11e" stroke-width="3.5" fill="none"/>
+<path d="M881.20,246.90 875.20,246.90" stroke="#f5a11e" stroke-width="3.5" fill="none"/>
+<path d="M888.23,229.93 883.99,225.69" stroke="#f5a11e" stroke-width="3.5" fill="none"/>
+<path d="M905.20,246.90 1235.85,538.00" stroke="#d27b0a" stroke-width="4.5" fill="none"/>
+<circle cx="905.20" cy="246.90" r="18.00" fill="#f5a11e" stroke="none" stroke-width="1"/>
+<path d="M1003.00,333.00 1003.00,538.00" stroke="#132f45" stroke-width="7" fill="none"/>
+<path d="M983.00,538.00 983.00,333.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<path d="M976.00,333.00 990.00,333.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<path d="M976.00,538.00 990.00,538.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<text x="970.00" y="442.50" font-size="25" text-anchor="end" font-weight="700" fill="#132f45">10 m</text>
+<path d="M892.00,538.00 1278.00,538.00" stroke="#456174" stroke-width="2" fill="none"/>
+<rect x="1003.00" y="538.00" width="232.85" height="12.00" fill="#265497"/>
+<path d="M1003.00,553.00 1003.00,566.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<text x="1003.00" y="590.00" font-size="19" text-anchor="middle" font-weight="400" fill="#456174">0</text>
+<path d="M1023.50,553.00 1023.50,559.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<path d="M1044.00,553.00 1044.00,559.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<path d="M1064.50,553.00 1064.50,559.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<path d="M1085.00,553.00 1085.00,559.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<path d="M1105.50,553.00 1105.50,566.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<text x="1105.50" y="590.00" font-size="19" text-anchor="middle" font-weight="400" fill="#456174">5</text>
+<path d="M1126.00,553.00 1126.00,559.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<path d="M1146.50,553.00 1146.50,559.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<path d="M1167.00,553.00 1167.00,559.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<path d="M1187.50,553.00 1187.50,559.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<path d="M1208.00,553.00 1208.00,566.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<text x="1208.00" y="590.00" font-size="19" text-anchor="middle" font-weight="400" fill="#456174">10 m</text>
+<path d="M1228.50,553.00 1228.50,559.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<path d="M1249.00,553.00 1249.00,559.00" stroke="#456174" stroke-width="1.5" fill="none"/>
+<text x="1085.00" y="650.00" font-size="48" text-anchor="middle" font-weight="700" fill="#265497">11.36 m</text>
+<text x="1085.00" y="688.00" font-size="24" text-anchor="middle" font-weight="400" fill="#456174">Shadow length</text>
+</g></svg>

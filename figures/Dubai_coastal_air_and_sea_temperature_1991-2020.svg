@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="920" viewBox="0 0 1400 920" font-family="DejaVu Sans, Arial, sans-serif">
+<title>Dubai  /  Air and sea temperatures</title><desc>Estimated monthly air and sea surface temperatures near Dubai, 1991–2020. Air temperatures are hourly values at 2 m in a mixed land–sea grid cell. The offshore sea surface estimates use three samples per month (5th, 15th and 25th at 12:00 UTC), giving 90 samples for each calendar month. Monthly means are averaged with equal weight per year.</desc>
+<rect x="0.00" y="0.00" width="1400.00" height="920.00" fill="#ffffff"/>
+<text x="54.00" y="68.00" fill="#142e41" font-size="46" font-weight="700" text-anchor="start">Dubai  /  Air and sea temperatures</text>
+<text x="56.00" y="117.00" fill="#405e70" font-size="28" font-weight="400" text-anchor="start">Monthly averages in °C, 1991–2020</text>
+<path d="M108.00 173.00L182.00 173.00" stroke="#b9401b" stroke-width="7"/>
+<circle cx="145.00" cy="173.00" r="11" fill="#b9401b"/>
+<text x="203.00" y="184.00" fill="#b9401b" font-size="30" font-weight="700" text-anchor="start">Coastal air at 2 m</text>
+<path d="M666.00 173.00L740.00 173.00" stroke="#006782" stroke-width="7"/>
+<rect x="693.00" y="163.00" width="20.00" height="20.00" fill="#006782"/>
+<text x="761.00" y="184.00" fill="#006782" font-size="30" font-weight="700" text-anchor="start">Sea surface off Jumeirah</text>
+<path d="M106.00 728.00L1340.00 728.00" stroke="#d4e1e4" stroke-width="2"/>
+<text x="86.00" y="736.00" fill="#405e70" font-size="24" font-weight="400" text-anchor="end">16</text>
+<path d="M106.00 645.00L1340.00 645.00" stroke="#d4e1e4" stroke-width="2"/>
+<text x="86.00" y="653.00" fill="#405e70" font-size="24" font-weight="400" text-anchor="end">20</text>
+<path d="M106.00 562.00L1340.00 562.00" stroke="#d4e1e4" stroke-width="2"/>
+<text x="86.00" y="570.00" fill="#405e70" font-size="24" font-weight="400" text-anchor="end">24</text>
+<path d="M106.00 479.00L1340.00 479.00" stroke="#d4e1e4" stroke-width="2"/>
+<text x="86.00" y="487.00" fill="#405e70" font-size="24" font-weight="400" text-anchor="end">28</text>
+<path d="M106.00 396.00L1340.00 396.00" stroke="#d4e1e4" stroke-width="2"/>
+<text x="86.00" y="404.00" fill="#405e70" font-size="24" font-weight="400" text-anchor="end">32</text>
+<path d="M106.00 313.00L1340.00 313.00" stroke="#d4e1e4" stroke-width="2"/>
+<text x="86.00" y="321.00" fill="#405e70" font-size="24" font-weight="400" text-anchor="end">36</text>
+<path d="M106.00 230.00L1340.00 230.00" stroke="#d4e1e4" stroke-width="2"/>
+<text x="86.00" y="238.00" fill="#405e70" font-size="24" font-weight="400" text-anchor="end">40</text>
+<text x="154.00" y="788.00" fill="#142e41" font-size="29" font-weight="700" text-anchor="middle">Jan</text>
+<text x="257.00" y="788.00" fill="#142e41" font-size="29" font-weight="700" text-anchor="middle">Feb</text>
+<text x="360.00" y="788.00" fill="#142e41" font-size="29" font-weight="700" text-anchor="middle">Mar</text>
+<text x="463.00" y="788.00" fill="#142e41" font-size="29" font-weight="700" text-anchor="middle">Apr</text>
+<text x="566.00" y="788.00" fill="#142e41" font-size="29" font-weight="700" text-anchor="middle">May</text>
+<text x="669.00" y="788.00" fill="#142e41" font-size="29" font-weight="700" text-anchor="middle">Jun</text>
+<text x="772.00" y="788.00" fill="#142e41" font-size="29" font-weight="700" text-anchor="middle">Jul</text>
+<text x="875.00" y="788.00" fill="#142e41" font-size="29" font-weight="700" text-anchor="middle">Aug</text>
+<text x="978.00" y="788.00" fill="#142e41" font-size="29" font-weight="700" text-anchor="middle">Sep</text>
+<text x="1081.00" y="788.00" fill="#142e41" font-size="29" font-weight="700" text-anchor="middle">Oct</text>
+<text x="1184.00" y="788.00" fill="#142e41" font-size="29" font-weight="700" text-anchor="middle">Nov</text>
+<text x="1287.00" y="788.00" fill="#142e41" font-size="29" font-weight="700" text-anchor="middle">Dec</text>
+<rect x="117.00" y="678.22" width="74.00" height="31.00" fill="#ffffff"/>
+<text x="154.00" y="703.22" fill="#b9401b" font-size="29" font-weight="700" text-anchor="middle">19.9</text>
+<rect x="220.00" y="660.36" width="74.00" height="31.00" fill="#ffffff"/>
+<text x="257.00" y="685.36" fill="#b9401b" font-size="29" font-weight="700" text-anchor="middle">20.8</text>
+<rect x="529.00" y="363.39" width="74.00" height="31.00" fill="#ffffff"/>
+<text x="566.00" y="388.39" fill="#b9401b" font-size="29" font-weight="700" text-anchor="middle">30.8</text>
+<rect x="838.00" y="275.80" width="74.00" height="31.00" fill="#ffffff"/>
+<text x="875.00" y="300.80" fill="#b9401b" font-size="29" font-weight="700" text-anchor="middle">35.0</text>
+<rect x="1147.00" y="554.56" width="74.00" height="31.00" fill="#ffffff"/>
+<text x="1184.00" y="579.56" fill="#b9401b" font-size="29" font-weight="700" text-anchor="middle">25.9</text>
+<rect x="1250.00" y="635.18" width="74.00" height="31.00" fill="#ffffff"/>
+<text x="1287.00" y="660.18" fill="#b9401b" font-size="29" font-weight="700" text-anchor="middle">22.0</text>
+<rect x="117.00" y="536.34" width="74.00" height="31.00" fill="#ffffff"/>
+<text x="154.00" y="561.34" fill="#006782" font-size="29" font-weight="700" text-anchor="middle">22.4</text>
+<rect x="220.00" y="552.50" width="74.00" height="31.00" fill="#ffffff"/>
+<text x="257.00" y="577.50" fill="#006782" font-size="29" font-weight="700" text-anchor="middle">21.7</text>
+<rect x="529.00" y="499.32" width="74.00" height="31.00" fill="#ffffff"/>
+<text x="566.00" y="524.32" fill="#006782" font-size="29" font-weight="700" text-anchor="middle">28.5</text>
+<rect x="838.00" y="392.72" width="74.00" height="31.00" fill="#ffffff"/>
+<text x="875.00" y="417.72" fill="#006782" font-size="29" font-weight="700" text-anchor="middle">33.7</text>
+<rect x="1147.00" y="412.83" width="74.00" height="31.00" fill="#ffffff"/>
+<text x="1184.00" y="437.83" fill="#006782" font-size="29" font-weight="700" text-anchor="middle">28.4</text>
+<rect x="1250.00" y="482.83" width="74.00" height="31.00" fill="#ffffff"/>
+<text x="1287.00" y="507.83" fill="#006782" font-size="29" font-weight="700" text-anchor="middle">25.0</text>
+<path d="M154.00,647.22 257.00,629.36 360.00,582.81 463.00,503.68 566.00,421.39 669.00,373.63 772.00,338.47 875.00,333.80 978.00,375.95 1081.00,438.52 1184.00,523.56 1287.00,604.18" fill="none" stroke="#b9401b" stroke-width="7" stroke-linejoin="round"/>
+<circle cx="154.00" cy="647.22" r="11" fill="#b9401b"/>
+<circle cx="257.00" cy="629.36" r="11" fill="#b9401b"/>
+<circle cx="360.00" cy="582.81" r="11" fill="#b9401b"/>
+<circle cx="463.00" cy="503.68" r="11" fill="#b9401b"/>
+<circle cx="566.00" cy="421.39" r="11" fill="#b9401b"/>
+<circle cx="669.00" cy="373.63" r="11" fill="#b9401b"/>
+<circle cx="772.00" cy="338.47" r="11" fill="#b9401b"/>
+<circle cx="875.00" cy="333.80" r="11" fill="#b9401b"/>
+<circle cx="978.00" cy="375.95" r="11" fill="#b9401b"/>
+<circle cx="1081.00" cy="438.52" r="11" fill="#b9401b"/>
+<circle cx="1184.00" cy="523.56" r="11" fill="#b9401b"/>
+<circle cx="1287.00" cy="604.18" r="11" fill="#b9401b"/>
+<path d="M154.00,594.34 257.00,610.50 360.00,590.72 463.00,536.96 566.00,468.32 669.00,406.80 772.00,375.72 875.00,361.72 978.00,373.80 1081.00,406.51 1184.00,470.83 1287.00,540.83" fill="none" stroke="#006782" stroke-width="7" stroke-linejoin="round"/>
+<rect x="144.00" y="584.34" width="20.00" height="20.00" fill="#006782"/>
+<rect x="247.00" y="600.50" width="20.00" height="20.00" fill="#006782"/>
+<rect x="350.00" y="580.72" width="20.00" height="20.00" fill="#006782"/>
+<rect x="453.00" y="526.96" width="20.00" height="20.00" fill="#006782"/>
+<rect x="556.00" y="458.32" width="20.00" height="20.00" fill="#006782"/>
+<rect x="659.00" y="396.80" width="20.00" height="20.00" fill="#006782"/>
+<rect x="762.00" y="365.72" width="20.00" height="20.00" fill="#006782"/>
+<rect x="865.00" y="351.72" width="20.00" height="20.00" fill="#006782"/>
+<rect x="968.00" y="363.80" width="20.00" height="20.00" fill="#006782"/>
+<rect x="1071.00" y="396.51" width="20.00" height="20.00" fill="#006782"/>
+<rect x="1174.00" y="460.83" width="20.00" height="20.00" fill="#006782"/>
+<rect x="1277.00" y="530.83" width="20.00" height="20.00" fill="#006782"/>
+<text x="55.00" y="830.00" fill="#405e70" font-size="23" font-weight="400" text-anchor="start">ERA5 reanalysis   •   Air sampled hourly   •   Sea sampled on the 5th, 15th and 25th at 12:00 UTC</text>
+<path d="M55.00 840.00L1345.00 840.00" stroke="#d4e1e4" stroke-width="2"/>
+<text x="55.00" y="885.00" fill="#405e70" font-size="22" font-weight="400" text-anchor="start">Coastal air 25.25° N, 55.25° E   •   Sea surface 25.25° N, 55.00° E</text>
+</svg>
