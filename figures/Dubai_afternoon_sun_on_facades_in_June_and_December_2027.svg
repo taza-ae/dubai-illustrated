@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" font-family="Liberation Sans, Arial, sans-serif">
+<title>Summer and winter sun on Dubai façades</title><desc>Each point gives the mean possible hours of direct sunlight after 15:00 on an unobstructed vertical wall. The outward normal sets its compass direction. Lines connect 16 sampled orientations.</desc>
+<rect x="0.00" y="0.00" width="1600.00" height="1000.00" fill="#ffffff"/>
+<text x="60.00" y="82.00" fill="#102e42" text-anchor="start" font-weight="700" font-size="52">Summer and winter sun on Dubai façades</text>
+<text x="62.00" y="137.00" fill="#496573" text-anchor="start" font-weight="400" font-size="29">Potential direct sunlight after 15:00 local time     /     Hours per day by wall orientation</text>
+<polyline points="60.00,172.00 1540.00,172.00" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="425.00" y="238.00" fill="#b43e23" text-anchor="middle" font-weight="700" font-size="35">June</text>
+<polyline points="425.00,569.00 425.00,322.00" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="425.00" y="297.00" fill="#102e42" text-anchor="middle" font-weight="700" font-size="26">N</text>
+<polyline points="425.00,569.00 599.66,394.34" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="623.70" y="379.30" fill="#102e42" text-anchor="middle" font-weight="700" font-size="26">NE</text>
+<polyline points="425.00,569.00 672.00,569.00" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="706.00" y="578.00" fill="#102e42" text-anchor="middle" font-weight="700" font-size="26">E</text>
+<polyline points="425.00,569.00 599.66,743.66" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="623.70" y="776.70" fill="#102e42" text-anchor="middle" font-weight="700" font-size="26">SE</text>
+<polyline points="425.00,569.00 425.00,816.00" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="425.00" y="859.00" fill="#102e42" text-anchor="middle" font-weight="700" font-size="26">S</text>
+<polyline points="425.00,569.00 250.34,743.66" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="226.30" y="776.70" fill="#102e42" text-anchor="middle" font-weight="700" font-size="26">SW</text>
+<polyline points="425.00,569.00 178.00,569.00" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="144.00" y="578.00" fill="#102e42" text-anchor="middle" font-weight="700" font-size="26">W</text>
+<polyline points="425.00,569.00 250.34,394.34" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="226.30" y="379.30" fill="#102e42" text-anchor="middle" font-weight="700" font-size="26">NW</text>
+<circle cx="425.00" cy="569.00" r="49.4" fill="none" stroke="#d6e2e6" stroke-width="2"/>
+<circle cx="425.00" cy="569.00" r="98.8" fill="none" stroke="#d6e2e6" stroke-width="2"/>
+<circle cx="425.00" cy="569.00" r="148.2" fill="none" stroke="#d6e2e6" stroke-width="2"/>
+<circle cx="425.00" cy="569.00" r="197.6" fill="none" stroke="#d6e2e6" stroke-width="2"/>
+<circle cx="425.00" cy="569.00" r="247.0" fill="none" stroke="#d6e2e6" stroke-width="2"/>
+<circle cx="425.00" cy="569.00" r="6" fill="#102e42" stroke="none" stroke-width="0"/>
+<polyline points="425.00,364.48 435.78,542.99 425.00,569.00 425.00,569.00 425.00,569.00 425.00,569.00 425.00,569.00 425.00,569.00 425.00,569.00 357.32,732.39 280.39,713.61 236.05,647.26 220.48,569.00 236.05,490.74 280.39,424.39 346.74,380.05 425.00,364.48" fill="none" stroke="#b43e23" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="425.00" cy="364.48" r="7" fill="#b43e23" stroke="#ffffff" stroke-width="2"/>
+<circle cx="435.78" cy="542.99" r="7" fill="#b43e23" stroke="#ffffff" stroke-width="2"/>
+<circle cx="425.00" cy="569.00" r="7" fill="#b43e23" stroke="#ffffff" stroke-width="2"/>
+<circle cx="425.00" cy="569.00" r="7" fill="#b43e23" stroke="#ffffff" stroke-width="2"/>
+<circle cx="425.00" cy="569.00" r="7" fill="#b43e23" stroke="#ffffff" stroke-width="2"/>
+<circle cx="425.00" cy="569.00" r="7" fill="#b43e23" stroke="#ffffff" stroke-width="2"/>
+<circle cx="425.00" cy="569.00" r="7" fill="#b43e23" stroke="#ffffff" stroke-width="2"/>
+<circle cx="425.00" cy="569.00" r="7" fill="#b43e23" stroke="#ffffff" stroke-width="2"/>
+<circle cx="425.00" cy="569.00" r="7" fill="#b43e23" stroke="#ffffff" stroke-width="2"/>
+<circle cx="357.32" cy="732.39" r="7" fill="#b43e23" stroke="#ffffff" stroke-width="2"/>
+<circle cx="280.39" cy="713.61" r="7" fill="#b43e23" stroke="#ffffff" stroke-width="2"/>
+<circle cx="236.05" cy="647.26" r="7" fill="#b43e23" stroke="#ffffff" stroke-width="2"/>
+<circle cx="220.48" cy="569.00" r="7" fill="#b43e23" stroke="#ffffff" stroke-width="2"/>
+<circle cx="236.05" cy="490.74" r="7" fill="#b43e23" stroke="#ffffff" stroke-width="2"/>
+<circle cx="280.39" cy="424.39" r="7" fill="#b43e23" stroke="#ffffff" stroke-width="2"/>
+<circle cx="346.74" cy="380.05" r="7" fill="#b43e23" stroke="#ffffff" stroke-width="2"/>
+<circle cx="425.00" cy="569.00" r="49.4" fill="none" stroke="#d6e2e6" stroke-width="1"/>
+<text x="474.40" y="561.00" fill="#496573" text-anchor="middle" font-weight="400" font-size="19">1</text>
+<circle cx="425.00" cy="569.00" r="98.8" fill="none" stroke="#d6e2e6" stroke-width="1"/>
+<text x="523.80" y="561.00" fill="#496573" text-anchor="middle" font-weight="400" font-size="19">2</text>
+<circle cx="425.00" cy="569.00" r="148.2" fill="none" stroke="#d6e2e6" stroke-width="1"/>
+<text x="573.20" y="561.00" fill="#496573" text-anchor="middle" font-weight="400" font-size="19">3</text>
+<circle cx="425.00" cy="569.00" r="197.6" fill="none" stroke="#d6e2e6" stroke-width="1"/>
+<text x="622.60" y="561.00" fill="#496573" text-anchor="middle" font-weight="400" font-size="19">4</text>
+<text x="1165.00" y="238.00" fill="#194f83" text-anchor="middle" font-weight="700" font-size="35">December</text>
+<polyline points="1165.00,569.00 1165.00,322.00" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1165.00" y="297.00" fill="#102e42" text-anchor="middle" font-weight="700" font-size="26">N</text>
+<polyline points="1165.00,569.00 1339.66,394.34" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1363.70" y="379.30" fill="#102e42" text-anchor="middle" font-weight="700" font-size="26">NE</text>
+<polyline points="1165.00,569.00 1412.00,569.00" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1446.00" y="578.00" fill="#102e42" text-anchor="middle" font-weight="700" font-size="26">E</text>
+<polyline points="1165.00,569.00 1339.66,743.66" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1363.70" y="776.70" fill="#102e42" text-anchor="middle" font-weight="700" font-size="26">SE</text>
+<polyline points="1165.00,569.00 1165.00,816.00" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1165.00" y="859.00" fill="#102e42" text-anchor="middle" font-weight="700" font-size="26">S</text>
+<polyline points="1165.00,569.00 990.34,743.66" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="966.30" y="776.70" fill="#102e42" text-anchor="middle" font-weight="700" font-size="26">SW</text>
+<polyline points="1165.00,569.00 918.00,569.00" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="884.00" y="578.00" fill="#102e42" text-anchor="middle" font-weight="700" font-size="26">W</text>
+<polyline points="1165.00,569.00 990.34,394.34" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="966.30" y="379.30" fill="#102e42" text-anchor="middle" font-weight="700" font-size="26">NW</text>
+<circle cx="1165.00" cy="569.00" r="49.4" fill="none" stroke="#d6e2e6" stroke-width="2"/>
+<circle cx="1165.00" cy="569.00" r="98.8" fill="none" stroke="#d6e2e6" stroke-width="2"/>
+<circle cx="1165.00" cy="569.00" r="148.2" fill="none" stroke="#d6e2e6" stroke-width="2"/>
+<circle cx="1165.00" cy="569.00" r="197.6" fill="none" stroke="#d6e2e6" stroke-width="2"/>
+<circle cx="1165.00" cy="569.00" r="247.0" fill="none" stroke="#d6e2e6" stroke-width="2"/>
+<circle cx="1165.00" cy="569.00" r="6" fill="#102e42" stroke="none" stroke-width="0"/>
+<polyline points="1165.00,569.00 1165.00,569.00 1165.00,569.00 1165.00,569.00 1165.00,569.00 1165.00,569.00 1170.59,574.59 1212.64,684.01 1165.00,693.49 1117.36,684.01 1076.97,657.03 1049.99,616.64 1040.51,569.00 1049.99,521.36 1082.56,486.56 1165.00,569.00 1165.00,569.00" fill="none" stroke="#194f83" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1165.00" cy="569.00" r="7" fill="#194f83" stroke="#ffffff" stroke-width="2"/>
+<circle cx="1165.00" cy="569.00" r="7" fill="#194f83" stroke="#ffffff" stroke-width="2"/>
+<circle cx="1165.00" cy="569.00" r="7" fill="#194f83" stroke="#ffffff" stroke-width="2"/>
+<circle cx="1165.00" cy="569.00" r="7" fill="#194f83" stroke="#ffffff" stroke-width="2"/>
+<circle cx="1165.00" cy="569.00" r="7" fill="#194f83" stroke="#ffffff" stroke-width="2"/>
+<circle cx="1165.00" cy="569.00" r="7" fill="#194f83" stroke="#ffffff" stroke-width="2"/>
+<circle cx="1170.59" cy="574.59" r="7" fill="#194f83" stroke="#ffffff" stroke-width="2"/>
+<circle cx="1212.64" cy="684.01" r="7" fill="#194f83" stroke="#ffffff" stroke-width="2"/>
+<circle cx="1165.00" cy="693.49" r="7" fill="#194f83" stroke="#ffffff" stroke-width="2"/>
+<circle cx="1117.36" cy="684.01" r="7" fill="#194f83" stroke="#ffffff" stroke-width="2"/>
+<circle cx="1076.97" cy="657.03" r="7" fill="#194f83" stroke="#ffffff" stroke-width="2"/>
+<circle cx="1049.99" cy="616.64" r="7" fill="#194f83" stroke="#ffffff" stroke-width="2"/>
+<circle cx="1040.51" cy="569.00" r="7" fill="#194f83" stroke="#ffffff" stroke-width="2"/>
+<circle cx="1049.99" cy="521.36" r="7" fill="#194f83" stroke="#ffffff" stroke-width="2"/>
+<circle cx="1082.56" cy="486.56" r="7" fill="#194f83" stroke="#ffffff" stroke-width="2"/>
+<circle cx="1165.00" cy="569.00" r="7" fill="#194f83" stroke="#ffffff" stroke-width="2"/>
+<circle cx="1165.00" cy="569.00" r="49.4" fill="none" stroke="#d6e2e6" stroke-width="1"/>
+<text x="1214.40" y="561.00" fill="#496573" text-anchor="middle" font-weight="400" font-size="19">1</text>
+<circle cx="1165.00" cy="569.00" r="98.8" fill="none" stroke="#d6e2e6" stroke-width="1"/>
+<text x="1263.80" y="561.00" fill="#496573" text-anchor="middle" font-weight="400" font-size="19">2</text>
+<circle cx="1165.00" cy="569.00" r="148.2" fill="none" stroke="#d6e2e6" stroke-width="1"/>
+<text x="1313.20" y="561.00" fill="#496573" text-anchor="middle" font-weight="400" font-size="19">3</text>
+<circle cx="1165.00" cy="569.00" r="197.6" fill="none" stroke="#d6e2e6" stroke-width="1"/>
+<text x="1362.60" y="561.00" fill="#496573" text-anchor="middle" font-weight="400" font-size="19">4</text>
+<text x="60.00" y="891.00" fill="#496573" text-anchor="start" font-weight="400" font-size="24">Hours from centre to edge</text>
+<text x="1538.00" y="891.00" fill="#102e42" text-anchor="end" font-weight="700" font-size="26">0 to 5 h</text>
+<polyline points="60.00,922.00 1540.00,922.00" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="61.00" y="969.00" fill="#496573" text-anchor="start" font-weight="400" font-size="22">Dubai   /   25.205° N   55.271° E      •      Solar geometry     /     2027     /     UTC+4</text>
+</svg>

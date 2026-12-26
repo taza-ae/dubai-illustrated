@@ -211,3 +211,73 @@ RTA zone fares for Dubai Metro and Tram on Silver and Gold cards and standard an
 Стоимость поездки в метро и трамвае Дубая по видам билетов nol и тарифным зонам, декабрь 2026 года
 
 Original vector diagram by Taza from published facts. [RTA, nol zone fares](https://rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares) · [RTA, fare tiers](https://www.rta.ae/links/rail/RTA-Metro-Tram-Fares-Fines-Etiquette-Digital-brochure-en.pdf).
+
+## Dubai public transport, shared mobility and taxi ridership by mode in 2025
+
+[![Dubai public transport, shared mobility and taxi ridership by mode in 2025](../figures/Dubai_public_transport_shared_mobility_and_taxi_ridership_by_mode_2025.svg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_public_transport_shared_mobility_and_taxi_ridership_by_mode_2025.svg)
+
+[Original](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_public_transport_shared_mobility_and_taxi_ridership_by_mode_2025.svg)
+
+Dubai annual ridership in 2025 across six groups reported by RTA. Shared mobility covers app-based vehicles, hourly rentals and on-demand buses. Marine transport covers abras, water taxis and ferries. Percentages use the total of 802.1 million reported passenger movements, excluding limousine services. Individuals may be counted repeatedly.
+
+توزيع ركاب النقل العام والتنقل المشترك ومركبات الأجرة في دبي حسب الوسيلة في 2025
+
+Распределение пассажиропотока в Дубае по видам транспорта, включая такси и совместные поездки, 2025
+
+Original vector diagram by Taza from published facts. [Government of Dubai Media Office, RTA ridership totals for 2025, 15 February 2026](https://www.mediaoffice.ae/en/news/2026/february/15-02/rta-records-802-riders-in-dubai-2025).
+
+## Passenger counts at eight Dubai Metro stations from the 2025 RTA announcement
+
+[![Passenger counts at eight Dubai Metro stations from the 2025 RTA announcement](../figures/Dubai_Metro_passenger_counts_at_eight_selected_stations_2025.svg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_passenger_counts_at_eight_selected_stations_2025.svg)
+
+[Original](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_passenger_counts_at_eight_selected_stations_2025.svg)
+
+Eight stations singled out in the Dubai RTA announcement of annual ridership in 2025, sorted by reported passenger volume. Selection does not establish the ranking across all stations. Interchange stations are shown once. R and G indicate line membership.
+
+أعداد الركاب في ثماني محطات لمترو دبي حسب إحصاءات هيئة الطرق والمواصلات لعام 2025
+
+Пассажиропоток восьми станций метро Дубая по итогам 2025 года
+
+Original vector diagram by Taza from published facts. [Government of Dubai Media Office, RTA ridership totals for 2025, 15 February 2026](https://www.mediaoffice.ae/en/news/2026/february/15-02/rta-records-802-riders-in-dubai-2025) · [Roads and Transport Authority (RTA), station list](https://rta.ae/wps/portal/rta/ae/public-transport/metro-stations-map?lang=en).
+
+## Dubai Metro ridership from launch in 2009 to the first year above 200 million, 2017
+
+[![Dubai Metro ridership from launch in 2009 to the first year above 200 million, 2017](../figures/Dubai_Metro_ridership_from_launch_to_200_million_passengers_2009-2017.svg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_ridership_from_launch_to_200_million_passengers_2009-2017.svg)
+
+[Original](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_ridership_from_launch_to_200_million_passengers_2009-2017.svg)
+
+Series for 2009 to 2017 from the RTA 15th anniversary retrospective. The first year covers September to December only. The count first exceeded 200 million annual rides in 2017, with 200.075 million before rounding.
+
+ركاب مترو دبي منذ الافتتاح في 2009 حتى تجاوز 200 مليون راكب سنوياً في 2017
+
+Пассажиропоток метро Дубая от открытия в 2009 году до первых 200 млн поездок за год в 2017 году
+
+Original vector diagram by Taza from published facts. [RTA, Dubai Metro at 15 years](https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/2.4-billion-riders-carried-by-dubai-metro-over-15-years).
+
+## Etihad Rail passenger stations entering service in June, September and November 2026
+
+[![Etihad Rail passenger stations entering service in June, September and November 2026](../figures/Etihad_Rail_first_six_UAE_passenger_stations_opening_dates_2026.svg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Etihad_Rail_first_six_UAE_passenger_stations_opening_dates_2026.svg)
+
+[Original](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Etihad_Rail_first_six_UAE_passenger_stations_opening_dates_2026.svg)
+
+The six stations served by Etihad Rail passenger trains at the end of 2026. Initial operations linked Abu Dhabi and Fujairah on 30 June. Dubai and Al Dhaid joined on 30 September, followed by Liwa and Madinat Zayed on 30 November. A solid circle marks first passenger service on the row date. Columns indicate station status, not a train timetable.
+
+بدء خدمة الركاب في أول ست محطات لقطارات الاتحاد في يونيو وسبتمبر ونوفمبر 2026
+
+Первые шесть пассажирских станций Etihad Rail и даты начала обслуживания в 2026 году
+
+Original vector diagram by Taza from published facts. [Etihad Rail, station launch chronology, 26 November 2026](https://corporate.etihadrail.ae/en/newsroom/press/hamdan-bin-zayed-in-the-presence-of-theyab-bin-mohamed-bin-zayed-inaugurates-liwa-and-madinat-zayed-stations-in-al-dhafra-region) · [Etihad Rail passenger services](https://corporate.etihadrail.ae/en/our-business/passenger).
+
+## Announced speeds of UAE passenger trains and the Abu Dhabi–Dubai high-speed project, 2025
+
+[![Announced speeds of UAE passenger trains and the Abu Dhabi–Dubai high-speed project, 2025](../figures/UAE_passenger_fleet_and_Abu_Dhabi_Dubai_high_speed_rail_project_speeds_2025.svg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/UAE_passenger_fleet_and_Abu_Dhabi_Dubai_high_speed_rail_project_speeds_2025.svg)
+
+[Original](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/UAE_passenger_fleet_and_Abu_Dhabi_Dubai_high_speed_rail_project_speeds_2025.svg)
+
+Etihad Rail public presentation of 23 January 2025. The first UAE passenger train fleet was specified for up to 200 km/h. The separate high-speed railway project between Abu Dhabi and Dubai was announced with a maximum speed of 350 km/h. These are design or project figures.
+
+السرعة القصوى المعلنة لقطارات الركاب ومشروع القطار فائق السرعة بين أبوظبي ودبي في 2025
+
+Заявленные скорости пассажирских поездов ОАЭ и проекта скоростной дороги Абу-Даби — Дубай, 2025
+
+Original vector diagram by Taza from published facts. [Etihad Rail, passenger fleet and high-speed project announcement, 23 January 2025](https://corporate.etihadrail.ae/en/newsroom/press/with-the-blessing-of-the-uae-president-khaled-bin-mohamed-bin-zayed-and-hamdan-bin-mohammed-bin-rashid-witness-announcement-of-high-speed-train-project-linking-abu-dhabi-and-dubai) · [Etihad Rail, high-speed rail project](https://corporate.etihadrail.ae/en/our-projects/high-speed-rail).

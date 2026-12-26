@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1050" viewBox="0 0 1560 1050" font-family="Liberation Sans, Arial, sans-serif">
+<title>Eight Dubai Metro stations</title><desc>Eight stations singled out in the Dubai RTA announcement of annual ridership in 2025, sorted by reported passenger volume. Selection does not establish the ranking across all stations. Interchange stations are shown once. R and G indicate line membership.</desc>
+<rect x="0" y="0" width="1560" height="1050" rx="0" fill="#ffffff"/>
+<text x="54" y="75" font-size="50" font-weight="700" text-anchor="start" fill="#152F41">Eight Dubai Metro stations</text>
+<text x="56" y="127" font-size="27" font-weight="400" text-anchor="start" fill="#486373">Annual passenger counts at selected stations, in millions</text>
+<text x="1506" y="74" font-size="26" font-weight="700" text-anchor="end" fill="#486373">2025</text>
+<path d="M54 164 L1506 164" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M698 242 L698 924" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="698" y="224" font-size="27" font-weight="700" text-anchor="middle" fill="#486373">0</text>
+<path d="M883 242 L883 924" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="883" y="224" font-size="27" font-weight="700" text-anchor="middle" fill="#486373">5</text>
+<path d="M1068 242 L1068 924" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1068" y="224" font-size="27" font-weight="700" text-anchor="middle" fill="#486373">10</text>
+<path d="M1253 242 L1253 924" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1253" y="224" font-size="27" font-weight="700" text-anchor="middle" fill="#486373">15</text>
+<path d="M1438 242 L1438 924" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1438" y="224" font-size="27" font-weight="700" text-anchor="middle" fill="#486373">20</text>
+<rect x="58" y="266.5" width="82" height="47" rx="10" fill="#BC322F"/>
+<text x="99" y="298.4" font-size="24" font-weight="700" text-anchor="middle" fill="#ffffff">R19</text>
+<rect x="150" y="266.5" width="82" height="47" rx="10" fill="#087354"/>
+<text x="191" y="298.4" font-size="24" font-weight="700" text-anchor="middle" fill="#ffffff">G26</text>
+<text x="273" y="301" font-size="30" font-weight="700" text-anchor="start" fill="#152F41">BurJuman</text>
+<path d="M698 290 L1356.6 290" fill="none" stroke="#152F41" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1356.6" cy="290" r="15" fill="#152F41" stroke="#152F41" stroke-width="3"/>
+<text x="1399.6" y="302" font-size="31" font-weight="700" text-anchor="start" fill="#152F41">17.8</text>
+<rect x="58" y="351.5" width="82" height="47" rx="10" fill="#BC322F"/>
+<text x="99" y="383.4" font-size="24" font-weight="700" text-anchor="middle" fill="#ffffff">R17</text>
+<text x="273" y="386" font-size="30" font-weight="700" text-anchor="start" fill="#152F41">Al Rigga</text>
+<path d="M698 375 L1208.6 375" fill="none" stroke="#BC322F" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1208.6" cy="375" r="15" fill="#BC322F" stroke="#BC322F" stroke-width="3"/>
+<text x="1251.6" y="387" font-size="31" font-weight="700" text-anchor="start" fill="#BC322F">13.8</text>
+<rect x="58" y="436.5" width="82" height="47" rx="10" fill="#BC322F"/>
+<text x="99" y="468.4" font-size="24" font-weight="700" text-anchor="middle" fill="#ffffff">R18</text>
+<rect x="150" y="436.5" width="82" height="47" rx="10" fill="#087354"/>
+<text x="191" y="468.4" font-size="24" font-weight="700" text-anchor="middle" fill="#ffffff">G20</text>
+<text x="273" y="471" font-size="30" font-weight="700" text-anchor="start" fill="#152F41">Union</text>
+<path d="M698 460 L1201.2 460" fill="none" stroke="#152F41" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1201.2" cy="460" r="15" fill="#152F41" stroke="#152F41" stroke-width="3"/>
+<text x="1244.2" y="472" font-size="31" font-weight="700" text-anchor="start" fill="#152F41">13.6</text>
+<rect x="58" y="521.5" width="82" height="47" rx="10" fill="#BC322F"/>
+<text x="99" y="553.4" font-size="24" font-weight="700" text-anchor="middle" fill="#ffffff">R32</text>
+<text x="273" y="556" font-size="30" font-weight="700" text-anchor="start" fill="#152F41">Mall of the Emirates</text>
+<path d="M698 545 L1112.4 545" fill="none" stroke="#BC322F" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1112.4" cy="545" r="15" fill="#BC322F" stroke="#BC322F" stroke-width="3"/>
+<text x="1155.4" y="557" font-size="31" font-weight="700" text-anchor="start" fill="#BC322F">11.2</text>
+<rect x="58" y="606.5" width="82" height="47" rx="10" fill="#BC322F"/>
+<text x="99" y="638.4" font-size="24" font-weight="700" text-anchor="middle" fill="#ffffff">R25</text>
+<text x="273" y="641" font-size="30" font-weight="700" text-anchor="start" fill="#152F41">Burj Khalifa / Dubai Mall</text>
+<path d="M698 630 L1101.3 630" fill="none" stroke="#BC322F" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1101.3" cy="630" r="15" fill="#BC322F" stroke="#BC322F" stroke-width="3"/>
+<text x="1144.3" y="642" font-size="31" font-weight="700" text-anchor="start" fill="#BC322F">10.9</text>
+<rect x="150" y="691.5" width="82" height="47" rx="10" fill="#087354"/>
+<text x="191" y="723.4" font-size="24" font-weight="700" text-anchor="middle" fill="#ffffff">G25</text>
+<text x="273" y="726" font-size="30" font-weight="700" text-anchor="start" fill="#152F41">Sharaf DG</text>
+<path d="M698 715 L1086.5 715" fill="none" stroke="#087354" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1086.5" cy="715" r="15" fill="#087354" stroke="#087354" stroke-width="3"/>
+<text x="1129.5" y="727" font-size="31" font-weight="700" text-anchor="start" fill="#087354">10.5</text>
+<rect x="150" y="776.5" width="82" height="47" rx="10" fill="#087354"/>
+<text x="191" y="808.4" font-size="24" font-weight="700" text-anchor="middle" fill="#ffffff">G21</text>
+<text x="273" y="811" font-size="30" font-weight="700" text-anchor="start" fill="#152F41">Baniyas Square</text>
+<path d="M698 800 L1008.8 800" fill="none" stroke="#087354" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1008.8" cy="800" r="15" fill="#087354" stroke="#087354" stroke-width="3"/>
+<text x="1051.8" y="812" font-size="31" font-weight="700" text-anchor="start" fill="#087354">8.4</text>
+<rect x="150" y="861.5" width="82" height="47" rx="10" fill="#087354"/>
+<text x="191" y="893.4" font-size="24" font-weight="700" text-anchor="middle" fill="#ffffff">G15</text>
+<text x="273" y="896" font-size="30" font-weight="700" text-anchor="start" fill="#152F41">Stadium</text>
+<path d="M698 885 L975.5 885" fill="none" stroke="#087354" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="975.5" cy="885" r="15" fill="#087354" stroke="#087354" stroke-width="3"/>
+<text x="1018.5" y="897" font-size="31" font-weight="700" text-anchor="start" fill="#087354">7.5</text>
+<path d="M54 962 L1506 962" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="1015" font-size="24" font-weight="400" text-anchor="start" fill="#486373">Station totals from the RTA annual announcement. R = Red Line, G = Green Line. Both codes mark an interchange.</text>
+</svg>

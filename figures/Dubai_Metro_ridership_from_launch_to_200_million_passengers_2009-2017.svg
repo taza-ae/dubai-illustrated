@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="889" viewBox="0 0 1560 889" font-family="Liberation Sans, Arial, sans-serif">
+<title>Dubai Metro rides in millions</title><desc>Series for 2009 to 2017 from the RTA 15th anniversary retrospective. The first year covers September to December only. The count first exceeded 200 million annual rides in 2017, with 200.075 million before rounding.</desc>
+<rect x="0" y="0" width="1560" height="889" rx="0" fill="#ffffff"/>
+<text x="54" y="75" font-size="50" font-weight="700" text-anchor="start" fill="#152F41">Dubai Metro rides in millions</text>
+<text x="56" y="127" font-size="27" font-weight="400" text-anchor="start" fill="#486373">From the opening in 2009 to the first year above 200 million rides</text>
+<text x="1506" y="74" font-size="26" font-weight="700" text-anchor="end" fill="#486373">2009–17</text>
+<path d="M54 164 L1506 164" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M120 698.0 L1496 698.0" fill="none" stroke="#D3DFE4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="96" y="709" font-size="27" font-weight="400" text-anchor="end" fill="#486373">0</text>
+<path d="M120 597.0 L1496 597.0" fill="none" stroke="#D3DFE4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="96" y="608" font-size="27" font-weight="400" text-anchor="end" fill="#486373">50</text>
+<path d="M120 496.0 L1496 496.0" fill="none" stroke="#D3DFE4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="96" y="507" font-size="27" font-weight="400" text-anchor="end" fill="#486373">100</text>
+<path d="M120 395.0 L1496 395.0" fill="none" stroke="#D3DFE4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="96" y="406" font-size="27" font-weight="400" text-anchor="end" fill="#486373">150</text>
+<path d="M120 294.0 L1496 294.0" fill="none" stroke="#D3DFE4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="96" y="305" font-size="27" font-weight="400" text-anchor="end" fill="#486373">200</text>
+<path d="M154 685.70022 L309 621.06022 L464 558.61798 L619 477.72101999999995 L774 421.10648000000003 L929 366.65738 L1084 338.3087 L1239 312.11334000000005 L1394 293.8485 V698 H154 Z" fill="#d5ebec" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M120 698.0 L1496 698.0" fill="none" stroke="#b3cdd0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 9"/>
+<path d="M120 597.0 L1496 597.0" fill="none" stroke="#b3cdd0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 9"/>
+<path d="M120 496.0 L1496 496.0" fill="none" stroke="#b3cdd0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 9"/>
+<path d="M120 395.0 L1496 395.0" fill="none" stroke="#b3cdd0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 9"/>
+<path d="M120 294.0 L1496 294.0" fill="none" stroke="#b3cdd0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 9"/>
+<path d="M154 685.70022 L309 621.06022 L464 558.61798 L619 477.72101999999995 L774 421.10648000000003 L929 366.65738 L1084 338.3087 L1239 312.11334000000005 L1394 293.8485" fill="none" stroke="#006C73" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="100" y="618.7" width="108" height="35" rx="0" fill="#ffffff"/>
+<circle cx="154" cy="685.7" r="14" fill="#ffffff" stroke="#006C73" stroke-width="7"/>
+<text x="154" y="649.7" font-size="31" font-weight="700" text-anchor="middle" fill="#006C73">6.1</text>
+<text x="154" y="756" font-size="28" font-weight="700" text-anchor="middle" fill="#152F41">2009</text>
+<rect x="255" y="554.06" width="108" height="35" rx="0" fill="#ffffff"/>
+<circle cx="309" cy="621.06" r="14" fill="#ffffff" stroke="#006C73" stroke-width="7"/>
+<text x="309" y="585.06" font-size="31" font-weight="700" text-anchor="middle" fill="#006C73">38.1</text>
+<text x="309" y="756" font-size="28" font-weight="700" text-anchor="middle" fill="#152F41">2010</text>
+<rect x="410" y="491.618" width="108" height="35" rx="0" fill="#ffffff"/>
+<circle cx="464" cy="558.618" r="14" fill="#ffffff" stroke="#006C73" stroke-width="7"/>
+<text x="464" y="522.618" font-size="31" font-weight="700" text-anchor="middle" fill="#006C73">69.0</text>
+<text x="464" y="756" font-size="28" font-weight="700" text-anchor="middle" fill="#152F41">2011</text>
+<rect x="565" y="410.721" width="108" height="35" rx="0" fill="#ffffff"/>
+<circle cx="619" cy="477.721" r="14" fill="#ffffff" stroke="#006C73" stroke-width="7"/>
+<text x="619" y="441.721" font-size="31" font-weight="700" text-anchor="middle" fill="#006C73">109.0</text>
+<text x="619" y="756" font-size="28" font-weight="700" text-anchor="middle" fill="#152F41">2012</text>
+<rect x="720" y="354.106" width="108" height="35" rx="0" fill="#ffffff"/>
+<circle cx="774" cy="421.106" r="14" fill="#ffffff" stroke="#006C73" stroke-width="7"/>
+<text x="774" y="385.106" font-size="31" font-weight="700" text-anchor="middle" fill="#006C73">137.1</text>
+<text x="774" y="756" font-size="28" font-weight="700" text-anchor="middle" fill="#152F41">2013</text>
+<rect x="875" y="299.657" width="108" height="35" rx="0" fill="#ffffff"/>
+<circle cx="929" cy="366.657" r="14" fill="#ffffff" stroke="#006C73" stroke-width="7"/>
+<text x="929" y="330.657" font-size="31" font-weight="700" text-anchor="middle" fill="#006C73">164.0</text>
+<text x="929" y="756" font-size="28" font-weight="700" text-anchor="middle" fill="#152F41">2014</text>
+<rect x="1030" y="271.309" width="108" height="35" rx="0" fill="#ffffff"/>
+<circle cx="1084" cy="338.309" r="14" fill="#ffffff" stroke="#006C73" stroke-width="7"/>
+<text x="1084" y="302.309" font-size="31" font-weight="700" text-anchor="middle" fill="#006C73">178.1</text>
+<text x="1084" y="756" font-size="28" font-weight="700" text-anchor="middle" fill="#152F41">2015</text>
+<rect x="1185" y="245.113" width="108" height="35" rx="0" fill="#ffffff"/>
+<circle cx="1239" cy="312.113" r="14" fill="#ffffff" stroke="#006C73" stroke-width="7"/>
+<text x="1239" y="276.113" font-size="31" font-weight="700" text-anchor="middle" fill="#006C73">191.0</text>
+<text x="1239" y="756" font-size="28" font-weight="700" text-anchor="middle" fill="#152F41">2016</text>
+<rect x="1340" y="226.849" width="108" height="35" rx="0" fill="#ffffff"/>
+<circle cx="1394" cy="293.849" r="14" fill="#ffffff" stroke="#006C73" stroke-width="7"/>
+<text x="1394" y="257.849" font-size="31" font-weight="700" text-anchor="middle" fill="#006C73">200.1</text>
+<text x="1394" y="756" font-size="28" font-weight="700" text-anchor="middle" fill="#152F41">2017</text>
+<text x="154" y="228" font-size="30" font-weight="700" text-anchor="start" fill="#BC322F">September 2009</text>
+<text x="154" y="269" font-size="30" font-weight="700" text-anchor="start" fill="#152F41">Red Line opens</text>
+<text x="548" y="228" font-size="30" font-weight="700" text-anchor="start" fill="#087354">September 2011</text>
+<text x="548" y="269" font-size="30" font-weight="700" text-anchor="start" fill="#152F41">Green Line opens</text>
+<path d="M54 801 L1506 801" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="854" font-size="24" font-weight="400" text-anchor="start" fill="#486373">2009 covers September to December. Later points represent full calendar years. Figures rounded to 0.1 million.</text>
+</svg>

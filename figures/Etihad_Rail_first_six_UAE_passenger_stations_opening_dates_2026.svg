@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="909" viewBox="0 0 1560 909" font-family="Liberation Sans, Arial, sans-serif">
+<title>Etihad Rail passenger openings</title><desc>The six stations served by Etihad Rail passenger trains at the end of 2026. Initial operations linked Abu Dhabi and Fujairah on 30 June. Dubai and Al Dhaid joined on 30 September, followed by Liwa and Madinat Zayed on 30 November. A solid circle marks first passenger service on the row date. Columns indicate station status, not a train timetable.</desc>
+<rect x="0" y="0" width="1560" height="909" rx="0" fill="#ffffff"/>
+<text x="54" y="75" font-size="50" font-weight="700" text-anchor="start" fill="#152F41">Etihad Rail passenger openings</text>
+<text x="56" y="127" font-size="27" font-weight="400" text-anchor="start" fill="#486373">Six stations entered passenger service in three stages in the United Arab Emirates</text>
+<text x="1506" y="74" font-size="26" font-weight="700" text-anchor="end" fill="#486373">2026</text>
+<path d="M54 164 L1506 164" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="393" y="233" font-size="30" font-weight="700" text-anchor="middle" fill="#152F41">Liwa</text>
+<path d="M382 381 L404 381" fill="none" stroke="#D3DFE4" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M382 540 L404 540" fill="none" stroke="#D3DFE4" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="393" cy="699" r="27" fill="#B55E06" stroke="#B55E06" stroke-width="7"/>
+<text x="594" y="233" font-size="30" font-weight="700" text-anchor="middle" fill="#152F41">Madinat</text>
+<text x="594" y="269" font-size="30" font-weight="700" text-anchor="middle" fill="#152F41">Zayed</text>
+<path d="M583 381 L605 381" fill="none" stroke="#D3DFE4" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M583 540 L605 540" fill="none" stroke="#D3DFE4" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="594" cy="699" r="27" fill="#B55E06" stroke="#B55E06" stroke-width="7"/>
+<text x="795" y="233" font-size="30" font-weight="700" text-anchor="middle" fill="#152F41">Abu Dhabi</text>
+<circle cx="795" cy="381" r="27" fill="#006C73" stroke="#006C73" stroke-width="7"/>
+<circle cx="795" cy="540" r="27" fill="#ffffff" stroke="#8c9fa8" stroke-width="7"/>
+<circle cx="795" cy="699" r="27" fill="#ffffff" stroke="#8c9fa8" stroke-width="7"/>
+<text x="996" y="233" font-size="30" font-weight="700" text-anchor="middle" fill="#152F41">Dubai</text>
+<path d="M985 381 L1007 381" fill="none" stroke="#D3DFE4" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="996" cy="540" r="27" fill="#1752A4" stroke="#1752A4" stroke-width="7"/>
+<circle cx="996" cy="699" r="27" fill="#ffffff" stroke="#8c9fa8" stroke-width="7"/>
+<text x="1197" y="233" font-size="30" font-weight="700" text-anchor="middle" fill="#152F41">Al Dhaid</text>
+<path d="M1186 381 L1208 381" fill="none" stroke="#D3DFE4" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1197" cy="540" r="27" fill="#1752A4" stroke="#1752A4" stroke-width="7"/>
+<circle cx="1197" cy="699" r="27" fill="#ffffff" stroke="#8c9fa8" stroke-width="7"/>
+<text x="1398" y="233" font-size="30" font-weight="700" text-anchor="middle" fill="#152F41">Fujairah</text>
+<circle cx="1398" cy="381" r="27" fill="#006C73" stroke="#006C73" stroke-width="7"/>
+<circle cx="1398" cy="540" r="27" fill="#ffffff" stroke="#8c9fa8" stroke-width="7"/>
+<circle cx="1398" cy="699" r="27" fill="#ffffff" stroke="#8c9fa8" stroke-width="7"/>
+<text x="54" y="392" font-size="31" font-weight="700" text-anchor="start" fill="#006C73">30 June</text>
+<path d="M54 460 L1500 460" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="551" font-size="31" font-weight="700" text-anchor="start" fill="#1752A4">30 September</text>
+<path d="M54 619 L1500 619" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="710" font-size="31" font-weight="700" text-anchor="start" fill="#B55E06">30 November</text>
+<path d="M54 778 L1500 778" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M54 821 L1506 821" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="874" font-size="24" font-weight="400" text-anchor="start" fill="#486373">Solid = first service that day    •    Open circle = already served    •    Dash = yet to open    •    No stop order implied</text>
+</svg>

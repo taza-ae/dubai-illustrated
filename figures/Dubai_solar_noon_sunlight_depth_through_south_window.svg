@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" font-family="Liberation Sans, Arial, sans-serif">
+<title>Sunlight entering a south-facing room</title><desc>Vertical section through an unobstructed opening from floor to 2.4 m. Sunlit depth is 2.4 m divided by the tangent of apparent solar altitude. No recess, overhang, glazing or wall thickness is modelled.</desc>
+<rect x="0.00" y="0.00" width="1600.00" height="1000.00" fill="#ffffff"/>
+<text x="60.00" y="82.00" fill="#102e42" text-anchor="start" font-weight="700" font-size="52">Sunlight entering a south-facing room</text>
+<text x="62.00" y="137.00" fill="#496573" text-anchor="start" font-weight="400" font-size="29">Dubai at solar noon     /     Window head 2.4 m above floor     /     Three sections at the same scale</text>
+<polyline points="60.00,172.00 1540.00,172.00" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="65.00" y="313.00" fill="#b43e23" text-anchor="start" font-weight="700" font-size="28">21 June</text>
+<text x="65.00" y="361.00" fill="#496573" text-anchor="start" font-weight="400" font-size="26">88.2°</text>
+<rect x="345.00" y="210.00" width="11.00" height="38.00" fill="#102e42"/>
+<rect x="345.00" y="210.00" width="644.00" height="10.00" fill="#102e42"/>
+<rect x="345.00" y="401.00" width="644.00" height="10.00" fill="#102e42"/>
+<polyline points="345.00,401.00 345.00,247.40 349.74,401.00 345.00,401.00" fill="#fce8b3" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="345.00,247.40 349.74,401.00" fill="none" stroke="#b43e23" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="345.00,401.00 349.74,401.00" fill="none" stroke="#b43e23" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="349.74" cy="401.00" r="7" fill="#b43e23" stroke="none" stroke-width="0"/>
+<text x="1050.00" y="320.00" fill="#b43e23" text-anchor="start" font-weight="700" font-size="39">0.07 m</text>
+<text x="1050.00" y="363.00" fill="#496573" text-anchor="start" font-weight="400" font-size="24">Sunlit depth on floor</text>
+<text x="65.00" y="539.00" fill="#006e65" text-anchor="start" font-weight="700" font-size="28">20 March</text>
+<text x="65.00" y="587.00" fill="#496573" text-anchor="start" font-weight="400" font-size="26">64.6°</text>
+<rect x="345.00" y="436.00" width="11.00" height="38.00" fill="#102e42"/>
+<rect x="345.00" y="436.00" width="644.00" height="10.00" fill="#102e42"/>
+<rect x="345.00" y="627.00" width="644.00" height="10.00" fill="#102e42"/>
+<polyline points="345.00,627.00 345.00,473.40 417.92,627.00 345.00,627.00" fill="#fce8b3" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="345.00,473.40 417.92,627.00" fill="none" stroke="#006e65" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="345.00,627.00 417.92,627.00" fill="none" stroke="#006e65" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="417.92" cy="627.00" r="7" fill="#006e65" stroke="none" stroke-width="0"/>
+<text x="1050.00" y="546.00" fill="#006e65" text-anchor="start" font-weight="700" font-size="39">1.14 m</text>
+<text x="1050.00" y="589.00" fill="#496573" text-anchor="start" font-weight="400" font-size="24">Sunlit depth on floor</text>
+<text x="65.00" y="765.00" fill="#194f83" text-anchor="start" font-weight="700" font-size="28">22 December</text>
+<text x="65.00" y="813.00" fill="#496573" text-anchor="start" font-weight="400" font-size="26">41.4°</text>
+<rect x="345.00" y="662.00" width="11.00" height="38.00" fill="#102e42"/>
+<rect x="345.00" y="662.00" width="644.00" height="10.00" fill="#102e42"/>
+<rect x="345.00" y="853.00" width="644.00" height="10.00" fill="#102e42"/>
+<polyline points="345.00,853.00 345.00,699.40 519.37,853.00 345.00,853.00" fill="#fce8b3" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="345.00,699.40 519.37,853.00" fill="none" stroke="#194f83" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="345.00,853.00 519.37,853.00" fill="none" stroke="#194f83" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="519.37" cy="853.00" r="7" fill="#194f83" stroke="none" stroke-width="0"/>
+<text x="1050.00" y="772.00" fill="#194f83" text-anchor="start" font-weight="700" font-size="39">2.72 m</text>
+<text x="1050.00" y="815.00" fill="#496573" text-anchor="start" font-weight="400" font-size="24">Sunlit depth on floor</text>
+<polyline points="60.00,922.00 1540.00,922.00" fill="none" stroke="#d6e2e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="61.00" y="969.00" fill="#496573" text-anchor="start" font-weight="400" font-size="22">Dubai   /   25.205° N   55.271° E      •      Solar geometry     /     2027     /     UTC+4</text>
+</svg>

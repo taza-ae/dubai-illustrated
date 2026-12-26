@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" font-family="Liberation Sans, Arial, sans-serif">
+<title>Where the Sun rises and sets in Dubai</title><desc>Plan view of the horizon. Calculations use the conventional solar centre altitude of −0.833 degrees at sunrise and sunset. Bearings use true north.</desc>
+<rect x="0.00" y="0.00" width="1600.00" height="1000.00" fill="#091e30"/>
+<text x="60.00" y="82.00" fill="#ffffff" text-anchor="start" font-weight="700" font-size="52">Where the Sun rises and sets in Dubai</text>
+<text x="62.00" y="137.00" fill="#d0e2eb" text-anchor="start" font-weight="400" font-size="29">Bearings along the horizon, clockwise from true north     /     Three dates in 2027</text>
+<polyline points="60.00,172.00 1540.00,172.00" fill="none" stroke="#395469" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="470.00,543.00 470.00,237.00" fill="none" stroke="#395469" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="470.00" y="212.00" fill="#ffffff" text-anchor="middle" font-weight="700" font-size="26">N</text>
+<polyline points="470.00,543.00 686.37,326.63" fill="none" stroke="#395469" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="710.42" y="311.58" fill="#ffffff" text-anchor="middle" font-weight="700" font-size="26">NE</text>
+<polyline points="470.00,543.00 776.00,543.00" fill="none" stroke="#395469" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="810.00" y="552.00" fill="#ffffff" text-anchor="middle" font-weight="700" font-size="26">E</text>
+<polyline points="470.00,543.00 686.37,759.37" fill="none" stroke="#395469" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="710.42" y="792.42" fill="#ffffff" text-anchor="middle" font-weight="700" font-size="26">SE</text>
+<polyline points="470.00,543.00 470.00,849.00" fill="none" stroke="#395469" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="470.00" y="892.00" fill="#ffffff" text-anchor="middle" font-weight="700" font-size="26">S</text>
+<polyline points="470.00,543.00 253.63,759.37" fill="none" stroke="#395469" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="229.58" y="792.42" fill="#ffffff" text-anchor="middle" font-weight="700" font-size="26">SW</text>
+<polyline points="470.00,543.00 164.00,543.00" fill="none" stroke="#395469" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="130.00" y="552.00" fill="#ffffff" text-anchor="middle" font-weight="700" font-size="26">W</text>
+<polyline points="470.00,543.00 253.63,326.63" fill="none" stroke="#395469" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="229.58" y="311.58" fill="#ffffff" text-anchor="middle" font-weight="700" font-size="26">NW</text>
+<circle cx="470.00" cy="543.00" r="102.0" fill="none" stroke="#395469" stroke-width="2"/>
+<circle cx="470.00" cy="543.00" r="204.0" fill="none" stroke="#395469" stroke-width="2"/>
+<circle cx="470.00" cy="543.00" r="306.0" fill="none" stroke="#395469" stroke-width="2"/>
+<circle cx="470.00" cy="543.00" r="6" fill="#ffffff" stroke="none" stroke-width="0"/>
+<polyline points="470.00,543.00 742.91,406.83" fill="none" stroke="#ffc568" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="742.91" cy="406.83" r="10" fill="#ffc568" stroke="#091e30" stroke-width="2"/>
+<polyline points="470.00,543.00 197.09,406.82" fill="none" stroke="#ffc568" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="197.09" cy="406.82" r="10" fill="#ffc568" stroke="#091e30" stroke-width="2"/>
+<text x="914.00" y="347.00" fill="#ffc568" text-anchor="start" font-weight="700" font-size="34">21 June</text>
+<text x="914.00" y="400.00" fill="#d0e2eb" text-anchor="start" font-weight="400" font-size="25">Sunrise</text>
+<text x="914.00" y="452.00" fill="#ffc568" text-anchor="start" font-weight="700" font-size="34">63.5°</text>
+<text x="1238.00" y="400.00" fill="#d0e2eb" text-anchor="start" font-weight="400" font-size="25">Sunset</text>
+<text x="1238.00" y="452.00" fill="#ffc568" text-anchor="start" font-weight="700" font-size="34">296.5°</text>
+<polyline points="470.00,543.00 775.00,542.66" fill="none" stroke="#52dacc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="775.00" cy="542.66" r="10" fill="#52dacc" stroke="#091e30" stroke-width="2"/>
+<polyline points="470.00,543.00 165.00,541.49" fill="none" stroke="#52dacc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="165.00" cy="541.49" r="10" fill="#52dacc" stroke="#091e30" stroke-width="2"/>
+<text x="914.00" y="527.00" fill="#52dacc" text-anchor="start" font-weight="700" font-size="34">20 March</text>
+<text x="914.00" y="580.00" fill="#d0e2eb" text-anchor="start" font-weight="400" font-size="25">Sunrise</text>
+<text x="914.00" y="632.00" fill="#52dacc" text-anchor="start" font-weight="700" font-size="34">89.9°</text>
+<text x="1238.00" y="580.00" fill="#d0e2eb" text-anchor="start" font-weight="400" font-size="25">Sunset</text>
+<text x="1238.00" y="632.00" fill="#52dacc" text-anchor="start" font-weight="700" font-size="34">270.3°</text>
+<polyline points="470.00,543.00 744.95,675.00" fill="none" stroke="#ff876a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="744.95" cy="675.00" r="10" fill="#ff876a" stroke="#091e30" stroke-width="2"/>
+<polyline points="470.00,543.00 195.04,675.00" fill="none" stroke="#ff876a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="195.04" cy="675.00" r="10" fill="#ff876a" stroke="#091e30" stroke-width="2"/>
+<text x="914.00" y="707.00" fill="#ff876a" text-anchor="start" font-weight="700" font-size="34">22 December</text>
+<text x="914.00" y="760.00" fill="#d0e2eb" text-anchor="start" font-weight="400" font-size="25">Sunrise</text>
+<text x="914.00" y="812.00" fill="#ff876a" text-anchor="start" font-weight="700" font-size="34">115.6°</text>
+<text x="1238.00" y="760.00" fill="#d0e2eb" text-anchor="start" font-weight="400" font-size="25">Sunset</text>
+<text x="1238.00" y="812.00" fill="#ff876a" text-anchor="start" font-weight="700" font-size="34">244.4°</text>
+<circle cx="470.00" cy="543.00" r="13" fill="#ffffff" stroke="#091e30" stroke-width="3"/>
+<polyline points="60.00,922.00 1540.00,922.00" fill="none" stroke="#395469" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="61.00" y="969.00" fill="#d0e2eb" text-anchor="start" font-weight="400" font-size="22">Dubai   /   25.205° N   55.271° E      •      Solar geometry     /     2027     /     UTC+4</text>
+</svg>

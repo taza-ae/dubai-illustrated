@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="926" viewBox="0 0 1560 926" font-family="Liberation Sans, Arial, sans-serif">
+<title>Dubai ridership by mode</title><desc>Dubai annual ridership in 2025 across six groups reported by RTA. Shared mobility covers app-based vehicles, hourly rentals and on-demand buses. Marine transport covers abras, water taxis and ferries. Percentages use the total of 802.1 million reported passenger movements, excluding limousine services. Individuals may be counted repeatedly.</desc>
+<rect x="0" y="0" width="1560" height="926" rx="0" fill="#ffffff"/>
+<text x="54" y="75" font-size="50" font-weight="700" text-anchor="start" fill="#152F41">Dubai ridership by mode</text>
+<text x="56" y="127" font-size="27" font-weight="400" text-anchor="start" fill="#486373">Annual passenger counts in millions across six groups reported by the RTA</text>
+<text x="1506" y="74" font-size="26" font-weight="700" text-anchor="end" fill="#486373">2025</text>
+<path d="M54 164 L1506 164" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M394.000 212.000 A287 287 0 0 1 606.383 692.035 L525.722 618.722 A178 178 0 0 0 394.000 321.000 Z" fill="#006C73" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="760" y="302" width="32" height="32" rx="5" fill="#006C73"/>
+<text x="817" y="327" font-size="30" font-weight="700" text-anchor="start" fill="#152F41">Metro</text>
+<text x="1304" y="327" font-size="31" font-weight="700" text-anchor="end" fill="#006C73">294.7</text>
+<text x="1491" y="327" font-size="29" font-weight="400" text-anchor="end" fill="#486373">36.7%</text>
+<path d="M756 355 L1494 355" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M606.383 692.035 A287 287 0 0 1 187.301 698.109 L265.803 622.489 A178 178 0 0 0 525.722 618.722 Z" fill="#1752A4" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="760" y="388" width="32" height="32" rx="5" fill="#1752A4"/>
+<text x="817" y="413" font-size="30" font-weight="700" text-anchor="start" fill="#152F41">Taxis</text>
+<text x="1304" y="413" font-size="31" font-weight="700" text-anchor="end" fill="#1752A4">209.0</text>
+<text x="1491" y="413" font-size="29" font-weight="400" text-anchor="end" fill="#486373">26.1%</text>
+<path d="M756 441 L1494 441" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M187.301 698.109 A287 287 0 0 1 189.575 297.556 L267.214 374.063 A178 178 0 0 0 265.803 622.489 Z" fill="#684593" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="760" y="474" width="32" height="32" rx="5" fill="#684593"/>
+<text x="817" y="499" font-size="30" font-weight="700" text-anchor="start" fill="#152F41">Public buses</text>
+<text x="1304" y="499" font-size="31" font-weight="700" text-anchor="end" fill="#684593">197.2</text>
+<text x="1491" y="499" font-size="29" font-weight="400" text-anchor="end" fill="#486373">24.6%</text>
+<path d="M756 527 L1494 527" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M189.575 297.556 A287 287 0 0 1 330.896 219.023 L354.862 325.356 A178 178 0 0 0 267.214 374.063 Z" fill="#B55E06" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="760" y="560" width="32" height="32" rx="5" fill="#B55E06"/>
+<text x="817" y="585" font-size="30" font-weight="700" text-anchor="start" fill="#152F41">Shared mobility</text>
+<text x="1304" y="585" font-size="31" font-weight="700" text-anchor="end" fill="#B55E06">72.9</text>
+<text x="1491" y="585" font-size="29" font-weight="400" text-anchor="end" fill="#486373">9.1%</text>
+<path d="M756 613 L1494 613" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330.896 219.023 A287 287 0 0 1 371.765 212.863 L380.210 321.535 A178 178 0 0 0 354.862 325.356 Z" fill="#9d4647" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="760" y="646" width="32" height="32" rx="5" fill="#9d4647"/>
+<text x="817" y="671" font-size="30" font-weight="700" text-anchor="start" fill="#152F41">Marine transport</text>
+<text x="1304" y="671" font-size="31" font-weight="700" text-anchor="end" fill="#9d4647">18.4</text>
+<text x="1491" y="671" font-size="29" font-weight="400" text-anchor="end" fill="#486373">2.3%</text>
+<path d="M756 699 L1494 699" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M371.765 212.863 A287 287 0 0 1 394.000 212.000 L394.000 321.000 A178 178 0 0 0 380.210 321.535 Z" fill="#407d3b" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="760" y="732" width="32" height="32" rx="5" fill="#407d3b"/>
+<text x="817" y="757" font-size="30" font-weight="700" text-anchor="start" fill="#152F41">Tram</text>
+<text x="1304" y="757" font-size="31" font-weight="700" text-anchor="end" fill="#407d3b">9.9</text>
+<text x="1491" y="757" font-size="29" font-weight="400" text-anchor="end" fill="#486373">1.2%</text>
+<path d="M756 785 L1494 785" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="394" y="505" font-size="79" font-weight="700" text-anchor="middle" fill="#152F41">802.1</text>
+<text x="394" y="560" font-size="33" font-weight="400" text-anchor="middle" fill="#486373">million</text>
+<text x="1304" y="244" font-size="26" font-weight="700" text-anchor="end" fill="#486373">Million</text>
+<text x="1491" y="244" font-size="26" font-weight="700" text-anchor="end" fill="#486373">Share</text>
+<path d="M54 838 L1506 838" fill="none" stroke="#D3DFE4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="54" y="891" font-size="24" font-weight="400" text-anchor="start" fill="#486373">Passenger counts can include repeat riders. Premium limousine services are excluded. Shares are rounded.</text>
+</svg>

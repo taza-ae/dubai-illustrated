@@ -211,3 +211,59 @@ Socotra and the submerged relief between the Arabian Peninsula and the Horn of A
 Сокотра и рельеф дна между Аравийским полуостровом и Африканским Рогом.
 
 Original cartography by Taza. [NOAA National Centers for Environmental Information, ETOPO 2022 15 Arc-Second Global Relief Model](https://doi.org/10.25921/fd45-gt74) ([CC0](https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ngdc.mgg.dem:etopo_2022), surface grid, accessed 26 December 2026 UTC). City or feature points from [Wikidata P625](https://www.wikidata.org/wiki/Property:P625) (CC0, 26 December 2026 UTC). [Hadibu](https://www.wikidata.org/wiki/Q1015916), [Salalah](https://www.wikidata.org/wiki/Q1294439). Grid tiles N15E045, N30E045.
+
+## Distances between Dubai, Abu Dhabi, Doha, Manama, Riyadh and Muscat on the WGS 84 ellipsoid
+
+[![Distances between Dubai, Abu Dhabi, Doha, Manama, Riyadh and Muscat on the WGS 84 ellipsoid](../figures/Six_Gulf_cities_geodesic_distance_matrix_Dubai_Abu_Dhabi_Doha_Manama_Riyadh_Muscat.svg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Six_Gulf_cities_geodesic_distance_matrix_Dubai_Abu_Dhabi_Doha_Manama_Riyadh_Muscat.svg)
+
+[Original](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Six_Gulf_cities_geodesic_distance_matrix_Dubai_Abu_Dhabi_Doha_Manama_Riyadh_Muscat.svg)
+
+Distances between Dubai, Abu Dhabi, Doha, Manama, Riyadh and Muscat on the WGS 84 ellipsoid. A symmetric distance matrix. Darker cells indicate greater distances, grouped at 300, 500, 700 and 1000 km. These are geodesic lengths between representative city points. Road and flight distances will vary. The locator uses generalised terrain with thresholds at 500 and 1000 m and standard parallel 25.043° N.
+
+المسافات الجيوديسية بين دبي وأبوظبي والدوحة والمنامة والرياض ومسقط.
+
+Геодезические расстояния между Дубаем, Абу-Даби, Дохой, Манамой, Эр-Риядом и Маскатом.
+
+Original cartography by Taza. [NOAA National Centers for Environmental Information, ETOPO 2022 15 Arc-Second Global Relief Model](https://doi.org/10.25921/fd45-gt74) ([CC0](https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ngdc.mgg.dem:etopo_2022), surface grid, accessed 26 December 2026 UTC). City or feature points from [Wikidata P625](https://www.wikidata.org/wiki/Property:P625) (CC0, 26 December 2026 UTC). [Riyadh](https://www.wikidata.org/wiki/Q3692), [Manama](https://www.wikidata.org/wiki/Q3882), [Doha](https://www.wikidata.org/wiki/Q3861), [Abu Dhabi](https://www.wikidata.org/wiki/Q1519), [Dubai](https://www.wikidata.org/wiki/Q612), [Muscat](https://www.wikidata.org/wiki/Q3826). Grid tiles N30E045, N30E060.
+
+## Liwa Oasis and an elevation profile from Abu Dhabi into the Empty Quarter
+
+[![Liwa Oasis and an elevation profile from Abu Dhabi into the Empty Quarter](../figures/Liwa_Oasis_relief_and_elevation_profile_from_Abu_Dhabi.svg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Liwa_Oasis_relief_and_elevation_profile_from_Abu_Dhabi.svg)
+
+[Original](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Liwa_Oasis_relief_and_elevation_profile_from_Abu_Dhabi.svg)
+
+Liwa Oasis and an elevation profile from Abu Dhabi into the Empty Quarter. An approximately 158.8 km geodesic between representative points in Abu Dhabi and Liwa Oasis. The profile samples the grid by bilinear interpolation in 441 positions. This is a terrain section, and does not follow a road. Equirectangular map with standard parallel 23.746° N.
+
+واحة ليوا ومقطع ارتفاعات من أبوظبي باتجاه الربع الخالي.
+
+Оазис Лива и профиль высот от Абу-Даби к пустыне Руб-эль-Хали.
+
+Original cartography by Taza. [NOAA National Centers for Environmental Information, ETOPO 2022 15 Arc-Second Global Relief Model](https://doi.org/10.25921/fd45-gt74) ([CC0](https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ngdc.mgg.dem:etopo_2022), surface grid, accessed 26 December 2026 UTC). City or feature points from [Wikidata P625](https://www.wikidata.org/wiki/Property:P625) (CC0, 26 December 2026 UTC). [Abu Dhabi](https://www.wikidata.org/wiki/Q1519), [Liwa Oasis](https://www.wikidata.org/wiki/Q615949), [Madinat Zayed](https://www.wikidata.org/wiki/Q12241857). Grid tiles N30E045.
+
+## UTM zones 39N and 40N and their central meridians around Dubai, Abu Dhabi and Liwa
+
+[![UTM zones 39N and 40N and their central meridians around Dubai, Abu Dhabi and Liwa](../figures/UTM_grid_zones_39N_and_40N_in_the_United_Arab_Emirates.svg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/UTM_grid_zones_39N_and_40N_in_the_United_Arab_Emirates.svg)
+
+[Original](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/UTM_grid_zones_39N_and_40N_in_the_United_Arab_Emirates.svg)
+
+UTM zones 39N and 40N and their central meridians around Dubai, Abu Dhabi and Liwa. Longitude ranges for two WGS 84 Universal Transverse Mercator coordinate systems. The locator is equirectangular at standard parallel 24.458° N to show geographic meridians. It does not depict the easting and northing grids of either projection. Boundaries between countries are omitted.
+
+نطاقا إسقاط ميركاتور المستعرض العالمي 39 و40 شمالا حول دبي وأبوظبي وليوا.
+
+Зоны UTM 39N и 40N у Дубая, Абу-Даби и Ливы и их осевые меридианы.
+
+Original cartography by Taza. [Natural Earth](https://www.naturalearthdata.com/) land and populated places ([public domain](https://www.naturalearthdata.com/about/terms-of-use/)). City or feature points from [Wikidata P625](https://www.wikidata.org/wiki/Property:P625) (CC0, 26 December 2026 UTC). [Liwa Oasis](https://www.wikidata.org/wiki/Q615949), [Abu Dhabi](https://www.wikidata.org/wiki/Q1519), [Dubai](https://www.wikidata.org/wiki/Q612), [Al Ain](https://www.wikidata.org/wiki/Q234600), [Fujairah](https://www.wikidata.org/wiki/Q4045). [EPSG 32639](https://epsg.org/crs_32639/WGS-84-UTM-zone-39N.html) and [EPSG 32640](https://epsg.org/crs_32640/WGS-84-UTM-zone-40N.html).
+
+## Great circle and rhumb line between Dubai and New York City on a Mercator map
+
+[![Great circle and rhumb line between Dubai and New York City on a Mercator map](../figures/Dubai_to_New_York_great_circle_and_rhumb_line_on_Mercator_map.svg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_to_New_York_great_circle_and_rhumb_line_on_Mercator_map.svg)
+
+[Original](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_to_New_York_great_circle_and_rhumb_line_on_Mercator_map.svg)
+
+Great circle and rhumb line between Dubai and New York City on a Mercator map. Illustration of a spherical Mercator projection with radius 6371.0088 km. A great circle measures 11004.6 km. The rhumb line, a straight segment on this projection, measures 12115.4 km. The latter uses the longitude difference and the ratio of latitude difference to isometric latitude difference. City reference points are used. These are geometrical paths only.
+
+مسار الدائرة العظمى ومسار الاتجاه الثابت بين دبي ونيويورك بإسقاط ميركاتور.
+
+Дуга большого круга и локсодромия между Дубаем и Нью-Йорком в проекции Меркатора.
+
+Original cartography by Taza. [Natural Earth](https://www.naturalearthdata.com/) land and populated places ([public domain](https://www.naturalearthdata.com/about/terms-of-use/)). City or feature points from [Wikidata P625](https://www.wikidata.org/wiki/Property:P625) (CC0, 26 December 2026 UTC). [Dubai](https://www.wikidata.org/wiki/Q612), [New York City](https://www.wikidata.org/wiki/Q60). [PROJ, Mercator projection](https://proj.org/en/stable/operations/projections/merc.html).
