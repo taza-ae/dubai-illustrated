@@ -8,7 +8,7 @@ Track name changes and new stations, compare interchanges and read schematic rou
 
 [![Dubai Tram, direction of the Marina loop and Metro interchanges, December 2026](../previews/Dubai_Tram_Marina_loop_and_Metro_interchanges_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Tram_Marina_loop_and_Metro_interchanges_2026.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Tram_Marina_loop_and_Metro_interchanges_2026.svg) · [GitHub](../figures/Dubai_Tram_Marina_loop_and_Metro_interchanges_2026.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_Tram_Marina_loop_and_Metro_interchanges_2026.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Tram_Marina_loop_and_Metro_interchanges_2026.svg) · [GitHub](../figures/Dubai_Tram_Marina_loop_and_Metro_interchanges_2026.svg)
 
 Dubai Tram, direction of the Marina loop and Metro interchanges, December 2026
 
@@ -29,7 +29,7 @@ Original vector diagram by Taza from published facts. [Roads and Transport Autho
 
 [![Dubai Creek crossings between Union and BurJuman on the Red and Green lines, December 2026](../previews/Dubai_Metro_Union_BurJuman_and_Creek_crossings_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_Union_BurJuman_and_Creek_crossings_2026.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_Union_BurJuman_and_Creek_crossings_2026.svg) · [GitHub](../figures/Dubai_Metro_Union_BurJuman_and_Creek_crossings_2026.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_Metro_Union_BurJuman_and_Creek_crossings_2026.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_Union_BurJuman_and_Creek_crossings_2026.svg) · [GitHub](../figures/Dubai_Metro_Union_BurJuman_and_Creek_crossings_2026.svg)
 
 Dubai Creek crossings between Union and BurJuman on the Red and Green lines, December 2026
 
@@ -50,7 +50,7 @@ Original vector diagram by Taza from published facts. [Roads and Transport Autho
 
 [![Dubai Metro Red Line split at National Paints and both southern branches, 2026](../previews/Dubai_Metro_Red_Line_split_at_National_Paints_R38_and_branch_stations_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_Red_Line_split_at_National_Paints_R38_and_branch_stations_2026.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_Red_Line_split_at_National_Paints_R38_and_branch_stations_2026.svg) · [GitHub](../figures/Dubai_Metro_Red_Line_split_at_National_Paints_R38_and_branch_stations_2026.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_Metro_Red_Line_split_at_National_Paints_R38_and_branch_stations_2026.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_Red_Line_split_at_National_Paints_R38_and_branch_stations_2026.svg) · [GitHub](../figures/Dubai_Metro_Red_Line_split_at_National_Paints_R38_and_branch_stations_2026.svg)
 
 Dubai Metro Red Line split at National Paints and both southern branches, 2026
 
@@ -71,7 +71,7 @@ Original vector diagram by Taza from published facts. [Roads and Transport Autho
 
 [![Dubai Metro Route 2020 station types and opening months on the Expo extension in 2021](../previews/Dubai_Metro_Route_2020_elevated_and_underground_stations_2021.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_Route_2020_elevated_and_underground_stations_2021.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_Route_2020_elevated_and_underground_stations_2021.svg) · [GitHub](../figures/Dubai_Metro_Route_2020_elevated_and_underground_stations_2021.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_Metro_Route_2020_elevated_and_underground_stations_2021.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_Route_2020_elevated_and_underground_stations_2021.svg) · [GitHub](../figures/Dubai_Metro_Route_2020_elevated_and_underground_stations_2021.svg)
 
 Dubai Metro Route 2020 station types and opening months on the Expo extension in 2021
 
@@ -92,7 +92,7 @@ Original vector diagram by Taza from published facts. [RTA, Route 2020 station t
 
 [![Proposed Dubai Metro Blue Line corridors and three interchanges, December 2026](../previews/Dubai_Metro_Blue_Line_planned_corridors_and_interchanges_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_Blue_Line_planned_corridors_and_interchanges_2026.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_Blue_Line_planned_corridors_and_interchanges_2026.svg) · [GitHub](../figures/Dubai_Metro_Blue_Line_planned_corridors_and_interchanges_2026.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_Metro_Blue_Line_planned_corridors_and_interchanges_2026.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_Blue_Line_planned_corridors_and_interchanges_2026.svg) · [GitHub](../figures/Dubai_Metro_Blue_Line_planned_corridors_and_interchanges_2026.svg)
 
 Proposed Dubai Metro Blue Line corridors and three interchanges, December 2026
 
@@ -113,7 +113,7 @@ Original vector diagram by Taza from published facts. [RTA, tunnelling works and
 
 [![The first ten Dubai Metro stations at inauguration on 9 September 2009, with present station codes](../previews/Dubai_Metro_first_ten_Red_Line_stations_September_2009.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_first_ten_Red_Line_stations_September_2009.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_first_ten_Red_Line_stations_September_2009.svg) · [GitHub](../figures/Dubai_Metro_first_ten_Red_Line_stations_September_2009.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_Metro_first_ten_Red_Line_stations_September_2009.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_first_ten_Red_Line_stations_September_2009.svg) · [GitHub](../figures/Dubai_Metro_first_ten_Red_Line_stations_September_2009.svg)
 
 The first ten Dubai Metro stations at inauguration on 9 September 2009, with present station codes
 
@@ -134,7 +134,7 @@ Original vector diagram by Taza from published facts. [Taza, Dubai Metro events 
 
 [![Dubai Metro station openings by year and line, 2009–2021](../previews/Dubai_Metro_station_openings_by_year_2009-2021.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_station_openings_by_year_2009-2021.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_station_openings_by_year_2009-2021.svg) · [GitHub](../figures/Dubai_Metro_station_openings_by_year_2009-2021.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_Metro_station_openings_by_year_2009-2021.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_station_openings_by_year_2009-2021.svg) · [GitHub](../figures/Dubai_Metro_station_openings_by_year_2009-2021.svg)
 
 Dubai Metro station openings by year and line, 2009–2021
 
@@ -155,7 +155,7 @@ Original vector diagram by Taza from published facts. [Taza, station chronology 
 
 [![Use of the names Jebel Ali and Sharaf DG at four different Dubai Metro stations, 2009–2026](../previews/Dubai_Metro_Jebel_Ali_and_Sharaf_DG_station_name_changes_2009-2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_Jebel_Ali_and_Sharaf_DG_station_name_changes_2009-2026.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_Jebel_Ali_and_Sharaf_DG_station_name_changes_2009-2026.svg) · [GitHub](../figures/Dubai_Metro_Jebel_Ali_and_Sharaf_DG_station_name_changes_2009-2026.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_Metro_Jebel_Ali_and_Sharaf_DG_station_name_changes_2009-2026.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_Jebel_Ali_and_Sharaf_DG_station_name_changes_2009-2026.svg) · [GitHub](../figures/Dubai_Metro_Jebel_Ali_and_Sharaf_DG_station_name_changes_2009-2026.svg)
 
 Use of the names Jebel Ali and Sharaf DG at four different Dubai Metro stations, 2009–2026
 
@@ -176,7 +176,7 @@ Original vector diagram by Taza from published facts. [Taza, Dubai Metro station
 
 [![Dubai Metro and Tram single fares by nol ticket type and zone tier in dirhams, December 2026](../previews/Dubai_Metro_and_Tram_nol_fare_tiers_and_ticket_types_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_and_Tram_nol_fare_tiers_and_ticket_types_2026.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_and_Tram_nol_fare_tiers_and_ticket_types_2026.svg) · [GitHub](../figures/Dubai_Metro_and_Tram_nol_fare_tiers_and_ticket_types_2026.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_Metro_and_Tram_nol_fare_tiers_and_ticket_types_2026.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_and_Tram_nol_fare_tiers_and_ticket_types_2026.svg) · [GitHub](../figures/Dubai_Metro_and_Tram_nol_fare_tiers_and_ticket_types_2026.svg)
 
 Dubai Metro and Tram single fares by nol ticket type and zone tier in dirhams, December 2026
 
@@ -197,7 +197,7 @@ Original vector diagram by Taza from published facts. [RTA, nol zone fares](http
 
 [![Dubai Mall and Burj Khalifa metro station with connecting bus F13 and selected bus routes, 2026](../previews/Dubai_Mall_bus_routes_at_the_metro_station_and_mall_F13_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Mall_bus_routes_at_the_metro_station_and_mall_F13_2026.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Mall_bus_routes_at_the_metro_station_and_mall_F13_2026.svg) · [GitHub](../figures/Dubai_Mall_bus_routes_at_the_metro_station_and_mall_F13_2026.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_Mall_bus_routes_at_the_metro_station_and_mall_F13_2026.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Mall_bus_routes_at_the_metro_station_and_mall_F13_2026.svg) · [GitHub](../figures/Dubai_Mall_bus_routes_at_the_metro_station_and_mall_F13_2026.svg)
 
 Dubai Mall and Burj Khalifa metro station with connecting bus F13 and selected bus routes, 2026
 

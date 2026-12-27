@@ -8,7 +8,7 @@ Compare annual ridership across transport modes, examine passenger rail mileston
 
 [![Dubai public transport, shared mobility and taxi ridership by mode in 2025](../previews/Dubai_public_transport_shared_mobility_and_taxi_ridership_by_mode_2025.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_public_transport_shared_mobility_and_taxi_ridership_by_mode_2025.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_public_transport_shared_mobility_and_taxi_ridership_by_mode_2025.svg) · [GitHub](../figures/Dubai_public_transport_shared_mobility_and_taxi_ridership_by_mode_2025.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_public_transport_shared_mobility_and_taxi_ridership_by_mode_2025.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_public_transport_shared_mobility_and_taxi_ridership_by_mode_2025.svg) · [GitHub](../figures/Dubai_public_transport_shared_mobility_and_taxi_ridership_by_mode_2025.svg)
 
 Dubai public transport, shared mobility and taxi ridership by mode in 2025
 
@@ -29,7 +29,7 @@ Original vector diagram by Taza from published facts. [Government of Dubai Media
 
 [![Annual ridership of Dubai Metro and Dubai Tram in millions, 2018–2025](../previews/Dubai_Metro_and_Tram_annual_ridership_2018-2025.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_and_Tram_annual_ridership_2018-2025.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_and_Tram_annual_ridership_2018-2025.svg) · [GitHub](../figures/Dubai_Metro_and_Tram_annual_ridership_2018-2025.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_Metro_and_Tram_annual_ridership_2018-2025.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_and_Tram_annual_ridership_2018-2025.svg) · [GitHub](../figures/Dubai_Metro_and_Tram_annual_ridership_2018-2025.svg)
 
 Annual ridership of Dubai Metro and Dubai Tram in millions, 2018–2025
 
@@ -50,7 +50,7 @@ Original vector diagram by Taza from published facts. [Taza, annual RTA totals w
 
 [![Dubai Metro ridership from launch in 2009 to the first year above 200 million, 2017](../previews/Dubai_Metro_ridership_from_launch_to_200_million_passengers_2009-2017.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_ridership_from_launch_to_200_million_passengers_2009-2017.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_ridership_from_launch_to_200_million_passengers_2009-2017.svg) · [GitHub](../figures/Dubai_Metro_ridership_from_launch_to_200_million_passengers_2009-2017.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_Metro_ridership_from_launch_to_200_million_passengers_2009-2017.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_ridership_from_launch_to_200_million_passengers_2009-2017.svg) · [GitHub](../figures/Dubai_Metro_ridership_from_launch_to_200_million_passengers_2009-2017.svg)
 
 Dubai Metro ridership from launch in 2009 to the first year above 200 million, 2017
 
@@ -71,7 +71,7 @@ Original vector diagram by Taza from published facts. [RTA, Dubai Metro at 15 ye
 
 [![Passenger counts at eight Dubai Metro stations from the 2025 RTA announcement](../previews/Dubai_Metro_passenger_counts_at_eight_selected_stations_2025.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_passenger_counts_at_eight_selected_stations_2025.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_passenger_counts_at_eight_selected_stations_2025.svg) · [GitHub](../figures/Dubai_Metro_passenger_counts_at_eight_selected_stations_2025.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_Metro_passenger_counts_at_eight_selected_stations_2025.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Metro_passenger_counts_at_eight_selected_stations_2025.svg) · [GitHub](../figures/Dubai_Metro_passenger_counts_at_eight_selected_stations_2025.svg)
 
 Passenger counts at eight Dubai Metro stations from the 2025 RTA announcement
 
@@ -92,7 +92,7 @@ Original vector diagram by Taza from published facts. [Government of Dubai Media
 
 [![Etihad Rail passenger stations entering service in June, September and November 2026](../previews/Etihad_Rail_first_six_UAE_passenger_stations_opening_dates_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Etihad_Rail_first_six_UAE_passenger_stations_opening_dates_2026.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Etihad_Rail_first_six_UAE_passenger_stations_opening_dates_2026.svg) · [GitHub](../figures/Etihad_Rail_first_six_UAE_passenger_stations_opening_dates_2026.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Etihad_Rail_first_six_UAE_passenger_stations_opening_dates_2026.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Etihad_Rail_first_six_UAE_passenger_stations_opening_dates_2026.svg) · [GitHub](../figures/Etihad_Rail_first_six_UAE_passenger_stations_opening_dates_2026.svg)
 
 Etihad Rail passenger stations entering service in June, September and November 2026
 
@@ -113,7 +113,7 @@ Original vector diagram by Taza from published facts. [Etihad Rail, station laun
 
 [![Announced speeds of UAE passenger trains and the Abu Dhabi–Dubai high-speed project, 2025](../previews/UAE_passenger_fleet_and_Abu_Dhabi_Dubai_high_speed_rail_project_speeds_2025.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/UAE_passenger_fleet_and_Abu_Dhabi_Dubai_high_speed_rail_project_speeds_2025.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/UAE_passenger_fleet_and_Abu_Dhabi_Dubai_high_speed_rail_project_speeds_2025.svg) · [GitHub](../figures/UAE_passenger_fleet_and_Abu_Dhabi_Dubai_high_speed_rail_project_speeds_2025.svg) · [Commons](https://commons.wikimedia.org/wiki/File:UAE_passenger_fleet_and_Abu_Dhabi_Dubai_high_speed_rail_project_speeds_2025.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/UAE_passenger_fleet_and_Abu_Dhabi_Dubai_high_speed_rail_project_speeds_2025.svg) · [GitHub](../figures/UAE_passenger_fleet_and_Abu_Dhabi_Dubai_high_speed_rail_project_speeds_2025.svg)
 
 Announced speeds of UAE passenger trains and the Abu Dhabi–Dubai high-speed project, 2025
 
@@ -134,7 +134,7 @@ Original vector diagram by Taza from published facts. [Etihad Rail, passenger fl
 
 [![Ten Dubai Salik toll points grouped by road and crossing after the November 2024 expansion](../previews/Dubai_Salik_toll_gates_grouped_by_road_and_crossing_November_2024.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Salik_toll_gates_grouped_by_road_and_crossing_November_2024.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Salik_toll_gates_grouped_by_road_and_crossing_November_2024.svg) · [GitHub](../figures/Dubai_Salik_toll_gates_grouped_by_road_and_crossing_November_2024.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_Salik_toll_gates_grouped_by_road_and_crossing_November_2024.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Salik_toll_gates_grouped_by_road_and_crossing_November_2024.svg) · [GitHub](../figures/Dubai_Salik_toll_gates_grouped_by_road_and_crossing_November_2024.svg)
 
 Ten Dubai Salik toll points grouped by road and crossing after the November 2024 expansion
 
@@ -155,7 +155,7 @@ Original vector diagram by Taza from published facts. [RTA, Driving Safely in Du
 
 [![Four proposed pedestrian bridges and the districts they would connect in the Dubai Walk Master Plan, 2024](../previews/Dubai_Walk_Master_Plan_four_proposed_pedestrian_bridge_links_2024.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Walk_Master_Plan_four_proposed_pedestrian_bridge_links_2024.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Walk_Master_Plan_four_proposed_pedestrian_bridge_links_2024.svg) · [GitHub](../figures/Dubai_Walk_Master_Plan_four_proposed_pedestrian_bridge_links_2024.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_Walk_Master_Plan_four_proposed_pedestrian_bridge_links_2024.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Walk_Master_Plan_four_proposed_pedestrian_bridge_links_2024.svg) · [GitHub](../figures/Dubai_Walk_Master_Plan_four_proposed_pedestrian_bridge_links_2024.svg)
 
 Four proposed pedestrian bridges and the districts they would connect in the Dubai Walk Master Plan, 2024
 
@@ -176,7 +176,7 @@ Original vector diagram by Taza from published facts. [RTA, Dubai Walk Master Pl
 
 [![Numbers of vehicle and pedestrian bridges and tunnels in Dubai in 2006 and 2024](../previews/Dubai_vehicle_and_pedestrian_bridges_and_tunnels_2006_and_2024.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_vehicle_and_pedestrian_bridges_and_tunnels_2006_and_2024.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_vehicle_and_pedestrian_bridges_and_tunnels_2006_and_2024.svg) · [GitHub](../figures/Dubai_vehicle_and_pedestrian_bridges_and_tunnels_2006_and_2024.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_vehicle_and_pedestrian_bridges_and_tunnels_2006_and_2024.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_vehicle_and_pedestrian_bridges_and_tunnels_2006_and_2024.svg) · [GitHub](../figures/Dubai_vehicle_and_pedestrian_bridges_and_tunnels_2006_and_2024.svg)
 
 Numbers of vehicle and pedestrian bridges and tunnels in Dubai in 2006 and 2024
 
@@ -197,7 +197,7 @@ Original vector diagram by Taza from published facts. [RTA, comparison of crossi
 
 [![Dubai cycle tracks in 2009 and 2025, projected network in 2030 and cycling trips in 2024 and 2025](../previews/Dubai_cycling_track_network_trip_counts_and_2030_target_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_cycling_track_network_trip_counts_and_2030_target_2026.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_cycling_track_network_trip_counts_and_2030_target_2026.svg) · [GitHub](../figures/Dubai_cycling_track_network_trip_counts_and_2030_target_2026.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_cycling_track_network_trip_counts_and_2030_target_2026.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_cycling_track_network_trip_counts_and_2030_target_2026.svg) · [GitHub](../figures/Dubai_cycling_track_network_trip_counts_and_2030_target_2026.svg)
 
 Dubai cycle tracks in 2009 and 2025, projected network in 2030 and cycling trips in 2024 and 2025
 
@@ -218,7 +218,7 @@ Original vector diagram by Taza from published facts. [RTA, cycling tracks and c
 
 [![Cycling track lengths in ten Dubai public parks, as listed in December 2026](../previews/Dubai_cycling_track_lengths_in_ten_public_parks_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_cycling_track_lengths_in_ten_public_parks_2026.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_cycling_track_lengths_in_ten_public_parks_2026.svg) · [GitHub](../figures/Dubai_cycling_track_lengths_in_ten_public_parks_2026.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_cycling_track_lengths_in_ten_public_parks_2026.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_cycling_track_lengths_in_ten_public_parks_2026.svg) · [GitHub](../figures/Dubai_cycling_track_lengths_in_ten_public_parks_2026.svg)
 
 Cycling track lengths in ten Dubai public parks, as listed in December 2026
 

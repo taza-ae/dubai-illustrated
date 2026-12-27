@@ -8,7 +8,7 @@ Explore the channels around Abu Dhabi, the mangrove coast and the distinctive la
 
 [![Islands and channels around Abu Dhabi city, with Saadiyat, Al Reem and Yas in 2021](../previews/Abu_Dhabi_city_islands_and_channels_land_cover_2021.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Abu_Dhabi_city_islands_and_channels_land_cover_2021.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Abu_Dhabi_city_islands_and_channels_land_cover_2021.svg) · [GitHub](../figures/Abu_Dhabi_city_islands_and_channels_land_cover_2021.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Abu_Dhabi_city_islands_and_channels_land_cover_2021.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Abu_Dhabi_city_islands_and_channels_land_cover_2021.svg) · [GitHub](../figures/Abu_Dhabi_city_islands_and_channels_land_cover_2021.svg)
 
 Islands and channels around Abu Dhabi city, with Saadiyat, Al Reem and Yas in 2021
 
@@ -29,7 +29,7 @@ Land cover around the island city of Abu Dhabi in the United Arab Emirates. The 
 
 [![Mangrove cover in the channels east of Abu Dhabi Island in 2021](../previews/Abu_Dhabi_eastern_mangroves_and_tidal_channels_2021.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Abu_Dhabi_eastern_mangroves_and_tidal_channels_2021.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Abu_Dhabi_eastern_mangroves_and_tidal_channels_2021.svg) · [GitHub](../figures/Abu_Dhabi_eastern_mangroves_and_tidal_channels_2021.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Abu_Dhabi_eastern_mangroves_and_tidal_channels_2021.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Abu_Dhabi_eastern_mangroves_and_tidal_channels_2021.svg) · [GitHub](../figures/Abu_Dhabi_eastern_mangroves_and_tidal_channels_2021.svg)
 
 Mangrove cover in the channels east of Abu Dhabi Island in 2021
 
@@ -50,7 +50,7 @@ Mangroves and urban land near the eastern shore of Abu Dhabi Island. Dark green 
 
 [![Yas Island, its motor racing circuit and the neighbouring airport in Abu Dhabi on 2021 land cover](../previews/Yas_Island_landmarks_and_Abu_Dhabi_airport_location_map_2021.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Yas_Island_landmarks_and_Abu_Dhabi_airport_location_map_2021.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Yas_Island_landmarks_and_Abu_Dhabi_airport_location_map_2021.svg) · [GitHub](../figures/Yas_Island_landmarks_and_Abu_Dhabi_airport_location_map_2021.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Yas_Island_landmarks_and_Abu_Dhabi_airport_location_map_2021.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Yas_Island_landmarks_and_Abu_Dhabi_airport_location_map_2021.svg) · [GitHub](../figures/Yas_Island_landmarks_and_Abu_Dhabi_airport_location_map_2021.svg)
 
 Yas Island, its motor racing circuit and the neighbouring airport in Abu Dhabi on 2021 land cover
 
@@ -71,7 +71,7 @@ Yas Island relative to Masdar City and the airport east of Abu Dhabi. Destinatio
 
 [![Vegetation and shoreline on Sir Bani Yas Island in Abu Dhabi emirate, 2021](../previews/Sir_Bani_Yas_Island_vegetation_and_coast_2021.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Sir_Bani_Yas_Island_vegetation_and_coast_2021.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Sir_Bani_Yas_Island_vegetation_and_coast_2021.svg) · [GitHub](../figures/Sir_Bani_Yas_Island_vegetation_and_coast_2021.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Sir_Bani_Yas_Island_vegetation_and_coast_2021.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Sir_Bani_Yas_Island_vegetation_and_coast_2021.svg) · [GitHub](../figures/Sir_Bani_Yas_Island_vegetation_and_coast_2021.svg)
 
 Vegetation and shoreline on Sir Bani Yas Island in Abu Dhabi emirate, 2021
 
@@ -92,7 +92,7 @@ Sir Bani Yas Island in the Persian Gulf, with vegetation, built-up and bare or s
 
 [![Location of Sheikh Zayed Grand Mosque near the mainland end of Abu Dhabi Island, 2021 land cover](../previews/Sheikh_Zayed_Grand_Mosque_on_Abu_Dhabi_Island_location_map_2021.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Sheikh_Zayed_Grand_Mosque_on_Abu_Dhabi_Island_location_map_2021.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Sheikh_Zayed_Grand_Mosque_on_Abu_Dhabi_Island_location_map_2021.svg) · [GitHub](../figures/Sheikh_Zayed_Grand_Mosque_on_Abu_Dhabi_Island_location_map_2021.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Sheikh_Zayed_Grand_Mosque_on_Abu_Dhabi_Island_location_map_2021.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Sheikh_Zayed_Grand_Mosque_on_Abu_Dhabi_Island_location_map_2021.svg) · [GitHub](../figures/Sheikh_Zayed_Grand_Mosque_on_Abu_Dhabi_Island_location_map_2021.svg)
 
 Location of Sheikh Zayed Grand Mosque near the mainland end of Abu Dhabi Island, 2021 land cover
 

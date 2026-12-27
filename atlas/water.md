@@ -8,7 +8,7 @@ Trace the abra crossings on Dubai Creek, then explore ferry and bus connections.
 
 [![Abra routes CR1 to CR7 across and along Dubai Creek in 2026](../previews/Dubai_Creek_abra_crossings_and_south_bank_route_CR1_to_CR7_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Creek_abra_crossings_and_south_bank_route_CR1_to_CR7_2026.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Creek_abra_crossings_and_south_bank_route_CR1_to_CR7_2026.svg) · [GitHub](../figures/Dubai_Creek_abra_crossings_and_south_bank_route_CR1_to_CR7_2026.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_Creek_abra_crossings_and_south_bank_route_CR1_to_CR7_2026.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Creek_abra_crossings_and_south_bank_route_CR1_to_CR7_2026.svg) · [GitHub](../figures/Dubai_Creek_abra_crossings_and_south_bank_route_CR1_to_CR7_2026.svg)
 
 Abra routes CR1 to CR7 across and along Dubai Creek in 2026
 
@@ -29,7 +29,7 @@ Original vector diagram by Taza from published facts. [RTA, public transport tim
 
 [![Abra connections at Dubai Creek Harbour and Dubai Festival City with the metro at Creek in 2026](../previews/Dubai_Creek_Harbour_Festival_City_and_Al_Jaddaf_abra_connections_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Creek_Harbour_Festival_City_and_Al_Jaddaf_abra_connections_2026.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Creek_Harbour_Festival_City_and_Al_Jaddaf_abra_connections_2026.svg) · [GitHub](../figures/Dubai_Creek_Harbour_Festival_City_and_Al_Jaddaf_abra_connections_2026.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_Creek_Harbour_Festival_City_and_Al_Jaddaf_abra_connections_2026.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Creek_Harbour_Festival_City_and_Al_Jaddaf_abra_connections_2026.svg) · [GitHub](../figures/Dubai_Creek_Harbour_Festival_City_and_Al_Jaddaf_abra_connections_2026.svg)
 
 Abra connections at Dubai Creek Harbour and Dubai Festival City with the metro at Creek in 2026
 
@@ -50,7 +50,7 @@ Original vector diagram by Taza from published facts. [RTA, public transport tim
 
 [![Dubai Marina water taxi routes BM1 and BM3 and the two mall landings in 2026](../previews/Dubai_Marina_water_taxi_landings_and_Bluewaters_BM1_BM3_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Marina_water_taxi_landings_and_Bluewaters_BM1_BM3_2026.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Marina_water_taxi_landings_and_Bluewaters_BM1_BM3_2026.svg) · [GitHub](../figures/Dubai_Marina_water_taxi_landings_and_Bluewaters_BM1_BM3_2026.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_Marina_water_taxi_landings_and_Bluewaters_BM1_BM3_2026.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Marina_water_taxi_landings_and_Bluewaters_BM1_BM3_2026.svg) · [GitHub](../figures/Dubai_Marina_water_taxi_landings_and_Bluewaters_BM1_BM3_2026.svg)
 
 Dubai Marina water taxi routes BM1 and BM3 and the two mall landings in 2026
 
@@ -71,7 +71,7 @@ Original vector diagram by Taza from published facts. [RTA, public transport tim
 
 [![Dubai Ferry routes FR1, FR2, FR4 and FR5 grouped by terminal in 2026](../previews/Dubai_Ferry_route_pairs_at_Al_Ghubaiba_and_Marina_Mall_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Ferry_route_pairs_at_Al_Ghubaiba_and_Marina_Mall_2026.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Ferry_route_pairs_at_Al_Ghubaiba_and_Marina_Mall_2026.svg) · [GitHub](../figures/Dubai_Ferry_route_pairs_at_Al_Ghubaiba_and_Marina_Mall_2026.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_Ferry_route_pairs_at_Al_Ghubaiba_and_Marina_Mall_2026.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Ferry_route_pairs_at_Al_Ghubaiba_and_Marina_Mall_2026.svg) · [GitHub](../figures/Dubai_Ferry_route_pairs_at_Al_Ghubaiba_and_Marina_Mall_2026.svg)
 
 Dubai Ferry routes FR1, FR2, FR4 and FR5 grouped by terminal in 2026
 
@@ -92,7 +92,7 @@ Original vector diagram by Taza from published facts. [RTA, public transport tim
 
 [![Five Dubai Water Canal marine stations served by abra DC2 through Business Bay in 2026](../previews/Dubai_Water_Canal_abra_stations_DC2_Business_Bay_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Water_Canal_abra_stations_DC2_Business_Bay_2026.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Water_Canal_abra_stations_DC2_Business_Bay_2026.svg) · [GitHub](../figures/Dubai_Water_Canal_abra_stations_DC2_Business_Bay_2026.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_Water_Canal_abra_stations_DC2_Business_Bay_2026.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Water_Canal_abra_stations_DC2_Business_Bay_2026.svg) · [GitHub](../figures/Dubai_Water_Canal_abra_stations_DC2_Business_Bay_2026.svg)
 
 Five Dubai Water Canal marine stations served by abra DC2 through Business Bay in 2026
 
@@ -113,7 +113,7 @@ Original vector diagram by Taza from published facts. [RTA, public transport tim
 
 [![Dubai to Sharjah by bus and ferry with the four routes to Al Jubail, 2026](../previews/Dubai_to_Sharjah_intercity_buses_and_ferry_terminals_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_to_Sharjah_intercity_buses_and_ferry_terminals_2026.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_to_Sharjah_intercity_buses_and_ferry_terminals_2026.svg) · [GitHub](../figures/Dubai_to_Sharjah_intercity_buses_and_ferry_terminals_2026.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_to_Sharjah_intercity_buses_and_ferry_terminals_2026.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_to_Sharjah_intercity_buses_and_ferry_terminals_2026.svg) · [GitHub](../figures/Dubai_to_Sharjah_intercity_buses_and_ferry_terminals_2026.svg)
 
 Dubai to Sharjah by bus and ferry with the four routes to Al Jubail, 2026
 
@@ -134,7 +134,7 @@ Original vector diagram by Taza from published facts. [RTA, bus routes and termi
 
 [![Selected intercity bus routes from Dubai to Abu Dhabi, Al Ain, Ajman and Fujairah in 2026](../previews/Dubai_intercity_bus_links_to_Abu_Dhabi_Al_Ain_Ajman_and_Fujairah_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_intercity_bus_links_to_Abu_Dhabi_Al_Ain_Ajman_and_Fujairah_2026.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_intercity_bus_links_to_Abu_Dhabi_Al_Ain_Ajman_and_Fujairah_2026.svg) · [GitHub](../figures/Dubai_intercity_bus_links_to_Abu_Dhabi_Al_Ain_Ajman_and_Fujairah_2026.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_intercity_bus_links_to_Abu_Dhabi_Al_Ain_Ajman_and_Fujairah_2026.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_intercity_bus_links_to_Abu_Dhabi_Al_Ain_Ajman_and_Fujairah_2026.svg) · [GitHub](../figures/Dubai_intercity_bus_links_to_Abu_Dhabi_Al_Ain_Ajman_and_Fujairah_2026.svg)
 
 Selected intercity bus routes from Dubai to Abu Dhabi, Al Ain, Ajman and Fujairah in 2026
 
@@ -155,7 +155,7 @@ Original vector diagram by Taza from published facts. [RTA, bus routes and termi
 
 [![Seasonal buses to Global Village and Dubai Miracle Garden, 2026–27](../previews/Dubai_Global_Village_and_Miracle_Garden_seasonal_bus_routes_2026-27.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Global_Village_and_Miracle_Garden_seasonal_bus_routes_2026-27.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Global_Village_and_Miracle_Garden_seasonal_bus_routes_2026-27.svg) · [GitHub](../figures/Dubai_Global_Village_and_Miracle_Garden_seasonal_bus_routes_2026-27.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_Global_Village_and_Miracle_Garden_seasonal_bus_routes_2026-27.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Global_Village_and_Miracle_Garden_seasonal_bus_routes_2026-27.svg) · [GitHub](../figures/Dubai_Global_Village_and_Miracle_Garden_seasonal_bus_routes_2026-27.svg)
 
 Seasonal buses to Global Village and Dubai Miracle Garden, 2026–27
 
@@ -176,7 +176,7 @@ Original vector diagram by Taza from published facts. [RTA, bus routes and termi
 
 [![Bus connections at Hatta including the Hatta Express and the local sightseeing circuit, 2026](../previews/Hatta_bus_connections_from_Dubai_and_local_services_E16_H02_H03_H04_2026.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Hatta_bus_connections_from_Dubai_and_local_services_E16_H02_H03_H04_2026.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Hatta_bus_connections_from_Dubai_and_local_services_E16_H02_H03_H04_2026.svg) · [GitHub](../figures/Hatta_bus_connections_from_Dubai_and_local_services_E16_H02_H03_H04_2026.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Hatta_bus_connections_from_Dubai_and_local_services_E16_H02_H03_H04_2026.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Hatta_bus_connections_from_Dubai_and_local_services_E16_H02_H03_H04_2026.svg) · [GitHub](../figures/Hatta_bus_connections_from_Dubai_and_local_services_E16_H02_H03_H04_2026.svg)
 
 Bus connections at Hatta including the Hatta Express and the local sightseeing circuit, 2026
 

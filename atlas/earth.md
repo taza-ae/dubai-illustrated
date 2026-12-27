@@ -8,7 +8,7 @@ Follow the land from Dubai to the Hajar Mountains and across the Empty Quarter. 
 
 [![Oblique relief from Dubai to the Gulf of Oman across the Hajar Mountains](../previews/Dubai_to_the_Hajar_Mountains_oblique_terrain_view.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_to_the_Hajar_Mountains_oblique_terrain_view.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_to_the_Hajar_Mountains_oblique_terrain_view.svg) · [GitHub](../figures/Dubai_to_the_Hajar_Mountains_oblique_terrain_view.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_to_the_Hajar_Mountains_oblique_terrain_view.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_to_the_Hajar_Mountains_oblique_terrain_view.svg) · [GitHub](../figures/Dubai_to_the_Hajar_Mountains_oblique_terrain_view.svg)
 
 Oblique relief from Dubai to the Gulf of Oman across the Hajar Mountains
 
@@ -29,7 +29,7 @@ Original cartography by Taza. [NOAA National Centers for Environmental Informati
 
 [![Elevation profile from Dubai to Fujairah across the Hajar Mountains](../previews/Dubai_to_Fujairah_Hajar_Mountains_elevation_profile.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_to_Fujairah_Hajar_Mountains_elevation_profile.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_to_Fujairah_Hajar_Mountains_elevation_profile.svg) · [GitHub](../figures/Dubai_to_Fujairah_Hajar_Mountains_elevation_profile.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_to_Fujairah_Hajar_Mountains_elevation_profile.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_to_Fujairah_Hajar_Mountains_elevation_profile.svg) · [GitHub](../figures/Dubai_to_Fujairah_Hajar_Mountains_elevation_profile.svg)
 
 Elevation profile from Dubai to Fujairah across the Hajar Mountains
 
@@ -50,7 +50,7 @@ Original cartography by Taza. [NOAA National Centers for Environmental Informati
 
 [![Hatta in the Hajar Mountains and its straight-line distance from Dubai](../previews/Hatta_in_the_Hajar_Mountains_and_distance_from_Dubai.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Hatta_in_the_Hajar_Mountains_and_distance_from_Dubai.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Hatta_in_the_Hajar_Mountains_and_distance_from_Dubai.svg) · [GitHub](../figures/Hatta_in_the_Hajar_Mountains_and_distance_from_Dubai.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Hatta_in_the_Hajar_Mountains_and_distance_from_Dubai.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Hatta_in_the_Hajar_Mountains_and_distance_from_Dubai.svg) · [GitHub](../figures/Hatta_in_the_Hajar_Mountains_and_distance_from_Dubai.svg)
 
 Hatta in the Hajar Mountains and its straight-line distance from Dubai
 
@@ -71,7 +71,7 @@ Original cartography by Taza. [NOAA National Centers for Environmental Informati
 
 [![Three 128 km elevation profiles through the Hajar Mountains near Jebel Jais, Masafi and Hatta](../previews/Hajar_Mountains_three_aligned_topographic_profiles_in_the_UAE_and_Oman.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Hajar_Mountains_three_aligned_topographic_profiles_in_the_UAE_and_Oman.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Hajar_Mountains_three_aligned_topographic_profiles_in_the_UAE_and_Oman.svg) · [GitHub](../figures/Hajar_Mountains_three_aligned_topographic_profiles_in_the_UAE_and_Oman.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Hajar_Mountains_three_aligned_topographic_profiles_in_the_UAE_and_Oman.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Hajar_Mountains_three_aligned_topographic_profiles_in_the_UAE_and_Oman.svg) · [GitHub](../figures/Hajar_Mountains_three_aligned_topographic_profiles_in_the_UAE_and_Oman.svg)
 
 Three 128 km elevation profiles through the Hajar Mountains near Jebel Jais, Masafi and Hatta
 
@@ -92,7 +92,7 @@ Original cartography by Taza. [NOAA National Centers for Environmental Informati
 
 [![Relief and west–east elevation profile across Jebel Hafeet south of Al Ain](../previews/Jebel_Hafeet_relief_and_cross_section_south_of_Al_Ain.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Jebel_Hafeet_relief_and_cross_section_south_of_Al_Ain.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Jebel_Hafeet_relief_and_cross_section_south_of_Al_Ain.svg) · [GitHub](../figures/Jebel_Hafeet_relief_and_cross_section_south_of_Al_Ain.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Jebel_Hafeet_relief_and_cross_section_south_of_Al_Ain.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Jebel_Hafeet_relief_and_cross_section_south_of_Al_Ain.svg) · [GitHub](../figures/Jebel_Hafeet_relief_and_cross_section_south_of_Al_Ain.svg)
 
 Relief and west–east elevation profile across Jebel Hafeet south of Al Ain
 
@@ -113,7 +113,7 @@ Original cartography by Taza. [NOAA National Centers for Environmental Informati
 
 [![Jebel Jais and the coastal plain near Ras Al Khaimah in the Hajar Mountains](../previews/Jebel_Jais_and_the_Ras_Al_Khaimah_coastal_plain_relief.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Jebel_Jais_and_the_Ras_Al_Khaimah_coastal_plain_relief.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Jebel_Jais_and_the_Ras_Al_Khaimah_coastal_plain_relief.svg) · [GitHub](../figures/Jebel_Jais_and_the_Ras_Al_Khaimah_coastal_plain_relief.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Jebel_Jais_and_the_Ras_Al_Khaimah_coastal_plain_relief.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Jebel_Jais_and_the_Ras_Al_Khaimah_coastal_plain_relief.svg) · [GitHub](../figures/Jebel_Jais_and_the_Ras_Al_Khaimah_coastal_plain_relief.svg)
 
 Jebel Jais and the coastal plain near Ras Al Khaimah in the Hajar Mountains
 
@@ -134,7 +134,7 @@ Original cartography by Taza. [NOAA National Centers for Environmental Informati
 
 [![The three towns of Dibba on the Gulf of Oman coast](../previews/Dibba_three_towns_and_relief_on_the_Gulf_of_Oman.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dibba_three_towns_and_relief_on_the_Gulf_of_Oman.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dibba_three_towns_and_relief_on_the_Gulf_of_Oman.svg) · [GitHub](../figures/Dibba_three_towns_and_relief_on_the_Gulf_of_Oman.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dibba_three_towns_and_relief_on_the_Gulf_of_Oman.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dibba_three_towns_and_relief_on_the_Gulf_of_Oman.svg) · [GitHub](../figures/Dibba_three_towns_and_relief_on_the_Gulf_of_Oman.svg)
 
 The three towns of Dibba on the Gulf of Oman coast
 
@@ -155,7 +155,7 @@ Original cartography by Taza. [NOAA National Centers for Environmental Informati
 
 [![Relief near Jebel Shams and Jebel Akhdar in the central Hajar Mountains of Oman](../previews/Jebel_Shams_and_Jebel_Akhdar_central_Hajar_Mountains_Oman.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Jebel_Shams_and_Jebel_Akhdar_central_Hajar_Mountains_Oman.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Jebel_Shams_and_Jebel_Akhdar_central_Hajar_Mountains_Oman.svg) · [GitHub](../figures/Jebel_Shams_and_Jebel_Akhdar_central_Hajar_Mountains_Oman.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Jebel_Shams_and_Jebel_Akhdar_central_Hajar_Mountains_Oman.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Jebel_Shams_and_Jebel_Akhdar_central_Hajar_Mountains_Oman.svg) · [GitHub](../figures/Jebel_Shams_and_Jebel_Akhdar_central_Hajar_Mountains_Oman.svg)
 
 Relief near Jebel Shams and Jebel Akhdar in the central Hajar Mountains of Oman
 
@@ -176,7 +176,7 @@ Original cartography by Taza. [NOAA National Centers for Environmental Informati
 
 [![Relief of the Arabian Peninsula from the Red Sea highlands to the Persian Gulf](../previews/Arabian_Peninsula_relief_western_highlands_and_Empty_Quarter.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Arabian_Peninsula_relief_western_highlands_and_Empty_Quarter.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Arabian_Peninsula_relief_western_highlands_and_Empty_Quarter.svg) · [GitHub](../figures/Arabian_Peninsula_relief_western_highlands_and_Empty_Quarter.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Arabian_Peninsula_relief_western_highlands_and_Empty_Quarter.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Arabian_Peninsula_relief_western_highlands_and_Empty_Quarter.svg) · [GitHub](../figures/Arabian_Peninsula_relief_western_highlands_and_Empty_Quarter.svg)
 
 Relief of the Arabian Peninsula from the Red Sea highlands to the Persian Gulf
 
@@ -197,7 +197,7 @@ Original cartography by Taza. [NOAA National Centers for Environmental Informati
 
 [![Elevation profile through the Empty Quarter between Al Ain and Salalah](../previews/Empty_Quarter_relief_profile_from_Al_Ain_to_Salalah.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Empty_Quarter_relief_profile_from_Al_Ain_to_Salalah.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Empty_Quarter_relief_profile_from_Al_Ain_to_Salalah.svg) · [GitHub](../figures/Empty_Quarter_relief_profile_from_Al_Ain_to_Salalah.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Empty_Quarter_relief_profile_from_Al_Ain_to_Salalah.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Empty_Quarter_relief_profile_from_Al_Ain_to_Salalah.svg) · [GitHub](../figures/Empty_Quarter_relief_profile_from_Al_Ain_to_Salalah.svg)
 
 Elevation profile through the Empty Quarter between Al Ain and Salalah
 
@@ -218,7 +218,7 @@ Original cartography by Taza. [NOAA National Centers for Environmental Informati
 
 [![Liwa Oasis and an elevation profile from Abu Dhabi into the Empty Quarter](../previews/Liwa_Oasis_relief_and_elevation_profile_from_Abu_Dhabi.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Liwa_Oasis_relief_and_elevation_profile_from_Abu_Dhabi.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Liwa_Oasis_relief_and_elevation_profile_from_Abu_Dhabi.svg) · [GitHub](../figures/Liwa_Oasis_relief_and_elevation_profile_from_Abu_Dhabi.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Liwa_Oasis_relief_and_elevation_profile_from_Abu_Dhabi.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Liwa_Oasis_relief_and_elevation_profile_from_Abu_Dhabi.svg) · [GitHub](../figures/Liwa_Oasis_relief_and_elevation_profile_from_Abu_Dhabi.svg)
 
 Liwa Oasis and an elevation profile from Abu Dhabi into the Empty Quarter
 

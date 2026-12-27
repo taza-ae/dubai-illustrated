@@ -8,7 +8,7 @@ Compare the coast and inland areas across seasons and decades. These gridded est
 
 [![Monthly sea surface temperatures off Jumeirah in Dubai, 2001–2025](../previews/Dubai_offshore_sea_surface_temperature_matrix_2001-2025.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_offshore_sea_surface_temperature_matrix_2001-2025.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_offshore_sea_surface_temperature_matrix_2001-2025.svg) · [GitHub](../figures/Dubai_offshore_sea_surface_temperature_matrix_2001-2025.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_offshore_sea_surface_temperature_matrix_2001-2025.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_offshore_sea_surface_temperature_matrix_2001-2025.svg) · [GitHub](../figures/Dubai_offshore_sea_surface_temperature_matrix_2001-2025.svg)
 
 Monthly sea surface temperatures off Jumeirah in Dubai, 2001–2025
 
@@ -29,7 +29,7 @@ Monthly sea surface temperatures off Jumeirah in Dubai, 2001–2025. Each row is
 
 [![Monthly coastal air and sea surface temperatures near Dubai, 1991–2020](../previews/Dubai_coastal_air_and_sea_temperature_1991-2020.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_coastal_air_and_sea_temperature_1991-2020.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_coastal_air_and_sea_temperature_1991-2020.svg) · [GitHub](../figures/Dubai_coastal_air_and_sea_temperature_1991-2020.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_coastal_air_and_sea_temperature_1991-2020.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_coastal_air_and_sea_temperature_1991-2020.svg) · [GitHub](../figures/Dubai_coastal_air_and_sea_temperature_1991-2020.svg)
 
 Monthly coastal air and sea surface temperatures near Dubai, 1991–2020
 
@@ -50,7 +50,7 @@ Original diagram from [Taza, dubai-climate](https://github.com/taza-ae/dubai-cli
 
 [![Coastal Dubai climate graph with monthly air temperature and precipitation, 1991–2020](../previews/Dubai_coastal_climograph_temperature_and_precipitation_1991-2020.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_coastal_climograph_temperature_and_precipitation_1991-2020.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_coastal_climograph_temperature_and_precipitation_1991-2020.svg) · [GitHub](../figures/Dubai_coastal_climograph_temperature_and_precipitation_1991-2020.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_coastal_climograph_temperature_and_precipitation_1991-2020.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_coastal_climograph_temperature_and_precipitation_1991-2020.svg) · [GitHub](../figures/Dubai_coastal_climograph_temperature_and_precipitation_1991-2020.svg)
 
 Coastal Dubai climate graph with monthly air temperature and precipitation, 1991–2020
 
@@ -71,7 +71,7 @@ Coastal Dubai climate graph with monthly air temperature and precipitation, 1991
 
 [![Mean daily maximum and minimum air temperatures at two Dubai grid points, 1991–2020](../previews/Dubai_coastal_and_inland_mean_daily_temperature_ranges_1991-2020.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_coastal_and_inland_mean_daily_temperature_ranges_1991-2020.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_coastal_and_inland_mean_daily_temperature_ranges_1991-2020.svg) · [GitHub](../figures/Dubai_coastal_and_inland_mean_daily_temperature_ranges_1991-2020.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_coastal_and_inland_mean_daily_temperature_ranges_1991-2020.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_coastal_and_inland_mean_daily_temperature_ranges_1991-2020.svg) · [GitHub](../figures/Dubai_coastal_and_inland_mean_daily_temperature_ranges_1991-2020.svg)
 
 Mean daily maximum and minimum air temperatures at two Dubai grid points, 1991–2020
 
@@ -92,7 +92,7 @@ Mean daily maximum and minimum air temperatures at two Dubai grid points, 1991�
 
 [![Warming stripes and annual mean temperature anomalies for coastal Dubai, 1950–2025](../previews/Dubai_coastal_annual_temperature_anomalies_and_warming_stripes_1950-2025.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_coastal_annual_temperature_anomalies_and_warming_stripes_1950-2025.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_coastal_annual_temperature_anomalies_and_warming_stripes_1950-2025.svg) · [GitHub](../figures/Dubai_coastal_annual_temperature_anomalies_and_warming_stripes_1950-2025.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_coastal_annual_temperature_anomalies_and_warming_stripes_1950-2025.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_coastal_annual_temperature_anomalies_and_warming_stripes_1950-2025.svg) · [GitHub](../figures/Dubai_coastal_annual_temperature_anomalies_and_warming_stripes_1950-2025.svg)
 
 Warming stripes and annual mean temperature anomalies for coastal Dubai, 1950–2025
 
@@ -113,7 +113,7 @@ Warming stripes and annual mean temperature anomalies for coastal Dubai, 1950–
 
 [![Days reaching 40 °C at coastal and inland grid points in Dubai, 1991–2020](../previews/Dubai_days_reaching_40_C_coast_and_inland_1991-2020.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_days_reaching_40_C_coast_and_inland_1991-2020.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_days_reaching_40_C_coast_and_inland_1991-2020.svg) · [GitHub](../figures/Dubai_days_reaching_40_C_coast_and_inland_1991-2020.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_days_reaching_40_C_coast_and_inland_1991-2020.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_days_reaching_40_C_coast_and_inland_1991-2020.svg) · [GitHub](../figures/Dubai_days_reaching_40_C_coast_and_inland_1991-2020.svg)
 
 Days reaching 40 °C at coastal and inland grid points in Dubai, 1991–2020
 
@@ -134,7 +134,7 @@ Days reaching 40 °C at coastal and inland grid points in Dubai, 1991–2020. Th
 
 [![Days with a minimum temperature of at least 30 °C in coastal Dubai, 1950–2025](../previews/Dubai_coastal_days_with_minimum_temperature_at_least_30_C_1950-2025.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_coastal_days_with_minimum_temperature_at_least_30_C_1950-2025.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_coastal_days_with_minimum_temperature_at_least_30_C_1950-2025.svg) · [GitHub](../figures/Dubai_coastal_days_with_minimum_temperature_at_least_30_C_1950-2025.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_coastal_days_with_minimum_temperature_at_least_30_C_1950-2025.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_coastal_days_with_minimum_temperature_at_least_30_C_1950-2025.svg) · [GitHub](../figures/Dubai_coastal_days_with_minimum_temperature_at_least_30_C_1950-2025.svg)
 
 Days with a minimum temperature of at least 30 °C in coastal Dubai, 1950–2025
 
@@ -155,7 +155,7 @@ Days with a minimum temperature of at least 30 °C in coastal Dubai, 1950–2025
 
 [![Monthly mean air temperature and dew point near the Dubai coast, 1991–2020](../previews/Dubai_monthly_dew_point_and_air_temperature_1991-2020.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_monthly_dew_point_and_air_temperature_1991-2020.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_monthly_dew_point_and_air_temperature_1991-2020.svg) · [GitHub](../figures/Dubai_monthly_dew_point_and_air_temperature_1991-2020.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_monthly_dew_point_and_air_temperature_1991-2020.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_monthly_dew_point_and_air_temperature_1991-2020.svg) · [GitHub](../figures/Dubai_monthly_dew_point_and_air_temperature_1991-2020.svg)
 
 Monthly mean air temperature and dew point near the Dubai coast, 1991–2020
 
@@ -176,7 +176,7 @@ Monthly mean air temperature and dew point near the Dubai coast, 1991–2020. De
 
 [![Mean monthly cooling degree days at a 24 °C base on the Dubai coast, 1991–2020](../previews/Dubai_monthly_cooling_degree_days_base_24_C_1991-2020.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_monthly_cooling_degree_days_base_24_C_1991-2020.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_monthly_cooling_degree_days_base_24_C_1991-2020.svg) · [GitHub](../figures/Dubai_monthly_cooling_degree_days_base_24_C_1991-2020.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_monthly_cooling_degree_days_base_24_C_1991-2020.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_monthly_cooling_degree_days_base_24_C_1991-2020.svg) · [GitHub](../figures/Dubai_monthly_cooling_degree_days_base_24_C_1991-2020.svg)
 
 Mean monthly cooling degree days at a 24 °C base on the Dubai coast, 1991–2020
 

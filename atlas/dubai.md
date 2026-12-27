@@ -8,7 +8,7 @@ Look for the edges between water, vegetation, bare ground and built-up land. The
 
 [![Al Qudra Lakes and the interlocking hearts of Love Lake in Dubai, 2021](../previews/Al_Qudra_Lakes_and_Love_Lake_Dubai_land_cover_2021.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Al_Qudra_Lakes_and_Love_Lake_Dubai_land_cover_2021.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Al_Qudra_Lakes_and_Love_Lake_Dubai_land_cover_2021.svg) · [GitHub](../figures/Al_Qudra_Lakes_and_Love_Lake_Dubai_land_cover_2021.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Al_Qudra_Lakes_and_Love_Lake_Dubai_land_cover_2021.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Al_Qudra_Lakes_and_Love_Lake_Dubai_land_cover_2021.svg) · [GitHub](../figures/Al_Qudra_Lakes_and_Love_Lake_Dubai_land_cover_2021.svg)
 
 Al Qudra Lakes and the interlocking hearts of Love Lake in Dubai, 2021
 
@@ -29,7 +29,7 @@ Al Qudra Lakes and Love Lake in Dubai. The lower panels enlarge the two rectangl
 
 [![Circular fields west of Al Qudra Lakes in Dubai in 2021](../previews/Circular_fields_west_of_Al_Qudra_Lakes_Dubai_land_cover_2021.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Circular_fields_west_of_Al_Qudra_Lakes_Dubai_land_cover_2021.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Circular_fields_west_of_Al_Qudra_Lakes_Dubai_land_cover_2021.svg) · [GitHub](../figures/Circular_fields_west_of_Al_Qudra_Lakes_Dubai_land_cover_2021.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Circular_fields_west_of_Al_Qudra_Lakes_Dubai_land_cover_2021.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Circular_fields_west_of_Al_Qudra_Lakes_Dubai_land_cover_2021.svg) · [GitHub](../figures/Circular_fields_west_of_Al_Qudra_Lakes_Dubai_land_cover_2021.svg)
 
 Circular fields west of Al Qudra Lakes in Dubai in 2021
 
@@ -50,7 +50,7 @@ Circular vegetated fields in the desert west of Al Qudra Lakes. The pattern is c
 
 [![Hatta and its reservoir in the Emirate of Dubai on a land cover map, 2021](../previews/Hatta_valley_and_reservoir_land_cover_map_Dubai_2021.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Hatta_valley_and_reservoir_land_cover_map_Dubai_2021.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Hatta_valley_and_reservoir_land_cover_map_Dubai_2021.svg) · [GitHub](../figures/Hatta_valley_and_reservoir_land_cover_map_Dubai_2021.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Hatta_valley_and_reservoir_land_cover_map_Dubai_2021.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Hatta_valley_and_reservoir_land_cover_map_Dubai_2021.svg) · [GitHub](../figures/Hatta_valley_and_reservoir_land_cover_map_Dubai_2021.svg)
 
 Hatta and its reservoir in the Emirate of Dubai on a land cover map, 2021
 
@@ -71,7 +71,7 @@ Hatta and the reservoir to the south. The inset expands the boxed area on the ma
 
 [![The arc of vegetation around Liwa Oasis in Abu Dhabi and a west-to-east profile, 2021](../previews/Liwa_Oasis_vegetation_arc_and_west_to_east_profile_2021.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Liwa_Oasis_vegetation_arc_and_west_to_east_profile_2021.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Liwa_Oasis_vegetation_arc_and_west_to_east_profile_2021.svg) · [GitHub](../figures/Liwa_Oasis_vegetation_arc_and_west_to_east_profile_2021.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Liwa_Oasis_vegetation_arc_and_west_to_east_profile_2021.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Liwa_Oasis_vegetation_arc_and_west_to_east_profile_2021.svg) · [GitHub](../figures/Liwa_Oasis_vegetation_arc_and_west_to_east_profile_2021.svg)
 
 The arc of vegetation around Liwa Oasis in Abu Dhabi and a west-to-east profile, 2021
 
@@ -92,7 +92,7 @@ A 2021 map of the Liwa region in the emirate of Abu Dhabi. For each of 44 north�
 
 [![Al Ain Oasis and Al Jahili Fort within the city of Al Ain, 2021](../previews/Al_Ain_Oasis_and_Al_Jahili_Fort_land_cover_map_2021.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Al_Ain_Oasis_and_Al_Jahili_Fort_land_cover_map_2021.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Al_Ain_Oasis_and_Al_Jahili_Fort_land_cover_map_2021.svg) · [GitHub](../figures/Al_Ain_Oasis_and_Al_Jahili_Fort_land_cover_map_2021.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Al_Ain_Oasis_and_Al_Jahili_Fort_land_cover_map_2021.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Al_Ain_Oasis_and_Al_Jahili_Fort_land_cover_map_2021.svg) · [GitHub](../figures/Al_Ain_Oasis_and_Al_Jahili_Fort_land_cover_map_2021.svg)
 
 Al Ain Oasis and Al Jahili Fort within the city of Al Ain, 2021
 
@@ -113,7 +113,7 @@ The oasis district of Al Ain, United Arab Emirates, shown at two scales. Green c
 
 [![Built-up land in the Dubai, Sharjah and Ajman metropolitan area on the Gulf coast in 2021](../previews/Dubai_Sharjah_Ajman_coastal_urban_corridor_land_cover_2021.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Sharjah_Ajman_coastal_urban_corridor_land_cover_2021.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Sharjah_Ajman_coastal_urban_corridor_land_cover_2021.svg) · [GitHub](../figures/Dubai_Sharjah_Ajman_coastal_urban_corridor_land_cover_2021.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Dubai_Sharjah_Ajman_coastal_urban_corridor_land_cover_2021.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Dubai_Sharjah_Ajman_coastal_urban_corridor_land_cover_2021.svg) · [GitHub](../figures/Dubai_Sharjah_Ajman_coastal_urban_corridor_land_cover_2021.svg)
 
 Built-up land in the Dubai, Sharjah and Ajman metropolitan area on the Gulf coast in 2021
 
@@ -134,7 +134,7 @@ Built-up land in the coastal conurbation of Dubai, Sharjah and Ajman. Airport an
 
 [![Mangroves at Ajman, Umm Al Quwain and Ras Al Khaimah at the same scale, 2021](../previews/Ajman_Umm_Al_Quwain_Ras_Al_Khaimah_mangroves_at_the_same_scale_2021.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Ajman_Umm_Al_Quwain_Ras_Al_Khaimah_mangroves_at_the_same_scale_2021.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Ajman_Umm_Al_Quwain_Ras_Al_Khaimah_mangroves_at_the_same_scale_2021.svg) · [GitHub](../figures/Ajman_Umm_Al_Quwain_Ras_Al_Khaimah_mangroves_at_the_same_scale_2021.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Ajman_Umm_Al_Quwain_Ras_Al_Khaimah_mangroves_at_the_same_scale_2021.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Ajman_Umm_Al_Quwain_Ras_Al_Khaimah_mangroves_at_the_same_scale_2021.svg) · [GitHub](../figures/Ajman_Umm_Al_Quwain_Ras_Al_Khaimah_mangroves_at_the_same_scale_2021.svg)
 
 Mangroves at Ajman, Umm Al Quwain and Ras Al Khaimah at the same scale, 2021
 
@@ -155,7 +155,7 @@ Three equally sized coastal windows, 12.5 × 16.25 km each. Percentages give the
 
 [![The port cities of Khor Fakkan and Fujairah on the Gulf of Oman at the same scale in 2021](../previews/Khor_Fakkan_and_Fujairah_east_coast_port_cities_land_cover_2021.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Khor_Fakkan_and_Fujairah_east_coast_port_cities_land_cover_2021.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Khor_Fakkan_and_Fujairah_east_coast_port_cities_land_cover_2021.svg) · [GitHub](../figures/Khor_Fakkan_and_Fujairah_east_coast_port_cities_land_cover_2021.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Khor_Fakkan_and_Fujairah_east_coast_port_cities_land_cover_2021.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Khor_Fakkan_and_Fujairah_east_coast_port_cities_land_cover_2021.svg) · [GitHub](../figures/Khor_Fakkan_and_Fujairah_east_coast_port_cities_land_cover_2021.svg)
 
 The port cities of Khor Fakkan and Fujairah on the Gulf of Oman at the same scale in 2021
 
@@ -176,7 +176,7 @@ Port cities of Khor Fakkan and Fujairah on the Gulf of Oman shown in matching 14
 
 [![Al Marjan Island off Ras Al Khaimah and the adjacent mainland coast in 2021](../previews/Al_Marjan_Island_Ras_Al_Khaimah_shoreline_and_land_cover_2021.jpg)](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Al_Marjan_Island_Ras_Al_Khaimah_shoreline_and_land_cover_2021.svg)
 
-[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Al_Marjan_Island_Ras_Al_Khaimah_shoreline_and_land_cover_2021.svg) · [GitHub](../figures/Al_Marjan_Island_Ras_Al_Khaimah_shoreline_and_land_cover_2021.svg) · [Commons](https://commons.wikimedia.org/wiki/File:Al_Marjan_Island_Ras_Al_Khaimah_shoreline_and_land_cover_2021.svg)
+[Original SVG](https://raw.githubusercontent.com/taza-ae/dubai-illustrated/main/figures/Al_Marjan_Island_Ras_Al_Khaimah_shoreline_and_land_cover_2021.svg) · [GitHub](../figures/Al_Marjan_Island_Ras_Al_Khaimah_shoreline_and_land_cover_2021.svg)
 
 Al Marjan Island off Ras Al Khaimah and the adjacent mainland coast in 2021
 
