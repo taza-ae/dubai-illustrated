@@ -44,4 +44,4 @@ Open a chapter and select any illustration for the full file. Source notes, date
 
 The collection contains 135 editable SVGs and five natural-colour PNG composites. The cover shows cropped Sentinel-2 views of Palm Jumeirah, The World and Business Bay. Contains modified Copernicus Sentinel data (2026).
 
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [Taza](https://taza.ae/)
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Credit the illustration to [Taza (taza.ae)](https://taza.ae/) and retain the source notes for that figure.
